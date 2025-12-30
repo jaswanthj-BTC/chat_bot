@@ -1,0 +1,76 @@
+2025-12-29 05:32:30,231 - INFO - Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 05:32:30,335 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-29 05:32:30,336 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-29 05:35:11,468 - INFO - 127.0.0.1 - - [29/Dec/2025 05:35:11] "GET / HTTP/1.1" 200 -
+2025-12-29 05:35:11,620 - INFO - 127.0.0.1 - - [29/Dec/2025 05:35:11] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-29 05:35:37,235 - INFO - 127.0.0.1 - - [29/Dec/2025 05:35:37] "[33mGET /claims HTTP/1.1[0m" 404 -
+2025-12-29 05:35:40,605 - INFO - 127.0.0.1 - - [29/Dec/2025 05:35:40] "[31m[1mGET /upload HTTP/1.1[0m" 405 -
+2025-12-29 05:36:37,579 - INFO - 127.0.0.1 - - [29/Dec/2025 05:36:37] "GET / HTTP/1.1" 200 -
+2025-12-29 05:39:38,347 - INFO - Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 05:39:38,440 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-29 05:39:38,440 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-29 05:39:41,497 - INFO - 127.0.0.1 - - [29/Dec/2025 05:39:41] "GET / HTTP/1.1" 200 -
+2025-12-29 05:39:48,274 - INFO - 127.0.0.1 - - [29/Dec/2025 05:39:48] "[31m[1mGET /upload HTTP/1.1[0m" 405 -
+2025-12-29 05:46:01,329 - INFO - Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 05:46:01,447 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-29 05:46:01,448 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-29 05:46:05,197 - INFO - 127.0.0.1 - - [29/Dec/2025 05:46:05] "GET / HTTP/1.1" 200 -
+2025-12-29 05:46:05,608 - INFO - 127.0.0.1 - - [29/Dec/2025 05:46:05] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-12-29 05:46:30,075 - INFO - Total documents loaded: 2
+2025-12-29 05:46:31,001 - INFO - Total documents loaded: 2
+2025-12-29 05:46:31,521 - INFO - Total documents loaded: 2
+2025-12-29 05:47:05,389 - INFO - Use pytorch device_name: cpu
+2025-12-29 05:47:05,392 - INFO - Use pytorch device_name: cpu
+2025-12-29 05:47:05,392 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 05:47:05,393 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 05:47:05,401 - INFO - Use pytorch device_name: cpu
+2025-12-29 05:47:05,402 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 05:47:07,549 - INFO - Total documents loaded: 1
+2025-12-29 05:47:07,556 - INFO - Use pytorch device_name: cpu
+2025-12-29 05:47:07,556 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 05:47:13,402 - INFO - Loading existing FAISS index
+2025-12-29 05:47:13,425 - INFO - Loading faiss with AVX512 support.
+2025-12-29 05:47:13,427 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-29 05:47:13,427 - INFO - Loading faiss with AVX2 support.
+2025-12-29 05:47:13,621 - INFO - Successfully loaded faiss with AVX2 support.
+2025-12-29 05:47:13,780 - INFO - 127.0.0.1 - - [29/Dec/2025 05:47:13] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-12-29 05:47:13,839 - INFO - 127.0.0.1 - - [29/Dec/2025 05:47:13] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-12-29 05:47:14,030 - INFO - 127.0.0.1 - - [29/Dec/2025 05:47:14] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-12-29 05:47:15,029 - INFO - 127.0.0.1 - - [29/Dec/2025 05:47:15] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-12-29 05:47:36,295 - INFO - Total documents loaded: 2
+2025-12-29 05:47:36,300 - INFO - Use pytorch device_name: cpu
+2025-12-29 05:47:36,300 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 05:47:41,153 - INFO - 127.0.0.1 - - [29/Dec/2025 05:47:41] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-12-29 05:52:04,386 - INFO - Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 05:52:04,510 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-29 05:52:04,510 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-29 05:52:08,770 - INFO - 127.0.0.1 - - [29/Dec/2025 05:52:08] "GET / HTTP/1.1" 200 -
+2025-12-29 05:52:32,837 - INFO - Total documents loaded: 1
+2025-12-29 05:52:36,671 - INFO - Total documents loaded: 1
+2025-12-29 05:52:57,018 - INFO - 127.0.0.1 - - [29/Dec/2025 05:52:57] "[35m[1mPOST /ask HTTP/1.1[0m" 500 -
+2025-12-29 05:53:10,763 - INFO - Use pytorch device_name: cpu
+2025-12-29 05:53:10,763 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 05:53:10,766 - INFO - Use pytorch device_name: cpu
+2025-12-29 05:53:10,767 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 05:53:14,940 - INFO - Loading existing FAISS index
+2025-12-29 05:53:14,947 - INFO - Loading existing FAISS index
+2025-12-29 05:53:14,948 - INFO - Loading faiss with AVX512 support.
+2025-12-29 05:53:14,949 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-29 05:53:14,949 - INFO - Loading faiss with AVX2 support.
+2025-12-29 05:53:15,100 - INFO - Successfully loaded faiss with AVX2 support.
+2025-12-29 05:53:15,258 - INFO - 127.0.0.1 - - [29/Dec/2025 05:53:15] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-12-29 05:53:15,288 - INFO - 127.0.0.1 - - [29/Dec/2025 05:53:15] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-12-29 05:53:27,926 - INFO - 127.0.0.1 - - [29/Dec/2025 05:53:27] "[35m[1mPOST /ask HTTP/1.1[0m" 500 -
+2025-12-29 06:06:08,110 - INFO - Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 06:06:08,211 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-29 06:06:08,212 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-29 06:06:14,550 - INFO - 127.0.0.1 - - [29/Dec/2025 06:06:14] "GET / HTTP/1.1" 200 -
+2025-12-29 06:06:31,617 - INFO - Total documents loaded: 1
+2025-12-29 06:06:50,663 - INFO - 127.0.0.1 - - [29/Dec/2025 06:06:50] "[35m[1mPOST /ask HTTP/1.1[0m" 500 -

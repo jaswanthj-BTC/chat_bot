@@ -1,0 +1,4499 @@
+Patient ID: P0001
+Name: Aaron Collins
+Age: 25
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100001
+Diagnosis: Type 2 Diabetes
+Hospital: Mayo Clinic
+Provider: Dr. Provider 1
+Last Visit Date: 2024-01-01
+Claim Amount: $2,000
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0002
+Name: Sophia Sharma
+Age: 26
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100002
+Diagnosis: Hypertension
+Hospital: Cleveland Clinic
+Provider: Dr. Provider 2
+Last Visit Date: 2024-02-02
+Claim Amount: $2,350
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0003
+Name: Michael Miller
+Age: 27
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100003
+Diagnosis: Asthma
+Hospital: Johns Hopkins Hospital
+Provider: Dr. Provider 3
+Last Visit Date: 2024-03-03
+Claim Amount: $2,700
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0004
+Name: Priya Nair
+Age: 28
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100004
+Diagnosis: Coronary Artery Disease
+Hospital: Mount Sinai Hospital
+Provider: Dr. Provider 4
+Last Visit Date: 2024-04-04
+Claim Amount: $3,050
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0005
+Name: Daniel Roberts
+Age: 29
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100005
+Diagnosis: Migraine Disorder
+Hospital: Stanford Health Care
+Provider: Dr. Provider 5
+Last Visit Date: 2024-05-05
+Claim Amount: $3,400
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0006
+Name: Olivia Brown
+Age: 30
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100006
+Diagnosis: Chronic Back Pain
+Hospital: UCLA Medical Center
+Provider: Dr. Provider 6
+Last Visit Date: 2024-06-06
+Claim Amount: $3,750
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0007
+Name: James Taylor
+Age: 31
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100007
+Diagnosis: Anxiety Disorder
+Hospital: Massachusetts General Hospital
+Provider: Dr. Provider 7
+Last Visit Date: 2024-07-07
+Claim Amount: $4,100
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0008
+Name: Ava Johnson
+Age: 32
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100008
+Diagnosis: Depression
+Hospital: MD Anderson Cancer Center
+Provider: Dr. Provider 8
+Last Visit Date: 2024-08-08
+Claim Amount: $4,450
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0009
+Name: William Harris
+Age: 33
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100009
+Diagnosis: Kidney Stones
+Hospital: NewYork-Presbyterian Hospital
+Provider: Dr. Provider 9
+Last Visit Date: 2024-09-09
+Claim Amount: $4,800
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0010
+Name: Isabella Clark
+Age: 34
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100010
+Diagnosis: Osteoarthritis
+Hospital: Cedars-Sinai Medical Center
+Provider: Dr. Provider 10
+Last Visit Date: 2024-10-10
+Claim Amount: $5,150
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0011
+Name: Noah Wilson
+Age: 35
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100011
+Diagnosis: Chronic Kidney Disease
+Hospital: Mayo Clinic
+Provider: Dr. Provider 11
+Last Visit Date: 2024-11-11
+Claim Amount: $5,500
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0012
+Name: Emma Patel
+Age: 36
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100012
+Diagnosis: Breast Cancer (Stage II)
+Hospital: Cleveland Clinic
+Provider: Dr. Provider 12
+Last Visit Date: 2024-12-12
+Claim Amount: $5,850
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0013
+Name: Liam Anderson
+Age: 37
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100013
+Diagnosis: Prostate Cancer
+Hospital: Johns Hopkins Hospital
+Provider: Dr. Provider 13
+Last Visit Date: 2024-01-13
+Claim Amount: $6,200
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0014
+Name: Mia Martinez
+Age: 38
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100014
+Diagnosis: COPD
+Hospital: Mount Sinai Hospital
+Provider: Dr. Provider 14
+Last Visit Date: 2024-02-14
+Claim Amount: $6,550
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0015
+Name: Ethan Lee
+Age: 39
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100015
+Diagnosis: High-Risk Pregnancy
+Hospital: Stanford Health Care
+Provider: Dr. Provider 15
+Last Visit Date: 2024-03-15
+Claim Amount: $6,900
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0016
+Name: Charlotte Walker
+Age: 40
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100016
+Diagnosis: Epilepsy
+Hospital: UCLA Medical Center
+Provider: Dr. Provider 16
+Last Visit Date: 2024-04-16
+Claim Amount: $7,250
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0017
+Name: Lucas Collins
+Age: 41
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100017
+Diagnosis: Rheumatoid Arthritis
+Hospital: Massachusetts General Hospital
+Provider: Dr. Provider 17
+Last Visit Date: 2024-05-17
+Claim Amount: $7,600
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0018
+Name: Amelia Sharma
+Age: 42
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100018
+Diagnosis: Sleep Apnea
+Hospital: MD Anderson Cancer Center
+Provider: Dr. Provider 18
+Last Visit Date: 2024-06-18
+Claim Amount: $7,950
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0019
+Name: Logan Miller
+Age: 43
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100019
+Diagnosis: Type 2 Diabetes
+Hospital: NewYork-Presbyterian Hospital
+Provider: Dr. Provider 19
+Last Visit Date: 2024-07-19
+Claim Amount: $8,300
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0020
+Name: Harper Nair
+Age: 44
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100020
+Diagnosis: Hypertension
+Hospital: Cedars-Sinai Medical Center
+Provider: Dr. Provider 20
+Last Visit Date: 2024-08-20
+Claim Amount: $8,650
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0021
+Name: Aaron Roberts
+Age: 45
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100021
+Diagnosis: Asthma
+Hospital: Mayo Clinic
+Provider: Dr. Provider 21
+Last Visit Date: 2024-09-21
+Claim Amount: $9,000
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0022
+Name: Sophia Brown
+Age: 46
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100022
+Diagnosis: Coronary Artery Disease
+Hospital: Cleveland Clinic
+Provider: Dr. Provider 22
+Last Visit Date: 2024-10-22
+Claim Amount: $9,350
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0023
+Name: Michael Taylor
+Age: 47
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100023
+Diagnosis: Migraine Disorder
+Hospital: Johns Hopkins Hospital
+Provider: Dr. Provider 23
+Last Visit Date: 2024-11-23
+Claim Amount: $9,700
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0024
+Name: Priya Johnson
+Age: 48
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100024
+Diagnosis: Chronic Back Pain
+Hospital: Mount Sinai Hospital
+Provider: Dr. Provider 24
+Last Visit Date: 2024-12-24
+Claim Amount: $10,050
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0025
+Name: Daniel Harris
+Age: 49
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100025
+Diagnosis: Anxiety Disorder
+Hospital: Stanford Health Care
+Provider: Dr. Provider 25
+Last Visit Date: 2024-01-25
+Claim Amount: $10,400
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0026
+Name: Olivia Clark
+Age: 50
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100026
+Diagnosis: Depression
+Hospital: UCLA Medical Center
+Provider: Dr. Provider 26
+Last Visit Date: 2024-02-26
+Claim Amount: $10,750
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0027
+Name: James Wilson
+Age: 51
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100027
+Diagnosis: Kidney Stones
+Hospital: Massachusetts General Hospital
+Provider: Dr. Provider 27
+Last Visit Date: 2024-03-27
+Claim Amount: $11,100
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0028
+Name: Ava Patel
+Age: 52
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100028
+Diagnosis: Osteoarthritis
+Hospital: MD Anderson Cancer Center
+Provider: Dr. Provider 28
+Last Visit Date: 2024-04-28
+Claim Amount: $11,450
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0029
+Name: William Anderson
+Age: 53
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100029
+Diagnosis: Chronic Kidney Disease
+Hospital: NewYork-Presbyterian Hospital
+Provider: Dr. Provider 29
+Last Visit Date: 2024-05-01
+Claim Amount: $11,800
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0030
+Name: Isabella Martinez
+Age: 54
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100030
+Diagnosis: Breast Cancer (Stage II)
+Hospital: Cedars-Sinai Medical Center
+Provider: Dr. Provider 30
+Last Visit Date: 2024-06-02
+Claim Amount: $12,150
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0031
+Name: Noah Lee
+Age: 55
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100031
+Diagnosis: Prostate Cancer
+Hospital: Mayo Clinic
+Provider: Dr. Provider 31
+Last Visit Date: 2024-07-03
+Claim Amount: $12,500
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0032
+Name: Emma Walker
+Age: 56
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100032
+Diagnosis: COPD
+Hospital: Cleveland Clinic
+Provider: Dr. Provider 32
+Last Visit Date: 2024-08-04
+Claim Amount: $12,850
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0033
+Name: Liam Collins
+Age: 57
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100033
+Diagnosis: High-Risk Pregnancy
+Hospital: Johns Hopkins Hospital
+Provider: Dr. Provider 33
+Last Visit Date: 2024-09-05
+Claim Amount: $13,200
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0034
+Name: Mia Sharma
+Age: 58
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100034
+Diagnosis: Epilepsy
+Hospital: Mount Sinai Hospital
+Provider: Dr. Provider 34
+Last Visit Date: 2024-10-06
+Claim Amount: $13,550
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0035
+Name: Ethan Miller
+Age: 59
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100035
+Diagnosis: Rheumatoid Arthritis
+Hospital: Stanford Health Care
+Provider: Dr. Provider 35
+Last Visit Date: 2024-11-07
+Claim Amount: $13,900
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0036
+Name: Charlotte Nair
+Age: 60
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100036
+Diagnosis: Sleep Apnea
+Hospital: UCLA Medical Center
+Provider: Dr. Provider 36
+Last Visit Date: 2024-12-08
+Claim Amount: $14,250
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0037
+Name: Lucas Roberts
+Age: 61
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100037
+Diagnosis: Type 2 Diabetes
+Hospital: Massachusetts General Hospital
+Provider: Dr. Provider 37
+Last Visit Date: 2024-01-09
+Claim Amount: $14,600
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0038
+Name: Amelia Brown
+Age: 62
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100038
+Diagnosis: Hypertension
+Hospital: MD Anderson Cancer Center
+Provider: Dr. Provider 38
+Last Visit Date: 2024-02-10
+Claim Amount: $14,950
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0039
+Name: Logan Taylor
+Age: 63
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100039
+Diagnosis: Asthma
+Hospital: NewYork-Presbyterian Hospital
+Provider: Dr. Provider 39
+Last Visit Date: 2024-03-11
+Claim Amount: $15,300
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0040
+Name: Harper Johnson
+Age: 64
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100040
+Diagnosis: Coronary Artery Disease
+Hospital: Cedars-Sinai Medical Center
+Provider: Dr. Provider 40
+Last Visit Date: 2024-04-12
+Claim Amount: $15,650
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0041
+Name: Aaron Harris
+Age: 65
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100041
+Diagnosis: Migraine Disorder
+Hospital: Mayo Clinic
+Provider: Dr. Provider 41
+Last Visit Date: 2024-05-13
+Claim Amount: $16,000
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0042
+Name: Sophia Clark
+Age: 66
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100042
+Diagnosis: Chronic Back Pain
+Hospital: Cleveland Clinic
+Provider: Dr. Provider 42
+Last Visit Date: 2024-06-14
+Claim Amount: $16,350
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0043
+Name: Michael Wilson
+Age: 67
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100043
+Diagnosis: Anxiety Disorder
+Hospital: Johns Hopkins Hospital
+Provider: Dr. Provider 43
+Last Visit Date: 2024-07-15
+Claim Amount: $16,700
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0044
+Name: Priya Patel
+Age: 68
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100044
+Diagnosis: Depression
+Hospital: Mount Sinai Hospital
+Provider: Dr. Provider 44
+Last Visit Date: 2024-08-16
+Claim Amount: $17,050
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0045
+Name: Daniel Anderson
+Age: 69
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100045
+Diagnosis: Kidney Stones
+Hospital: Stanford Health Care
+Provider: Dr. Provider 45
+Last Visit Date: 2024-09-17
+Claim Amount: $17,400
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0046
+Name: Olivia Martinez
+Age: 70
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100046
+Diagnosis: Osteoarthritis
+Hospital: UCLA Medical Center
+Provider: Dr. Provider 46
+Last Visit Date: 2024-10-18
+Claim Amount: $17,750
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0047
+Name: James Lee
+Age: 71
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100047
+Diagnosis: Chronic Kidney Disease
+Hospital: Massachusetts General Hospital
+Provider: Dr. Provider 47
+Last Visit Date: 2024-11-19
+Claim Amount: $18,100
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0048
+Name: Ava Walker
+Age: 72
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100048
+Diagnosis: Breast Cancer (Stage II)
+Hospital: MD Anderson Cancer Center
+Provider: Dr. Provider 48
+Last Visit Date: 2024-12-20
+Claim Amount: $18,450
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0049
+Name: William Collins
+Age: 73
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100049
+Diagnosis: Prostate Cancer
+Hospital: NewYork-Presbyterian Hospital
+Provider: Dr. Provider 49
+Last Visit Date: 2024-01-21
+Claim Amount: $18,800
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0050
+Name: Isabella Sharma
+Age: 74
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100050
+Diagnosis: COPD
+Hospital: Cedars-Sinai Medical Center
+Provider: Dr. Provider 50
+Last Visit Date: 2024-02-22
+Claim Amount: $19,150
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0051
+Name: Noah Miller
+Age: 25
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100051
+Diagnosis: High-Risk Pregnancy
+Hospital: Mayo Clinic
+Provider: Dr. Provider 51
+Last Visit Date: 2024-03-23
+Claim Amount: $19,500
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0052
+Name: Emma Nair
+Age: 26
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100052
+Diagnosis: Epilepsy
+Hospital: Cleveland Clinic
+Provider: Dr. Provider 52
+Last Visit Date: 2024-04-24
+Claim Amount: $19,850
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0053
+Name: Liam Roberts
+Age: 27
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100053
+Diagnosis: Rheumatoid Arthritis
+Hospital: Johns Hopkins Hospital
+Provider: Dr. Provider 53
+Last Visit Date: 2024-05-25
+Claim Amount: $20,200
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0054
+Name: Mia Brown
+Age: 28
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100054
+Diagnosis: Sleep Apnea
+Hospital: Mount Sinai Hospital
+Provider: Dr. Provider 54
+Last Visit Date: 2024-06-26
+Claim Amount: $20,550
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0055
+Name: Ethan Taylor
+Age: 29
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100055
+Diagnosis: Type 2 Diabetes
+Hospital: Stanford Health Care
+Provider: Dr. Provider 55
+Last Visit Date: 2024-07-27
+Claim Amount: $20,900
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0056
+Name: Charlotte Johnson
+Age: 30
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100056
+Diagnosis: Hypertension
+Hospital: UCLA Medical Center
+Provider: Dr. Provider 56
+Last Visit Date: 2024-08-28
+Claim Amount: $21,250
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0057
+Name: Lucas Harris
+Age: 31
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100057
+Diagnosis: Asthma
+Hospital: Massachusetts General Hospital
+Provider: Dr. Provider 57
+Last Visit Date: 2024-09-01
+Claim Amount: $21,600
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0058
+Name: Amelia Clark
+Age: 32
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100058
+Diagnosis: Coronary Artery Disease
+Hospital: MD Anderson Cancer Center
+Provider: Dr. Provider 58
+Last Visit Date: 2024-10-02
+Claim Amount: $21,950
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0059
+Name: Logan Wilson
+Age: 33
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100059
+Diagnosis: Migraine Disorder
+Hospital: NewYork-Presbyterian Hospital
+Provider: Dr. Provider 59
+Last Visit Date: 2024-11-03
+Claim Amount: $22,300
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0060
+Name: Harper Patel
+Age: 34
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100060
+Diagnosis: Chronic Back Pain
+Hospital: Cedars-Sinai Medical Center
+Provider: Dr. Provider 60
+Last Visit Date: 2024-12-04
+Claim Amount: $22,650
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0061
+Name: Aaron Anderson
+Age: 35
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100061
+Diagnosis: Anxiety Disorder
+Hospital: Mayo Clinic
+Provider: Dr. Provider 61
+Last Visit Date: 2024-01-05
+Claim Amount: $23,000
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0062
+Name: Sophia Martinez
+Age: 36
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100062
+Diagnosis: Depression
+Hospital: Cleveland Clinic
+Provider: Dr. Provider 62
+Last Visit Date: 2024-02-06
+Claim Amount: $23,350
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0063
+Name: Michael Lee
+Age: 37
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100063
+Diagnosis: Kidney Stones
+Hospital: Johns Hopkins Hospital
+Provider: Dr. Provider 63
+Last Visit Date: 2024-03-07
+Claim Amount: $23,700
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0064
+Name: Priya Walker
+Age: 38
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100064
+Diagnosis: Osteoarthritis
+Hospital: Mount Sinai Hospital
+Provider: Dr. Provider 64
+Last Visit Date: 2024-04-08
+Claim Amount: $24,050
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0065
+Name: Daniel Collins
+Age: 39
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100065
+Diagnosis: Chronic Kidney Disease
+Hospital: Stanford Health Care
+Provider: Dr. Provider 65
+Last Visit Date: 2024-05-09
+Claim Amount: $24,400
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0066
+Name: Olivia Sharma
+Age: 40
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100066
+Diagnosis: Breast Cancer (Stage II)
+Hospital: UCLA Medical Center
+Provider: Dr. Provider 66
+Last Visit Date: 2024-06-10
+Claim Amount: $24,750
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0067
+Name: James Miller
+Age: 41
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100067
+Diagnosis: Prostate Cancer
+Hospital: Massachusetts General Hospital
+Provider: Dr. Provider 67
+Last Visit Date: 2024-07-11
+Claim Amount: $25,100
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0068
+Name: Ava Nair
+Age: 42
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100068
+Diagnosis: COPD
+Hospital: MD Anderson Cancer Center
+Provider: Dr. Provider 68
+Last Visit Date: 2024-08-12
+Claim Amount: $25,450
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0069
+Name: William Roberts
+Age: 43
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100069
+Diagnosis: High-Risk Pregnancy
+Hospital: NewYork-Presbyterian Hospital
+Provider: Dr. Provider 69
+Last Visit Date: 2024-09-13
+Claim Amount: $25,800
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0070
+Name: Isabella Brown
+Age: 44
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100070
+Diagnosis: Epilepsy
+Hospital: Cedars-Sinai Medical Center
+Provider: Dr. Provider 70
+Last Visit Date: 2024-10-14
+Claim Amount: $26,150
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0071
+Name: Noah Taylor
+Age: 45
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100071
+Diagnosis: Rheumatoid Arthritis
+Hospital: Mayo Clinic
+Provider: Dr. Provider 71
+Last Visit Date: 2024-11-15
+Claim Amount: $26,500
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0072
+Name: Emma Johnson
+Age: 46
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100072
+Diagnosis: Sleep Apnea
+Hospital: Cleveland Clinic
+Provider: Dr. Provider 72
+Last Visit Date: 2024-12-16
+Claim Amount: $26,850
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0073
+Name: Liam Harris
+Age: 47
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100073
+Diagnosis: Type 2 Diabetes
+Hospital: Johns Hopkins Hospital
+Provider: Dr. Provider 73
+Last Visit Date: 2024-01-17
+Claim Amount: $27,200
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0074
+Name: Mia Clark
+Age: 48
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100074
+Diagnosis: Hypertension
+Hospital: Mount Sinai Hospital
+Provider: Dr. Provider 74
+Last Visit Date: 2024-02-18
+Claim Amount: $27,550
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0075
+Name: Ethan Wilson
+Age: 49
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100075
+Diagnosis: Asthma
+Hospital: Stanford Health Care
+Provider: Dr. Provider 75
+Last Visit Date: 2024-03-19
+Claim Amount: $27,900
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0076
+Name: Charlotte Patel
+Age: 50
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100076
+Diagnosis: Coronary Artery Disease
+Hospital: UCLA Medical Center
+Provider: Dr. Provider 76
+Last Visit Date: 2024-04-20
+Claim Amount: $28,250
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0077
+Name: Lucas Anderson
+Age: 51
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100077
+Diagnosis: Migraine Disorder
+Hospital: Massachusetts General Hospital
+Provider: Dr. Provider 77
+Last Visit Date: 2024-05-21
+Claim Amount: $28,600
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0078
+Name: Amelia Martinez
+Age: 52
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100078
+Diagnosis: Chronic Back Pain
+Hospital: MD Anderson Cancer Center
+Provider: Dr. Provider 78
+Last Visit Date: 2024-06-22
+Claim Amount: $28,950
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0079
+Name: Logan Lee
+Age: 53
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100079
+Diagnosis: Anxiety Disorder
+Hospital: NewYork-Presbyterian Hospital
+Provider: Dr. Provider 79
+Last Visit Date: 2024-07-23
+Claim Amount: $29,300
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0080
+Name: Harper Walker
+Age: 54
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100080
+Diagnosis: Depression
+Hospital: Cedars-Sinai Medical Center
+Provider: Dr. Provider 80
+Last Visit Date: 2024-08-24
+Claim Amount: $29,650
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0081
+Name: Aaron Collins
+Age: 55
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100081
+Diagnosis: Kidney Stones
+Hospital: Mayo Clinic
+Provider: Dr. Provider 81
+Last Visit Date: 2024-09-25
+Claim Amount: $30,000
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0082
+Name: Sophia Sharma
+Age: 56
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100082
+Diagnosis: Osteoarthritis
+Hospital: Cleveland Clinic
+Provider: Dr. Provider 82
+Last Visit Date: 2024-10-26
+Claim Amount: $30,350
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0083
+Name: Michael Miller
+Age: 57
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100083
+Diagnosis: Chronic Kidney Disease
+Hospital: Johns Hopkins Hospital
+Provider: Dr. Provider 83
+Last Visit Date: 2024-11-27
+Claim Amount: $30,700
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0084
+Name: Priya Nair
+Age: 58
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100084
+Diagnosis: Breast Cancer (Stage II)
+Hospital: Mount Sinai Hospital
+Provider: Dr. Provider 84
+Last Visit Date: 2024-12-28
+Claim Amount: $31,050
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0085
+Name: Daniel Roberts
+Age: 59
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100085
+Diagnosis: Prostate Cancer
+Hospital: Stanford Health Care
+Provider: Dr. Provider 85
+Last Visit Date: 2024-01-01
+Claim Amount: $31,400
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0086
+Name: Olivia Brown
+Age: 60
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100086
+Diagnosis: COPD
+Hospital: UCLA Medical Center
+Provider: Dr. Provider 86
+Last Visit Date: 2024-02-02
+Claim Amount: $31,750
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0087
+Name: James Taylor
+Age: 61
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100087
+Diagnosis: High-Risk Pregnancy
+Hospital: Massachusetts General Hospital
+Provider: Dr. Provider 87
+Last Visit Date: 2024-03-03
+Claim Amount: $32,100
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0088
+Name: Ava Johnson
+Age: 62
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100088
+Diagnosis: Epilepsy
+Hospital: MD Anderson Cancer Center
+Provider: Dr. Provider 88
+Last Visit Date: 2024-04-04
+Claim Amount: $32,450
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0089
+Name: William Harris
+Age: 63
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100089
+Diagnosis: Rheumatoid Arthritis
+Hospital: NewYork-Presbyterian Hospital
+Provider: Dr. Provider 89
+Last Visit Date: 2024-05-05
+Claim Amount: $32,800
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0090
+Name: Isabella Clark
+Age: 64
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100090
+Diagnosis: Sleep Apnea
+Hospital: Cedars-Sinai Medical Center
+Provider: Dr. Provider 90
+Last Visit Date: 2024-06-06
+Claim Amount: $33,150
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0091
+Name: Noah Wilson
+Age: 65
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100091
+Diagnosis: Type 2 Diabetes
+Hospital: Mayo Clinic
+Provider: Dr. Provider 91
+Last Visit Date: 2024-07-07
+Claim Amount: $33,500
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0092
+Name: Emma Patel
+Age: 66
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100092
+Diagnosis: Hypertension
+Hospital: Cleveland Clinic
+Provider: Dr. Provider 92
+Last Visit Date: 2024-08-08
+Claim Amount: $33,850
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0093
+Name: Liam Anderson
+Age: 67
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100093
+Diagnosis: Asthma
+Hospital: Johns Hopkins Hospital
+Provider: Dr. Provider 93
+Last Visit Date: 2024-09-09
+Claim Amount: $34,200
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0094
+Name: Mia Martinez
+Age: 68
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100094
+Diagnosis: Coronary Artery Disease
+Hospital: Mount Sinai Hospital
+Provider: Dr. Provider 94
+Last Visit Date: 2024-10-10
+Claim Amount: $34,550
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0095
+Name: Ethan Lee
+Age: 69
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100095
+Diagnosis: Migraine Disorder
+Hospital: Stanford Health Care
+Provider: Dr. Provider 95
+Last Visit Date: 2024-11-11
+Claim Amount: $34,900
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0096
+Name: Charlotte Walker
+Age: 70
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100096
+Diagnosis: Chronic Back Pain
+Hospital: UCLA Medical Center
+Provider: Dr. Provider 96
+Last Visit Date: 2024-12-12
+Claim Amount: $35,250
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0097
+Name: Lucas Collins
+Age: 71
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100097
+Diagnosis: Anxiety Disorder
+Hospital: Massachusetts General Hospital
+Provider: Dr. Provider 97
+Last Visit Date: 2024-01-13
+Claim Amount: $35,600
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0098
+Name: Amelia Sharma
+Age: 72
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100098
+Diagnosis: Depression
+Hospital: MD Anderson Cancer Center
+Provider: Dr. Provider 98
+Last Visit Date: 2024-02-14
+Claim Amount: $35,950
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0099
+Name: Logan Miller
+Age: 73
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100099
+Diagnosis: Kidney Stones
+Hospital: NewYork-Presbyterian Hospital
+Provider: Dr. Provider 99
+Last Visit Date: 2024-03-15
+Claim Amount: $36,300
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0100
+Name: Harper Nair
+Age: 74
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100100
+Diagnosis: Osteoarthritis
+Hospital: Cedars-Sinai Medical Center
+Provider: Dr. Provider 100
+Last Visit Date: 2024-04-16
+Claim Amount: $36,650
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0101
+Name: Aaron Roberts
+Age: 25
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100101
+Diagnosis: Chronic Kidney Disease
+Hospital: Mayo Clinic
+Provider: Dr. Provider 101
+Last Visit Date: 2024-05-17
+Claim Amount: $37,000
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0102
+Name: Sophia Brown
+Age: 26
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100102
+Diagnosis: Breast Cancer (Stage II)
+Hospital: Cleveland Clinic
+Provider: Dr. Provider 102
+Last Visit Date: 2024-06-18
+Claim Amount: $37,350
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0103
+Name: Michael Taylor
+Age: 27
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100103
+Diagnosis: Prostate Cancer
+Hospital: Johns Hopkins Hospital
+Provider: Dr. Provider 103
+Last Visit Date: 2024-07-19
+Claim Amount: $37,700
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0104
+Name: Priya Johnson
+Age: 28
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100104
+Diagnosis: COPD
+Hospital: Mount Sinai Hospital
+Provider: Dr. Provider 104
+Last Visit Date: 2024-08-20
+Claim Amount: $38,050
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0105
+Name: Daniel Harris
+Age: 29
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100105
+Diagnosis: High-Risk Pregnancy
+Hospital: Stanford Health Care
+Provider: Dr. Provider 105
+Last Visit Date: 2024-09-21
+Claim Amount: $38,400
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0106
+Name: Olivia Clark
+Age: 30
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100106
+Diagnosis: Epilepsy
+Hospital: UCLA Medical Center
+Provider: Dr. Provider 106
+Last Visit Date: 2024-10-22
+Claim Amount: $38,750
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0107
+Name: James Wilson
+Age: 31
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100107
+Diagnosis: Rheumatoid Arthritis
+Hospital: Massachusetts General Hospital
+Provider: Dr. Provider 107
+Last Visit Date: 2024-11-23
+Claim Amount: $39,100
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0108
+Name: Ava Patel
+Age: 32
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100108
+Diagnosis: Sleep Apnea
+Hospital: MD Anderson Cancer Center
+Provider: Dr. Provider 108
+Last Visit Date: 2024-12-24
+Claim Amount: $39,450
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0109
+Name: William Anderson
+Age: 33
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100109
+Diagnosis: Type 2 Diabetes
+Hospital: NewYork-Presbyterian Hospital
+Provider: Dr. Provider 109
+Last Visit Date: 2024-01-25
+Claim Amount: $39,800
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0110
+Name: Isabella Martinez
+Age: 34
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100110
+Diagnosis: Hypertension
+Hospital: Cedars-Sinai Medical Center
+Provider: Dr. Provider 110
+Last Visit Date: 2024-02-26
+Claim Amount: $40,150
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0111
+Name: Noah Lee
+Age: 35
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100111
+Diagnosis: Asthma
+Hospital: Mayo Clinic
+Provider: Dr. Provider 111
+Last Visit Date: 2024-03-27
+Claim Amount: $40,500
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0112
+Name: Emma Walker
+Age: 36
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100112
+Diagnosis: Coronary Artery Disease
+Hospital: Cleveland Clinic
+Provider: Dr. Provider 112
+Last Visit Date: 2024-04-28
+Claim Amount: $40,850
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0113
+Name: Liam Collins
+Age: 37
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100113
+Diagnosis: Migraine Disorder
+Hospital: Johns Hopkins Hospital
+Provider: Dr. Provider 113
+Last Visit Date: 2024-05-01
+Claim Amount: $41,200
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0114
+Name: Mia Sharma
+Age: 38
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100114
+Diagnosis: Chronic Back Pain
+Hospital: Mount Sinai Hospital
+Provider: Dr. Provider 114
+Last Visit Date: 2024-06-02
+Claim Amount: $41,550
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0115
+Name: Ethan Miller
+Age: 39
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100115
+Diagnosis: Anxiety Disorder
+Hospital: Stanford Health Care
+Provider: Dr. Provider 115
+Last Visit Date: 2024-07-03
+Claim Amount: $41,900
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0116
+Name: Charlotte Nair
+Age: 40
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100116
+Diagnosis: Depression
+Hospital: UCLA Medical Center
+Provider: Dr. Provider 116
+Last Visit Date: 2024-08-04
+Claim Amount: $42,250
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0117
+Name: Lucas Roberts
+Age: 41
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100117
+Diagnosis: Kidney Stones
+Hospital: Massachusetts General Hospital
+Provider: Dr. Provider 117
+Last Visit Date: 2024-09-05
+Claim Amount: $42,600
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0118
+Name: Amelia Brown
+Age: 42
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100118
+Diagnosis: Osteoarthritis
+Hospital: MD Anderson Cancer Center
+Provider: Dr. Provider 118
+Last Visit Date: 2024-10-06
+Claim Amount: $42,950
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0119
+Name: Logan Taylor
+Age: 43
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100119
+Diagnosis: Chronic Kidney Disease
+Hospital: NewYork-Presbyterian Hospital
+Provider: Dr. Provider 119
+Last Visit Date: 2024-11-07
+Claim Amount: $43,300
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0120
+Name: Harper Johnson
+Age: 44
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100120
+Diagnosis: Breast Cancer (Stage II)
+Hospital: Cedars-Sinai Medical Center
+Provider: Dr. Provider 120
+Last Visit Date: 2024-12-08
+Claim Amount: $43,650
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0121
+Name: Aaron Harris
+Age: 45
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100121
+Diagnosis: Prostate Cancer
+Hospital: Mayo Clinic
+Provider: Dr. Provider 121
+Last Visit Date: 2024-01-09
+Claim Amount: $44,000
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0122
+Name: Sophia Clark
+Age: 46
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100122
+Diagnosis: COPD
+Hospital: Cleveland Clinic
+Provider: Dr. Provider 122
+Last Visit Date: 2024-02-10
+Claim Amount: $44,350
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0123
+Name: Michael Wilson
+Age: 47
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100123
+Diagnosis: High-Risk Pregnancy
+Hospital: Johns Hopkins Hospital
+Provider: Dr. Provider 123
+Last Visit Date: 2024-03-11
+Claim Amount: $44,700
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0124
+Name: Priya Patel
+Age: 48
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100124
+Diagnosis: Epilepsy
+Hospital: Mount Sinai Hospital
+Provider: Dr. Provider 124
+Last Visit Date: 2024-04-12
+Claim Amount: $45,050
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0125
+Name: Daniel Anderson
+Age: 49
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100125
+Diagnosis: Rheumatoid Arthritis
+Hospital: Stanford Health Care
+Provider: Dr. Provider 125
+Last Visit Date: 2024-05-13
+Claim Amount: $45,400
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0126
+Name: Olivia Martinez
+Age: 50
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100126
+Diagnosis: Sleep Apnea
+Hospital: UCLA Medical Center
+Provider: Dr. Provider 126
+Last Visit Date: 2024-06-14
+Claim Amount: $45,750
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0127
+Name: James Lee
+Age: 51
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100127
+Diagnosis: Type 2 Diabetes
+Hospital: Massachusetts General Hospital
+Provider: Dr. Provider 127
+Last Visit Date: 2024-07-15
+Claim Amount: $46,100
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0128
+Name: Ava Walker
+Age: 52
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100128
+Diagnosis: Hypertension
+Hospital: MD Anderson Cancer Center
+Provider: Dr. Provider 128
+Last Visit Date: 2024-08-16
+Claim Amount: $46,450
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0129
+Name: William Collins
+Age: 53
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100129
+Diagnosis: Asthma
+Hospital: NewYork-Presbyterian Hospital
+Provider: Dr. Provider 129
+Last Visit Date: 2024-09-17
+Claim Amount: $46,800
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0130
+Name: Isabella Sharma
+Age: 54
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100130
+Diagnosis: Coronary Artery Disease
+Hospital: Cedars-Sinai Medical Center
+Provider: Dr. Provider 130
+Last Visit Date: 2024-10-18
+Claim Amount: $47,150
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0131
+Name: Noah Miller
+Age: 55
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100131
+Diagnosis: Migraine Disorder
+Hospital: Mayo Clinic
+Provider: Dr. Provider 131
+Last Visit Date: 2024-11-19
+Claim Amount: $47,500
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0132
+Name: Emma Nair
+Age: 56
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100132
+Diagnosis: Chronic Back Pain
+Hospital: Cleveland Clinic
+Provider: Dr. Provider 132
+Last Visit Date: 2024-12-20
+Claim Amount: $47,850
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0133
+Name: Liam Roberts
+Age: 57
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100133
+Diagnosis: Anxiety Disorder
+Hospital: Johns Hopkins Hospital
+Provider: Dr. Provider 133
+Last Visit Date: 2024-01-21
+Claim Amount: $48,200
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0134
+Name: Mia Brown
+Age: 58
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100134
+Diagnosis: Depression
+Hospital: Mount Sinai Hospital
+Provider: Dr. Provider 134
+Last Visit Date: 2024-02-22
+Claim Amount: $48,550
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0135
+Name: Ethan Taylor
+Age: 59
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100135
+Diagnosis: Kidney Stones
+Hospital: Stanford Health Care
+Provider: Dr. Provider 135
+Last Visit Date: 2024-03-23
+Claim Amount: $48,900
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0136
+Name: Charlotte Johnson
+Age: 60
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100136
+Diagnosis: Osteoarthritis
+Hospital: UCLA Medical Center
+Provider: Dr. Provider 136
+Last Visit Date: 2024-04-24
+Claim Amount: $49,250
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0137
+Name: Lucas Harris
+Age: 61
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100137
+Diagnosis: Chronic Kidney Disease
+Hospital: Massachusetts General Hospital
+Provider: Dr. Provider 137
+Last Visit Date: 2024-05-25
+Claim Amount: $49,600
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0138
+Name: Amelia Clark
+Age: 62
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100138
+Diagnosis: Breast Cancer (Stage II)
+Hospital: MD Anderson Cancer Center
+Provider: Dr. Provider 138
+Last Visit Date: 2024-06-26
+Claim Amount: $49,950
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0139
+Name: Logan Wilson
+Age: 63
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100139
+Diagnosis: Prostate Cancer
+Hospital: NewYork-Presbyterian Hospital
+Provider: Dr. Provider 139
+Last Visit Date: 2024-07-27
+Claim Amount: $50,300
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0140
+Name: Harper Patel
+Age: 64
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100140
+Diagnosis: COPD
+Hospital: Cedars-Sinai Medical Center
+Provider: Dr. Provider 140
+Last Visit Date: 2024-08-28
+Claim Amount: $50,650
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0141
+Name: Aaron Anderson
+Age: 65
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100141
+Diagnosis: High-Risk Pregnancy
+Hospital: Mayo Clinic
+Provider: Dr. Provider 141
+Last Visit Date: 2024-09-01
+Claim Amount: $51,000
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0142
+Name: Sophia Martinez
+Age: 66
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100142
+Diagnosis: Epilepsy
+Hospital: Cleveland Clinic
+Provider: Dr. Provider 142
+Last Visit Date: 2024-10-02
+Claim Amount: $51,350
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0143
+Name: Michael Lee
+Age: 67
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100143
+Diagnosis: Rheumatoid Arthritis
+Hospital: Johns Hopkins Hospital
+Provider: Dr. Provider 143
+Last Visit Date: 2024-11-03
+Claim Amount: $51,700
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0144
+Name: Priya Walker
+Age: 68
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100144
+Diagnosis: Sleep Apnea
+Hospital: Mount Sinai Hospital
+Provider: Dr. Provider 144
+Last Visit Date: 2024-12-04
+Claim Amount: $52,050
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0145
+Name: Daniel Collins
+Age: 69
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100145
+Diagnosis: Type 2 Diabetes
+Hospital: Stanford Health Care
+Provider: Dr. Provider 145
+Last Visit Date: 2024-01-05
+Claim Amount: $52,400
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0146
+Name: Olivia Sharma
+Age: 70
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100146
+Diagnosis: Hypertension
+Hospital: UCLA Medical Center
+Provider: Dr. Provider 146
+Last Visit Date: 2024-02-06
+Claim Amount: $52,750
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0147
+Name: James Miller
+Age: 71
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100147
+Diagnosis: Asthma
+Hospital: Massachusetts General Hospital
+Provider: Dr. Provider 147
+Last Visit Date: 2024-03-07
+Claim Amount: $53,100
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0148
+Name: Ava Nair
+Age: 72
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100148
+Diagnosis: Coronary Artery Disease
+Hospital: MD Anderson Cancer Center
+Provider: Dr. Provider 148
+Last Visit Date: 2024-04-08
+Claim Amount: $53,450
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0149
+Name: William Roberts
+Age: 73
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100149
+Diagnosis: Migraine Disorder
+Hospital: NewYork-Presbyterian Hospital
+Provider: Dr. Provider 149
+Last Visit Date: 2024-05-09
+Claim Amount: $53,800
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0150
+Name: Isabella Brown
+Age: 74
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100150
+Diagnosis: Chronic Back Pain
+Hospital: Cedars-Sinai Medical Center
+Provider: Dr. Provider 150
+Last Visit Date: 2024-06-10
+Claim Amount: $54,150
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0151
+Name: Noah Taylor
+Age: 25
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100151
+Diagnosis: Anxiety Disorder
+Hospital: Mayo Clinic
+Provider: Dr. Provider 151
+Last Visit Date: 2024-07-11
+Claim Amount: $54,500
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0152
+Name: Emma Johnson
+Age: 26
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100152
+Diagnosis: Depression
+Hospital: Cleveland Clinic
+Provider: Dr. Provider 152
+Last Visit Date: 2024-08-12
+Claim Amount: $54,850
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0153
+Name: Liam Harris
+Age: 27
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100153
+Diagnosis: Kidney Stones
+Hospital: Johns Hopkins Hospital
+Provider: Dr. Provider 153
+Last Visit Date: 2024-09-13
+Claim Amount: $55,200
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0154
+Name: Mia Clark
+Age: 28
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100154
+Diagnosis: Osteoarthritis
+Hospital: Mount Sinai Hospital
+Provider: Dr. Provider 154
+Last Visit Date: 2024-10-14
+Claim Amount: $55,550
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0155
+Name: Ethan Wilson
+Age: 29
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100155
+Diagnosis: Chronic Kidney Disease
+Hospital: Stanford Health Care
+Provider: Dr. Provider 155
+Last Visit Date: 2024-11-15
+Claim Amount: $55,900
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0156
+Name: Charlotte Patel
+Age: 30
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100156
+Diagnosis: Breast Cancer (Stage II)
+Hospital: UCLA Medical Center
+Provider: Dr. Provider 156
+Last Visit Date: 2024-12-16
+Claim Amount: $56,250
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0157
+Name: Lucas Anderson
+Age: 31
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100157
+Diagnosis: Prostate Cancer
+Hospital: Massachusetts General Hospital
+Provider: Dr. Provider 157
+Last Visit Date: 2024-01-17
+Claim Amount: $56,600
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0158
+Name: Amelia Martinez
+Age: 32
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100158
+Diagnosis: COPD
+Hospital: MD Anderson Cancer Center
+Provider: Dr. Provider 158
+Last Visit Date: 2024-02-18
+Claim Amount: $56,950
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0159
+Name: Logan Lee
+Age: 33
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100159
+Diagnosis: High-Risk Pregnancy
+Hospital: NewYork-Presbyterian Hospital
+Provider: Dr. Provider 159
+Last Visit Date: 2024-03-19
+Claim Amount: $57,300
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0160
+Name: Harper Walker
+Age: 34
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100160
+Diagnosis: Epilepsy
+Hospital: Cedars-Sinai Medical Center
+Provider: Dr. Provider 160
+Last Visit Date: 2024-04-20
+Claim Amount: $57,650
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0161
+Name: Aaron Collins
+Age: 35
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100161
+Diagnosis: Rheumatoid Arthritis
+Hospital: Mayo Clinic
+Provider: Dr. Provider 161
+Last Visit Date: 2024-05-21
+Claim Amount: $58,000
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0162
+Name: Sophia Sharma
+Age: 36
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100162
+Diagnosis: Sleep Apnea
+Hospital: Cleveland Clinic
+Provider: Dr. Provider 162
+Last Visit Date: 2024-06-22
+Claim Amount: $58,350
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0163
+Name: Michael Miller
+Age: 37
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100163
+Diagnosis: Type 2 Diabetes
+Hospital: Johns Hopkins Hospital
+Provider: Dr. Provider 163
+Last Visit Date: 2024-07-23
+Claim Amount: $58,700
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0164
+Name: Priya Nair
+Age: 38
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100164
+Diagnosis: Hypertension
+Hospital: Mount Sinai Hospital
+Provider: Dr. Provider 164
+Last Visit Date: 2024-08-24
+Claim Amount: $59,050
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0165
+Name: Daniel Roberts
+Age: 39
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100165
+Diagnosis: Asthma
+Hospital: Stanford Health Care
+Provider: Dr. Provider 165
+Last Visit Date: 2024-09-25
+Claim Amount: $59,400
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0166
+Name: Olivia Brown
+Age: 40
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100166
+Diagnosis: Coronary Artery Disease
+Hospital: UCLA Medical Center
+Provider: Dr. Provider 166
+Last Visit Date: 2024-10-26
+Claim Amount: $59,750
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0167
+Name: James Taylor
+Age: 41
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100167
+Diagnosis: Migraine Disorder
+Hospital: Massachusetts General Hospital
+Provider: Dr. Provider 167
+Last Visit Date: 2024-11-27
+Claim Amount: $60,100
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0168
+Name: Ava Johnson
+Age: 42
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100168
+Diagnosis: Chronic Back Pain
+Hospital: MD Anderson Cancer Center
+Provider: Dr. Provider 168
+Last Visit Date: 2024-12-28
+Claim Amount: $60,450
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0169
+Name: William Harris
+Age: 43
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100169
+Diagnosis: Anxiety Disorder
+Hospital: NewYork-Presbyterian Hospital
+Provider: Dr. Provider 169
+Last Visit Date: 2024-01-01
+Claim Amount: $60,800
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0170
+Name: Isabella Clark
+Age: 44
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100170
+Diagnosis: Depression
+Hospital: Cedars-Sinai Medical Center
+Provider: Dr. Provider 170
+Last Visit Date: 2024-02-02
+Claim Amount: $61,150
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0171
+Name: Noah Wilson
+Age: 45
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100171
+Diagnosis: Kidney Stones
+Hospital: Mayo Clinic
+Provider: Dr. Provider 171
+Last Visit Date: 2024-03-03
+Claim Amount: $61,500
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0172
+Name: Emma Patel
+Age: 46
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100172
+Diagnosis: Osteoarthritis
+Hospital: Cleveland Clinic
+Provider: Dr. Provider 172
+Last Visit Date: 2024-04-04
+Claim Amount: $61,850
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0173
+Name: Liam Anderson
+Age: 47
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100173
+Diagnosis: Chronic Kidney Disease
+Hospital: Johns Hopkins Hospital
+Provider: Dr. Provider 173
+Last Visit Date: 2024-05-05
+Claim Amount: $62,200
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0174
+Name: Mia Martinez
+Age: 48
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100174
+Diagnosis: Breast Cancer (Stage II)
+Hospital: Mount Sinai Hospital
+Provider: Dr. Provider 174
+Last Visit Date: 2024-06-06
+Claim Amount: $62,550
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0175
+Name: Ethan Lee
+Age: 49
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100175
+Diagnosis: Prostate Cancer
+Hospital: Stanford Health Care
+Provider: Dr. Provider 175
+Last Visit Date: 2024-07-07
+Claim Amount: $62,900
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0176
+Name: Charlotte Walker
+Age: 50
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100176
+Diagnosis: COPD
+Hospital: UCLA Medical Center
+Provider: Dr. Provider 176
+Last Visit Date: 2024-08-08
+Claim Amount: $63,250
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0177
+Name: Lucas Collins
+Age: 51
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100177
+Diagnosis: High-Risk Pregnancy
+Hospital: Massachusetts General Hospital
+Provider: Dr. Provider 177
+Last Visit Date: 2024-09-09
+Claim Amount: $63,600
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0178
+Name: Amelia Sharma
+Age: 52
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100178
+Diagnosis: Epilepsy
+Hospital: MD Anderson Cancer Center
+Provider: Dr. Provider 178
+Last Visit Date: 2024-10-10
+Claim Amount: $63,950
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0179
+Name: Logan Miller
+Age: 53
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100179
+Diagnosis: Rheumatoid Arthritis
+Hospital: NewYork-Presbyterian Hospital
+Provider: Dr. Provider 179
+Last Visit Date: 2024-11-11
+Claim Amount: $64,300
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0180
+Name: Harper Nair
+Age: 54
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100180
+Diagnosis: Sleep Apnea
+Hospital: Cedars-Sinai Medical Center
+Provider: Dr. Provider 180
+Last Visit Date: 2024-12-12
+Claim Amount: $64,650
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0181
+Name: Aaron Roberts
+Age: 55
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100181
+Diagnosis: Type 2 Diabetes
+Hospital: Mayo Clinic
+Provider: Dr. Provider 181
+Last Visit Date: 2024-01-13
+Claim Amount: $65,000
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0182
+Name: Sophia Brown
+Age: 56
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100182
+Diagnosis: Hypertension
+Hospital: Cleveland Clinic
+Provider: Dr. Provider 182
+Last Visit Date: 2024-02-14
+Claim Amount: $65,350
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0183
+Name: Michael Taylor
+Age: 57
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100183
+Diagnosis: Asthma
+Hospital: Johns Hopkins Hospital
+Provider: Dr. Provider 183
+Last Visit Date: 2024-03-15
+Claim Amount: $65,700
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0184
+Name: Priya Johnson
+Age: 58
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100184
+Diagnosis: Coronary Artery Disease
+Hospital: Mount Sinai Hospital
+Provider: Dr. Provider 184
+Last Visit Date: 2024-04-16
+Claim Amount: $66,050
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0185
+Name: Daniel Harris
+Age: 59
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100185
+Diagnosis: Migraine Disorder
+Hospital: Stanford Health Care
+Provider: Dr. Provider 185
+Last Visit Date: 2024-05-17
+Claim Amount: $66,400
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0186
+Name: Olivia Clark
+Age: 60
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100186
+Diagnosis: Chronic Back Pain
+Hospital: UCLA Medical Center
+Provider: Dr. Provider 186
+Last Visit Date: 2024-06-18
+Claim Amount: $66,750
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0187
+Name: James Wilson
+Age: 61
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100187
+Diagnosis: Anxiety Disorder
+Hospital: Massachusetts General Hospital
+Provider: Dr. Provider 187
+Last Visit Date: 2024-07-19
+Claim Amount: $67,100
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0188
+Name: Ava Patel
+Age: 62
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100188
+Diagnosis: Depression
+Hospital: MD Anderson Cancer Center
+Provider: Dr. Provider 188
+Last Visit Date: 2024-08-20
+Claim Amount: $67,450
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0189
+Name: William Anderson
+Age: 63
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100189
+Diagnosis: Kidney Stones
+Hospital: NewYork-Presbyterian Hospital
+Provider: Dr. Provider 189
+Last Visit Date: 2024-09-21
+Claim Amount: $67,800
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0190
+Name: Isabella Martinez
+Age: 64
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100190
+Diagnosis: Osteoarthritis
+Hospital: Cedars-Sinai Medical Center
+Provider: Dr. Provider 190
+Last Visit Date: 2024-10-22
+Claim Amount: $68,150
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0191
+Name: Noah Lee
+Age: 65
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100191
+Diagnosis: Chronic Kidney Disease
+Hospital: Mayo Clinic
+Provider: Dr. Provider 191
+Last Visit Date: 2024-11-23
+Claim Amount: $68,500
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0192
+Name: Emma Walker
+Age: 66
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100192
+Diagnosis: Breast Cancer (Stage II)
+Hospital: Cleveland Clinic
+Provider: Dr. Provider 192
+Last Visit Date: 2024-12-24
+Claim Amount: $68,850
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0193
+Name: Liam Collins
+Age: 67
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100193
+Diagnosis: Prostate Cancer
+Hospital: Johns Hopkins Hospital
+Provider: Dr. Provider 193
+Last Visit Date: 2024-01-25
+Claim Amount: $69,200
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0194
+Name: Mia Sharma
+Age: 68
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100194
+Diagnosis: COPD
+Hospital: Mount Sinai Hospital
+Provider: Dr. Provider 194
+Last Visit Date: 2024-02-26
+Claim Amount: $69,550
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0195
+Name: Ethan Miller
+Age: 69
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100195
+Diagnosis: High-Risk Pregnancy
+Hospital: Stanford Health Care
+Provider: Dr. Provider 195
+Last Visit Date: 2024-03-27
+Claim Amount: $69,900
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0196
+Name: Charlotte Nair
+Age: 70
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100196
+Diagnosis: Epilepsy
+Hospital: UCLA Medical Center
+Provider: Dr. Provider 196
+Last Visit Date: 2024-04-28
+Claim Amount: $70,250
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0197
+Name: Lucas Roberts
+Age: 71
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100197
+Diagnosis: Rheumatoid Arthritis
+Hospital: Massachusetts General Hospital
+Provider: Dr. Provider 197
+Last Visit Date: 2024-05-01
+Claim Amount: $70,600
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0198
+Name: Amelia Brown
+Age: 72
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100198
+Diagnosis: Sleep Apnea
+Hospital: MD Anderson Cancer Center
+Provider: Dr. Provider 198
+Last Visit Date: 2024-06-02
+Claim Amount: $70,950
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0199
+Name: Logan Taylor
+Age: 73
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100199
+Diagnosis: Type 2 Diabetes
+Hospital: NewYork-Presbyterian Hospital
+Provider: Dr. Provider 199
+Last Visit Date: 2024-07-03
+Claim Amount: $71,300
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0200
+Name: Harper Johnson
+Age: 74
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100200
+Diagnosis: Hypertension
+Hospital: Cedars-Sinai Medical Center
+Provider: Dr. Provider 200
+Last Visit Date: 2024-08-04
+Claim Amount: $71,650
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0201
+Name: Aaron Harris
+Age: 25
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100201
+Diagnosis: Asthma
+Hospital: Mayo Clinic
+Provider: Dr. Provider 201
+Last Visit Date: 2024-09-05
+Claim Amount: $72,000
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0202
+Name: Sophia Clark
+Age: 26
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100202
+Diagnosis: Coronary Artery Disease
+Hospital: Cleveland Clinic
+Provider: Dr. Provider 202
+Last Visit Date: 2024-10-06
+Claim Amount: $72,350
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0203
+Name: Michael Wilson
+Age: 27
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100203
+Diagnosis: Migraine Disorder
+Hospital: Johns Hopkins Hospital
+Provider: Dr. Provider 203
+Last Visit Date: 2024-11-07
+Claim Amount: $72,700
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0204
+Name: Priya Patel
+Age: 28
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100204
+Diagnosis: Chronic Back Pain
+Hospital: Mount Sinai Hospital
+Provider: Dr. Provider 204
+Last Visit Date: 2024-12-08
+Claim Amount: $73,050
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0205
+Name: Daniel Anderson
+Age: 29
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100205
+Diagnosis: Anxiety Disorder
+Hospital: Stanford Health Care
+Provider: Dr. Provider 205
+Last Visit Date: 2024-01-09
+Claim Amount: $73,400
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0206
+Name: Olivia Martinez
+Age: 30
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100206
+Diagnosis: Depression
+Hospital: UCLA Medical Center
+Provider: Dr. Provider 206
+Last Visit Date: 2024-02-10
+Claim Amount: $73,750
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0207
+Name: James Lee
+Age: 31
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100207
+Diagnosis: Kidney Stones
+Hospital: Massachusetts General Hospital
+Provider: Dr. Provider 207
+Last Visit Date: 2024-03-11
+Claim Amount: $74,100
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0208
+Name: Ava Walker
+Age: 32
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100208
+Diagnosis: Osteoarthritis
+Hospital: MD Anderson Cancer Center
+Provider: Dr. Provider 208
+Last Visit Date: 2024-04-12
+Claim Amount: $74,450
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0209
+Name: William Collins
+Age: 33
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100209
+Diagnosis: Chronic Kidney Disease
+Hospital: NewYork-Presbyterian Hospital
+Provider: Dr. Provider 209
+Last Visit Date: 2024-05-13
+Claim Amount: $74,800
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0210
+Name: Isabella Sharma
+Age: 34
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100210
+Diagnosis: Breast Cancer (Stage II)
+Hospital: Cedars-Sinai Medical Center
+Provider: Dr. Provider 210
+Last Visit Date: 2024-06-14
+Claim Amount: $75,150
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0211
+Name: Noah Miller
+Age: 35
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100211
+Diagnosis: Prostate Cancer
+Hospital: Mayo Clinic
+Provider: Dr. Provider 211
+Last Visit Date: 2024-07-15
+Claim Amount: $75,500
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0212
+Name: Emma Nair
+Age: 36
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100212
+Diagnosis: COPD
+Hospital: Cleveland Clinic
+Provider: Dr. Provider 212
+Last Visit Date: 2024-08-16
+Claim Amount: $75,850
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0213
+Name: Liam Roberts
+Age: 37
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100213
+Diagnosis: High-Risk Pregnancy
+Hospital: Johns Hopkins Hospital
+Provider: Dr. Provider 213
+Last Visit Date: 2024-09-17
+Claim Amount: $76,200
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0214
+Name: Mia Brown
+Age: 38
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100214
+Diagnosis: Epilepsy
+Hospital: Mount Sinai Hospital
+Provider: Dr. Provider 214
+Last Visit Date: 2024-10-18
+Claim Amount: $76,550
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0215
+Name: Ethan Taylor
+Age: 39
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100215
+Diagnosis: Rheumatoid Arthritis
+Hospital: Stanford Health Care
+Provider: Dr. Provider 215
+Last Visit Date: 2024-11-19
+Claim Amount: $76,900
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0216
+Name: Charlotte Johnson
+Age: 40
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100216
+Diagnosis: Sleep Apnea
+Hospital: UCLA Medical Center
+Provider: Dr. Provider 216
+Last Visit Date: 2024-12-20
+Claim Amount: $77,250
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0217
+Name: Lucas Harris
+Age: 41
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100217
+Diagnosis: Type 2 Diabetes
+Hospital: Massachusetts General Hospital
+Provider: Dr. Provider 217
+Last Visit Date: 2024-01-21
+Claim Amount: $77,600
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0218
+Name: Amelia Clark
+Age: 42
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100218
+Diagnosis: Hypertension
+Hospital: MD Anderson Cancer Center
+Provider: Dr. Provider 218
+Last Visit Date: 2024-02-22
+Claim Amount: $77,950
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0219
+Name: Logan Wilson
+Age: 43
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100219
+Diagnosis: Asthma
+Hospital: NewYork-Presbyterian Hospital
+Provider: Dr. Provider 219
+Last Visit Date: 2024-03-23
+Claim Amount: $78,300
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0220
+Name: Harper Patel
+Age: 44
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100220
+Diagnosis: Coronary Artery Disease
+Hospital: Cedars-Sinai Medical Center
+Provider: Dr. Provider 220
+Last Visit Date: 2024-04-24
+Claim Amount: $78,650
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0221
+Name: Aaron Anderson
+Age: 45
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100221
+Diagnosis: Migraine Disorder
+Hospital: Mayo Clinic
+Provider: Dr. Provider 221
+Last Visit Date: 2024-05-25
+Claim Amount: $79,000
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0222
+Name: Sophia Martinez
+Age: 46
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100222
+Diagnosis: Chronic Back Pain
+Hospital: Cleveland Clinic
+Provider: Dr. Provider 222
+Last Visit Date: 2024-06-26
+Claim Amount: $79,350
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0223
+Name: Michael Lee
+Age: 47
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100223
+Diagnosis: Anxiety Disorder
+Hospital: Johns Hopkins Hospital
+Provider: Dr. Provider 223
+Last Visit Date: 2024-07-27
+Claim Amount: $79,700
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0224
+Name: Priya Walker
+Age: 48
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100224
+Diagnosis: Depression
+Hospital: Mount Sinai Hospital
+Provider: Dr. Provider 224
+Last Visit Date: 2024-08-28
+Claim Amount: $80,050
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0225
+Name: Daniel Collins
+Age: 49
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100225
+Diagnosis: Kidney Stones
+Hospital: Stanford Health Care
+Provider: Dr. Provider 225
+Last Visit Date: 2024-09-01
+Claim Amount: $80,400
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0226
+Name: Olivia Sharma
+Age: 50
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100226
+Diagnosis: Osteoarthritis
+Hospital: UCLA Medical Center
+Provider: Dr. Provider 226
+Last Visit Date: 2024-10-02
+Claim Amount: $80,750
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0227
+Name: James Miller
+Age: 51
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100227
+Diagnosis: Chronic Kidney Disease
+Hospital: Massachusetts General Hospital
+Provider: Dr. Provider 227
+Last Visit Date: 2024-11-03
+Claim Amount: $81,100
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0228
+Name: Ava Nair
+Age: 52
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100228
+Diagnosis: Breast Cancer (Stage II)
+Hospital: MD Anderson Cancer Center
+Provider: Dr. Provider 228
+Last Visit Date: 2024-12-04
+Claim Amount: $81,450
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0229
+Name: William Roberts
+Age: 53
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100229
+Diagnosis: Prostate Cancer
+Hospital: NewYork-Presbyterian Hospital
+Provider: Dr. Provider 229
+Last Visit Date: 2024-01-05
+Claim Amount: $81,800
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0230
+Name: Isabella Brown
+Age: 54
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100230
+Diagnosis: COPD
+Hospital: Cedars-Sinai Medical Center
+Provider: Dr. Provider 230
+Last Visit Date: 2024-02-06
+Claim Amount: $82,150
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0231
+Name: Noah Taylor
+Age: 55
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100231
+Diagnosis: High-Risk Pregnancy
+Hospital: Mayo Clinic
+Provider: Dr. Provider 231
+Last Visit Date: 2024-03-07
+Claim Amount: $82,500
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0232
+Name: Emma Johnson
+Age: 56
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100232
+Diagnosis: Epilepsy
+Hospital: Cleveland Clinic
+Provider: Dr. Provider 232
+Last Visit Date: 2024-04-08
+Claim Amount: $82,850
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0233
+Name: Liam Harris
+Age: 57
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100233
+Diagnosis: Rheumatoid Arthritis
+Hospital: Johns Hopkins Hospital
+Provider: Dr. Provider 233
+Last Visit Date: 2024-05-09
+Claim Amount: $83,200
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0234
+Name: Mia Clark
+Age: 58
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100234
+Diagnosis: Sleep Apnea
+Hospital: Mount Sinai Hospital
+Provider: Dr. Provider 234
+Last Visit Date: 2024-06-10
+Claim Amount: $83,550
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0235
+Name: Ethan Wilson
+Age: 59
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100235
+Diagnosis: Type 2 Diabetes
+Hospital: Stanford Health Care
+Provider: Dr. Provider 235
+Last Visit Date: 2024-07-11
+Claim Amount: $83,900
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0236
+Name: Charlotte Patel
+Age: 60
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100236
+Diagnosis: Hypertension
+Hospital: UCLA Medical Center
+Provider: Dr. Provider 236
+Last Visit Date: 2024-08-12
+Claim Amount: $84,250
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0237
+Name: Lucas Anderson
+Age: 61
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100237
+Diagnosis: Asthma
+Hospital: Massachusetts General Hospital
+Provider: Dr. Provider 237
+Last Visit Date: 2024-09-13
+Claim Amount: $84,600
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0238
+Name: Amelia Martinez
+Age: 62
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100238
+Diagnosis: Coronary Artery Disease
+Hospital: MD Anderson Cancer Center
+Provider: Dr. Provider 238
+Last Visit Date: 2024-10-14
+Claim Amount: $84,950
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0239
+Name: Logan Lee
+Age: 63
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100239
+Diagnosis: Migraine Disorder
+Hospital: NewYork-Presbyterian Hospital
+Provider: Dr. Provider 239
+Last Visit Date: 2024-11-15
+Claim Amount: $85,300
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0240
+Name: Harper Walker
+Age: 64
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100240
+Diagnosis: Chronic Back Pain
+Hospital: Cedars-Sinai Medical Center
+Provider: Dr. Provider 240
+Last Visit Date: 2024-12-16
+Claim Amount: $85,650
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0241
+Name: Aaron Collins
+Age: 65
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100241
+Diagnosis: Anxiety Disorder
+Hospital: Mayo Clinic
+Provider: Dr. Provider 241
+Last Visit Date: 2024-01-17
+Claim Amount: $86,000
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0242
+Name: Sophia Sharma
+Age: 66
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100242
+Diagnosis: Depression
+Hospital: Cleveland Clinic
+Provider: Dr. Provider 242
+Last Visit Date: 2024-02-18
+Claim Amount: $86,350
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0243
+Name: Michael Miller
+Age: 67
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100243
+Diagnosis: Kidney Stones
+Hospital: Johns Hopkins Hospital
+Provider: Dr. Provider 243
+Last Visit Date: 2024-03-19
+Claim Amount: $86,700
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0244
+Name: Priya Nair
+Age: 68
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100244
+Diagnosis: Osteoarthritis
+Hospital: Mount Sinai Hospital
+Provider: Dr. Provider 244
+Last Visit Date: 2024-04-20
+Claim Amount: $87,050
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0245
+Name: Daniel Roberts
+Age: 69
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100245
+Diagnosis: Chronic Kidney Disease
+Hospital: Stanford Health Care
+Provider: Dr. Provider 245
+Last Visit Date: 2024-05-21
+Claim Amount: $87,400
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0246
+Name: Olivia Brown
+Age: 70
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100246
+Diagnosis: Breast Cancer (Stage II)
+Hospital: UCLA Medical Center
+Provider: Dr. Provider 246
+Last Visit Date: 2024-06-22
+Claim Amount: $87,750
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0247
+Name: James Taylor
+Age: 71
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100247
+Diagnosis: Prostate Cancer
+Hospital: Massachusetts General Hospital
+Provider: Dr. Provider 247
+Last Visit Date: 2024-07-23
+Claim Amount: $88,100
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0248
+Name: Ava Johnson
+Age: 72
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100248
+Diagnosis: COPD
+Hospital: MD Anderson Cancer Center
+Provider: Dr. Provider 248
+Last Visit Date: 2024-08-24
+Claim Amount: $88,450
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0249
+Name: William Harris
+Age: 73
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100249
+Diagnosis: High-Risk Pregnancy
+Hospital: NewYork-Presbyterian Hospital
+Provider: Dr. Provider 249
+Last Visit Date: 2024-09-25
+Claim Amount: $88,800
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0250
+Name: Isabella Clark
+Age: 74
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100250
+Diagnosis: Epilepsy
+Hospital: Cedars-Sinai Medical Center
+Provider: Dr. Provider 250
+Last Visit Date: 2024-10-26
+Claim Amount: $89,150
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0251
+Name: Noah Wilson
+Age: 25
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100251
+Diagnosis: Rheumatoid Arthritis
+Hospital: Mayo Clinic
+Provider: Dr. Provider 251
+Last Visit Date: 2024-11-27
+Claim Amount: $89,500
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0252
+Name: Emma Patel
+Age: 26
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100252
+Diagnosis: Sleep Apnea
+Hospital: Cleveland Clinic
+Provider: Dr. Provider 252
+Last Visit Date: 2024-12-28
+Claim Amount: $89,850
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0253
+Name: Liam Anderson
+Age: 27
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100253
+Diagnosis: Type 2 Diabetes
+Hospital: Johns Hopkins Hospital
+Provider: Dr. Provider 253
+Last Visit Date: 2024-01-01
+Claim Amount: $90,200
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0254
+Name: Mia Martinez
+Age: 28
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100254
+Diagnosis: Hypertension
+Hospital: Mount Sinai Hospital
+Provider: Dr. Provider 254
+Last Visit Date: 2024-02-02
+Claim Amount: $90,550
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0255
+Name: Ethan Lee
+Age: 29
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100255
+Diagnosis: Asthma
+Hospital: Stanford Health Care
+Provider: Dr. Provider 255
+Last Visit Date: 2024-03-03
+Claim Amount: $90,900
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0256
+Name: Charlotte Walker
+Age: 30
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100256
+Diagnosis: Coronary Artery Disease
+Hospital: UCLA Medical Center
+Provider: Dr. Provider 256
+Last Visit Date: 2024-04-04
+Claim Amount: $91,250
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0257
+Name: Lucas Collins
+Age: 31
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100257
+Diagnosis: Migraine Disorder
+Hospital: Massachusetts General Hospital
+Provider: Dr. Provider 257
+Last Visit Date: 2024-05-05
+Claim Amount: $91,600
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0258
+Name: Amelia Sharma
+Age: 32
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100258
+Diagnosis: Chronic Back Pain
+Hospital: MD Anderson Cancer Center
+Provider: Dr. Provider 258
+Last Visit Date: 2024-06-06
+Claim Amount: $91,950
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0259
+Name: Logan Miller
+Age: 33
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100259
+Diagnosis: Anxiety Disorder
+Hospital: NewYork-Presbyterian Hospital
+Provider: Dr. Provider 259
+Last Visit Date: 2024-07-07
+Claim Amount: $92,300
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0260
+Name: Harper Nair
+Age: 34
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100260
+Diagnosis: Depression
+Hospital: Cedars-Sinai Medical Center
+Provider: Dr. Provider 260
+Last Visit Date: 2024-08-08
+Claim Amount: $92,650
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0261
+Name: Aaron Roberts
+Age: 35
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100261
+Diagnosis: Kidney Stones
+Hospital: Mayo Clinic
+Provider: Dr. Provider 261
+Last Visit Date: 2024-09-09
+Claim Amount: $93,000
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0262
+Name: Sophia Brown
+Age: 36
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100262
+Diagnosis: Osteoarthritis
+Hospital: Cleveland Clinic
+Provider: Dr. Provider 262
+Last Visit Date: 2024-10-10
+Claim Amount: $93,350
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0263
+Name: Michael Taylor
+Age: 37
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100263
+Diagnosis: Chronic Kidney Disease
+Hospital: Johns Hopkins Hospital
+Provider: Dr. Provider 263
+Last Visit Date: 2024-11-11
+Claim Amount: $93,700
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0264
+Name: Priya Johnson
+Age: 38
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100264
+Diagnosis: Breast Cancer (Stage II)
+Hospital: Mount Sinai Hospital
+Provider: Dr. Provider 264
+Last Visit Date: 2024-12-12
+Claim Amount: $94,050
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0265
+Name: Daniel Harris
+Age: 39
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100265
+Diagnosis: Prostate Cancer
+Hospital: Stanford Health Care
+Provider: Dr. Provider 265
+Last Visit Date: 2024-01-13
+Claim Amount: $94,400
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0266
+Name: Olivia Clark
+Age: 40
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100266
+Diagnosis: COPD
+Hospital: UCLA Medical Center
+Provider: Dr. Provider 266
+Last Visit Date: 2024-02-14
+Claim Amount: $94,750
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0267
+Name: James Wilson
+Age: 41
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100267
+Diagnosis: High-Risk Pregnancy
+Hospital: Massachusetts General Hospital
+Provider: Dr. Provider 267
+Last Visit Date: 2024-03-15
+Claim Amount: $95,100
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0268
+Name: Ava Patel
+Age: 42
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100268
+Diagnosis: Epilepsy
+Hospital: MD Anderson Cancer Center
+Provider: Dr. Provider 268
+Last Visit Date: 2024-04-16
+Claim Amount: $95,450
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0269
+Name: William Anderson
+Age: 43
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100269
+Diagnosis: Rheumatoid Arthritis
+Hospital: NewYork-Presbyterian Hospital
+Provider: Dr. Provider 269
+Last Visit Date: 2024-05-17
+Claim Amount: $95,800
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0270
+Name: Isabella Martinez
+Age: 44
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100270
+Diagnosis: Sleep Apnea
+Hospital: Cedars-Sinai Medical Center
+Provider: Dr. Provider 270
+Last Visit Date: 2024-06-18
+Claim Amount: $96,150
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0271
+Name: Noah Lee
+Age: 45
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100271
+Diagnosis: Type 2 Diabetes
+Hospital: Mayo Clinic
+Provider: Dr. Provider 271
+Last Visit Date: 2024-07-19
+Claim Amount: $96,500
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0272
+Name: Emma Walker
+Age: 46
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100272
+Diagnosis: Hypertension
+Hospital: Cleveland Clinic
+Provider: Dr. Provider 272
+Last Visit Date: 2024-08-20
+Claim Amount: $96,850
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0273
+Name: Liam Collins
+Age: 47
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100273
+Diagnosis: Asthma
+Hospital: Johns Hopkins Hospital
+Provider: Dr. Provider 273
+Last Visit Date: 2024-09-21
+Claim Amount: $97,200
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0274
+Name: Mia Sharma
+Age: 48
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100274
+Diagnosis: Coronary Artery Disease
+Hospital: Mount Sinai Hospital
+Provider: Dr. Provider 274
+Last Visit Date: 2024-10-22
+Claim Amount: $97,550
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0275
+Name: Ethan Miller
+Age: 49
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100275
+Diagnosis: Migraine Disorder
+Hospital: Stanford Health Care
+Provider: Dr. Provider 275
+Last Visit Date: 2024-11-23
+Claim Amount: $97,900
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0276
+Name: Charlotte Nair
+Age: 50
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100276
+Diagnosis: Chronic Back Pain
+Hospital: UCLA Medical Center
+Provider: Dr. Provider 276
+Last Visit Date: 2024-12-24
+Claim Amount: $98,250
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0277
+Name: Lucas Roberts
+Age: 51
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100277
+Diagnosis: Anxiety Disorder
+Hospital: Massachusetts General Hospital
+Provider: Dr. Provider 277
+Last Visit Date: 2024-01-25
+Claim Amount: $98,600
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0278
+Name: Amelia Brown
+Age: 52
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100278
+Diagnosis: Depression
+Hospital: MD Anderson Cancer Center
+Provider: Dr. Provider 278
+Last Visit Date: 2024-02-26
+Claim Amount: $98,950
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0279
+Name: Logan Taylor
+Age: 53
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100279
+Diagnosis: Kidney Stones
+Hospital: NewYork-Presbyterian Hospital
+Provider: Dr. Provider 279
+Last Visit Date: 2024-03-27
+Claim Amount: $99,300
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0280
+Name: Harper Johnson
+Age: 54
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100280
+Diagnosis: Osteoarthritis
+Hospital: Cedars-Sinai Medical Center
+Provider: Dr. Provider 280
+Last Visit Date: 2024-04-28
+Claim Amount: $99,650
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0281
+Name: Aaron Harris
+Age: 55
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100281
+Diagnosis: Chronic Kidney Disease
+Hospital: Mayo Clinic
+Provider: Dr. Provider 281
+Last Visit Date: 2024-05-01
+Claim Amount: $100,000
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0282
+Name: Sophia Clark
+Age: 56
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100282
+Diagnosis: Breast Cancer (Stage II)
+Hospital: Cleveland Clinic
+Provider: Dr. Provider 282
+Last Visit Date: 2024-06-02
+Claim Amount: $100,350
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0283
+Name: Michael Wilson
+Age: 57
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100283
+Diagnosis: Prostate Cancer
+Hospital: Johns Hopkins Hospital
+Provider: Dr. Provider 283
+Last Visit Date: 2024-07-03
+Claim Amount: $100,700
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0284
+Name: Priya Patel
+Age: 58
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100284
+Diagnosis: COPD
+Hospital: Mount Sinai Hospital
+Provider: Dr. Provider 284
+Last Visit Date: 2024-08-04
+Claim Amount: $101,050
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0285
+Name: Daniel Anderson
+Age: 59
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100285
+Diagnosis: High-Risk Pregnancy
+Hospital: Stanford Health Care
+Provider: Dr. Provider 285
+Last Visit Date: 2024-09-05
+Claim Amount: $101,400
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0286
+Name: Olivia Martinez
+Age: 60
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100286
+Diagnosis: Epilepsy
+Hospital: UCLA Medical Center
+Provider: Dr. Provider 286
+Last Visit Date: 2024-10-06
+Claim Amount: $101,750
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0287
+Name: James Lee
+Age: 61
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100287
+Diagnosis: Rheumatoid Arthritis
+Hospital: Massachusetts General Hospital
+Provider: Dr. Provider 287
+Last Visit Date: 2024-11-07
+Claim Amount: $102,100
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0288
+Name: Ava Walker
+Age: 62
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100288
+Diagnosis: Sleep Apnea
+Hospital: MD Anderson Cancer Center
+Provider: Dr. Provider 288
+Last Visit Date: 2024-12-08
+Claim Amount: $102,450
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0289
+Name: William Collins
+Age: 63
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100289
+Diagnosis: Type 2 Diabetes
+Hospital: NewYork-Presbyterian Hospital
+Provider: Dr. Provider 289
+Last Visit Date: 2024-01-09
+Claim Amount: $102,800
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0290
+Name: Isabella Sharma
+Age: 64
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100290
+Diagnosis: Hypertension
+Hospital: Cedars-Sinai Medical Center
+Provider: Dr. Provider 290
+Last Visit Date: 2024-02-10
+Claim Amount: $103,150
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0291
+Name: Noah Miller
+Age: 65
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100291
+Diagnosis: Asthma
+Hospital: Mayo Clinic
+Provider: Dr. Provider 291
+Last Visit Date: 2024-03-11
+Claim Amount: $103,500
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0292
+Name: Emma Nair
+Age: 66
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100292
+Diagnosis: Coronary Artery Disease
+Hospital: Cleveland Clinic
+Provider: Dr. Provider 292
+Last Visit Date: 2024-04-12
+Claim Amount: $103,850
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0293
+Name: Liam Roberts
+Age: 67
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100293
+Diagnosis: Migraine Disorder
+Hospital: Johns Hopkins Hospital
+Provider: Dr. Provider 293
+Last Visit Date: 2024-05-13
+Claim Amount: $104,200
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0294
+Name: Mia Brown
+Age: 68
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100294
+Diagnosis: Chronic Back Pain
+Hospital: Mount Sinai Hospital
+Provider: Dr. Provider 294
+Last Visit Date: 2024-06-14
+Claim Amount: $104,550
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0295
+Name: Ethan Taylor
+Age: 69
+Gender: Male
+Insurance Plan: Silver Basic
+Policy Number: POL-100295
+Diagnosis: Anxiety Disorder
+Hospital: Stanford Health Care
+Provider: Dr. Provider 295
+Last Visit Date: 2024-07-15
+Claim Amount: $104,900
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0296
+Name: Charlotte Johnson
+Age: 70
+Gender: Female
+Insurance Plan: Gold Plus
+Policy Number: POL-100296
+Diagnosis: Depression
+Hospital: UCLA Medical Center
+Provider: Dr. Provider 296
+Last Visit Date: 2024-08-16
+Claim Amount: $105,250
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0297
+Name: Lucas Harris
+Age: 71
+Gender: Male
+Insurance Plan: Platinum Elite
+Policy Number: POL-100297
+Diagnosis: Kidney Stones
+Hospital: Massachusetts General Hospital
+Provider: Dr. Provider 297
+Last Visit Date: 2024-09-17
+Claim Amount: $105,600
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0298
+Name: Amelia Clark
+Age: 72
+Gender: Female
+Insurance Plan: Silver Basic
+Policy Number: POL-100298
+Diagnosis: Osteoarthritis
+Hospital: MD Anderson Cancer Center
+Provider: Dr. Provider 298
+Last Visit Date: 2024-10-18
+Claim Amount: $105,950
+Claim Status: Approved
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0299
+Name: Logan Wilson
+Age: 73
+Gender: Male
+Insurance Plan: Gold Plus
+Policy Number: POL-100299
+Diagnosis: Chronic Kidney Disease
+Hospital: NewYork-Presbyterian Hospital
+Provider: Dr. Provider 299
+Last Visit Date: 2024-11-19
+Claim Amount: $106,300
+Claim Status: Pending
+Remarks: Follow-up as per treatment plan.
+---
+
+Patient ID: P0300
+Name: Harper Patel
+Age: 74
+Gender: Female
+Insurance Plan: Platinum Elite
+Policy Number: POL-100300
+Diagnosis: Breast Cancer (Stage II)
+Hospital: Cedars-Sinai Medical Center
+Provider: Dr. Provider 300
+Last Visit Date: 2024-12-20
+Claim Amount: $106,650
+Claim Status: Rejected
+Remarks: Follow-up as per treatment plan.
+---

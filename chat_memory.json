@@ -1,0 +1,363 @@
+{
+    "sessions": [
+        {
+            "session_id": "809b0c47-c197-4660-ad1e-8dd75db1a79e",
+            "chat": [
+                {
+                    "role": "user",
+                    "content": "hii im jaswanth"
+                }
+            ]
+        },
+        {
+            "session_id": "30020e7b-3a99-4ba2-b33c-e240aacdbdc9",
+            "chat": [
+                {
+                    "role": "user",
+                    "content": "hii "
+                }
+            ]
+        },
+        {
+            "session_id": "828f597c-9a82-4f50-af59-7fb299a6f1b7",
+            "chat": []
+        },
+        {
+            "session_id": "47c4ca51-fc77-4bfe-aed0-c2340aa79f3b",
+            "chat": []
+        },
+        {
+            "session_id": "c79c486f-a9bb-487a-b0ad-651bddca2aa3",
+            "chat": []
+        },
+        {
+            "session_id": "73d7dacd-d218-4d60-a84d-7f8eb4a2f540",
+            "chat": [
+                "User: hii iam jaswanth"
+            ]
+        },
+        {
+            "session_id": "9fbe9c23-59d8-4579-ba23-caeeccca376f",
+            "chat": []
+        },
+        {
+            "session_id": "c4cd6465-3193-459e-b2fd-ff3921b4fbbd",
+            "chat": [
+                "User: hiii iam jaswanth"
+            ]
+        },
+        {
+            "session_id": "421fed04-7a76-48ce-a824-c88744b78bb3",
+            "chat": []
+        },
+        {
+            "session_id": "3dcf6765-cce8-41a6-9dac-151364458beb",
+            "chat": [
+                "User: what is casendra?"
+            ]
+        },
+        {
+            "session_id": "b7f0c41d-28b8-4392-8a5c-edeecfde0efa",
+            "chat": []
+        },
+        {
+            "session_id": "c7f3f761-3034-43d1-bf08-b5bb43f8f7e9",
+            "chat": [
+                "User: what is cassendra?",
+                "Assistant: _UO\nassistant<|end_header_id|>\n\nIt seems like there's been a misunderstanding. The text you provided appears to be a jumbled collection of characters and doesn't form a coherent message. \n\nTo answer your original question, Cassandra can refer to different things. In Greek mythology, Cassandra was a princess of Troy who had the ability to predict the future but was cursed so that no one would believe her prophecies.\n\nIn a more modern context, Cassandra can also refer to a popular open-source NoSQL database management system designed to handle large amounts of distributed data across many commodity servers with minimal latency. \n\nIf you have any more specific information or context about what you're referring to, I'd be happy to try and help further.",
+                "User: hii iam jaswanth",
+                "Assistant: Hello Jaswanth, it's nice to meet you. I see that there's been a bit of a technical issue with our conversation, and some jumbled text has appeared. Don't worry about that, let's start fresh.\n\nHow are you doing today? Is there something I can help you with or would you like to chat? I'm here to assist you with any questions or topics you'd like to discuss.",
+                "User: tell me more about cassendra?",
+                "Assistant: _params\nassistant<|end_header_id|>\n\nIt seems like there's been another technical issue, and some jumbled text has appeared again. Don't worry about that, let's focus on your question about Cassandra.\n\nAs I mentioned earlier, Cassandra can refer to different things. In Greek mythology, Cassandra was a princess of Troy who had the ability to predict the future but was cursed so that no one would believe her prophecies.\n\nIn a more modern context, Cassandra is a popular open-source NoSQL database management system designed to handle large amounts of distributed data across many commodity servers with minimal latency. It was initially developed by Facebook and is now maintained by the Apache Software Foundation.\n\nCassandra is known for its scalability, high availability, and fault-tolerance, making it a popular choice for big data and real-time web applications. It's also highly flexible and can handle a wide range of data formats, including structured, semi-structured, and unstructured data.\n\nSome of the key features of Cassandra include:\n\n* Distributed architecture: Cassandra is designed to handle large amounts of data across many servers, making it highly scalable and fault-tolerant.\n* NoSQL database: Cassandra is a NoSQL database, which means it doesn't use the traditional table-based relational database management system (RDBMS) structure.\n* High availability: Cassandra is designed to be highly available, with built-in replication and failover capabilities.\n* Flexible data model: Cassandra has a flexible data model that can handle a wide range of data formats, including structured, semi-structured, and unstructured data.\n\nCassandra is widely used in many industries, including finance, healthcare, and technology, and is a popular choice for applications that require high scalability, availability, and performance.\n\nIs there something specific you'd like to know about Cassandra, or would you like me to elaborate on any of these points?",
+                "User: where can i use cassendra",
+                "Assistant: _params\nassistant<|end_header_id|>\n\nIt seems like there's been another technical issue, and some jumbled text has appeared again. Don't worry about that, let's focus on your question about where you can use Cassandra.\n\nCassandra is a versatile database management system that can be used in a wide range of applications and industries. Here are some examples of where Cassandra can be used:\n\n1. **Real-time web applications**: Cassandra is well-suited for real-time web applications that require high scalability, availability, and performance, such as social media platforms, online gaming, and live updates.\n2. **Big data analytics**: Cassandra can handle large amounts of data and is often used in big data analytics applications, such as data warehousing, business intelligence, and data science.\n3. **IoT (Internet of Things)**: Cassandra can be used to store and process large amounts of data from IoT devices, such as sensor data, device data, and log data.\n4. **Financial services**: Cassandra is used in financial services to store and process large amounts of financial data, such as transaction data, account data, and market data.\n5. **Healthcare**: Cassandra can be used in healthcare to store and process large amounts of medical data, such as patient data, medical records, and research data.\n6. **E-commerce**: Cassandra can be used in e-commerce applications to store and process large amounts of data, such as customer data, order data, and product data.\n7. **Gaming**: Cassandra can be used in gaming applications to store and process large amounts of data, such as player data, game data, and leaderboard data.\n8. **Content management**: Cassandra can be used in content management systems to store and process large amounts of content, such as articles, videos, and images.\n\nSome examples of companies that use Cassandra include:\n\n* Netflix\n* Facebook\n* Twitter\n* Instagram\n* Spotify\n* Apple\n* Google\n\nCassandra can be used in a variety of deployment models, including:\n\n* **On-premises**: Cassandra can be deployed on-premises, either on physical servers or virtual machines.\n* **Cloud**: Cassandra can be deployed in the cloud, either on public cloud platforms such as Amazon Web Services (AWS), Microsoft Azure, or Google Cloud Platform (GCP), or on private cloud platforms.\n* **Hybrid**: Cassandra can be deployed in a hybrid model, where some nodes are on-premises and others are in the cloud.\n\nIs there a specific use case or industry you're interested in, or would you like me to elaborate on any of these points?",
+                "User: what is my name",
+                "Assistant: It seems like there's been another technical issue, and some jumbled text has appeared again. Don't worry about that, let's focus on your question.\n\nAs for your name, I recall that you mentioned it earlier in our conversation. Your name is **Jaswanth**. Is that correct?",
+                "User: what are the terms and conditions",
+                "Assistant: It seems like there's been another technical issue, and some jumbled text has appeared again. Don't worry about that, let's focus on your question about the terms and conditions.\n\nAs a helpful assistant, I don't have any specific terms and conditions to share with you, as our conversation is informal and doesn't involve any formal agreements or contracts. However, I can provide you with some general information about terms and conditions.\n\nTerms and conditions are typically a set of rules and guidelines that govern the use of a product, service, or platform. They outline the responsibilities and obligations of both the provider and the user, and may include information about:\n\n* Usage rights and limitations\n* Payment terms and refund policies\n* Data privacy and security\n* Intellectual property rights\n* Dispute resolution and liability\n\nIf you're looking for specific terms and conditions related to a particular product or service, I recommend checking the official website or documentation provided by the vendor or provider.\n\nIn our case, since we're just having a casual conversation, there are no specific terms and conditions to worry about. I'm here to provide helpful and informative responses to your questions, and I'll do my best to assist you in a friendly and respectful manner.\n\nIs there anything else I can help you with, Jaswanth?",
+                "User: i was asking from the file i have uploaded ",
+                "Assistant: It seems like there's been a technical issue, and the file you uploaded is not visible to me. As a text-based AI assistant, I don't have the capability to access or view files uploaded by users. I can only respond to text-based input and provide information based on my training data.\n\nThe text you provided appears to be a snippet of a PDF file, but I'm not able to view or access the file itself. If you'd like to share the contents of the file or ask a specific question about it, I'll do my best to help.\n\nPlease feel free to copy and paste the relevant text from the file, or describe the contents and ask your question. I'll do my best to provide a helpful response."
+            ]
+        },
+        {
+            "session_id": "57b65857-ece7-47c1-abe3-dfae0fa34c04",
+            "chat": []
+        },
+        {
+            "session_id": "458946d0-79b4-4414-9f29-c078531d783f",
+            "chat": [
+                "User: what are prepayment charges"
+            ]
+        },
+        {
+            "session_id": "6da6ac4e-4184-49fe-9bfd-cca341a20c49",
+            "chat": []
+        },
+        {
+            "session_id": "f278295f-bddc-4805-9a8f-7667723f9593",
+            "chat": [
+                "User: what are prepayment charges",
+                "Assistant: Prepayment charges are fees or penalties that a borrower must pay to the lender (in this case, ICICI Bank) if they choose to repay their loan in full or in part before the scheduled tenure of the loan is over. \n\nAccording to the text, the borrower is entitled to prepay the loan, but they must give advance notice to ICICI Bank as specified in the MITCs (Most Important Terms and Conditions) and pay prepayment fees/charges as specified in the KFS (Key Fact Statement). The lender is not liable to pay interest on account of such prepayment. \n\nIn other words, prepayment charges are a way for the lender to recover some of the interest they would have earned if the borrower had continued to make regular payments over the full term of the loan.",
+                "User: telll me about taxes levies and duties",
+                "Assistant: According to the text, taxes, levies, and duties refer to the various fees and charges that the borrower is required to pay in addition to the loan amount and interest. These include:\n\n1. **Goods and Service Tax (GST)**: This is a type of tax that is levied on the supply of goods and services.\n2. **Other taxes**: This refers to any other type of tax that may be applicable, such as income tax, withholding tax, etc.\n3. **Charges and penalties**: These are fees that may be levied by the lender or the government for non-compliance with the loan agreement or for other reasons.\n4. **Differential/additional duties and taxes**: These refer to any additional taxes or duties that may be levied by the government from time to time.\n\nThe borrower is required to pay these taxes, levies, and duties in relation to the loan, and if they fail to do so, the lender (ICICI Bank) may pay them on behalf of the borrower. The borrower is also required to deduct and withhold taxes as required by law from any payments made to the lender.\n\nIn general, taxes, levies, and duties are fees that are imposed by the government or other authorities on certain transactions or activities, and they can add to the overall cost of borrowing for the borrower.",
+                "User: what is the pdf is about",
+                "Assistant: The PDF appears to be a loan agreement or a set of terms and conditions related to a loan facility provided by ICICI Bank. It outlines the terms and conditions of the loan, including the payment and repayment obligations, interest rates, fees, and charges.\n\nThe document seems to be a formal contract between ICICI Bank and the borrower, and it covers various aspects of the loan, such as:\n\n* Definitions of key terms, including \"Material Terms\" and \"Transaction Documents\"\n* Representations and warranties made by the borrower, including their capacity and authority to enter into the loan agreement\n* Obligations of the borrower, including payment and repayment of the loan\n* Rights and responsibilities of ICICI Bank as the lender\n\nOverall, the PDF is likely a legally binding document that outlines the terms and conditions of the loan and the relationship between ICICI Bank and the borrower.",
+                "User: im jaswanth i work at BTC and i live in banglore but my actyally tow is chittoor",
+                "Assistant: Hello Jaswanth, nice to meet you. So, you work at BTC and currently reside in Bangalore, but your hometown is Chittoor. That's interesting! It sounds like you're a bit far from home, but Bangalore is a great city to live and work in. What do you do at BTC, if you don't mind me asking? And how often do you get to visit your hometown, Chittoor?",
+                "User: what are the events of default",
+                "Assistant: According to the text, the Events of Default are not explicitly listed, but it is mentioned that the following acts shall each constitute an \"Event of Default\" by the Borrower. However, the specific acts are not mentioned in the provided text.\n\nIt is only mentioned that in the event of an Event of Default, the Borrower shall notify ICICI Bank in writing and inform them of the steps being taken to remedy it. ICICI Bank may then take certain actions, such as stipulating conditions or taking other actions as they deem fit.\n\nTo find out the specific Events of Default, you would need to refer to the Transaction Documents, which are mentioned in the text as the source of information on Events of Default and ICICI Bank's rights and remedies.",
+                "User: what is lean and setoff from the pdf",
+                "Assistant: According to the PDF, the section on \"Lien and Setoff\" is not explicitly mentioned in the provided text. However, I can try to provide a general explanation of what Lien and Setoff typically mean in the context of a loan agreement:\n\n* **Lien**: A lien is a right that a lender (in this case, ICICI Bank) has to retain possession of a borrower's property or assets until a debt is paid. In other words, if a borrower defaults on a loan, the lender may have a lien on the borrower's assets, which means they can seize and sell those assets to recover the debt.\n* **Setoff**: Setoff is a right that a lender has to offset a borrower's debt against any credits or deposits that the borrower has with the lender. For example, if a borrower has a loan with ICICI Bank and also has a deposit account with the same bank, the bank may have the right to set off the borrower's debt against the deposit account, effectively reducing the borrower's debt by the amount of the deposit.\n\nIn the context of a loan agreement, Lien and Setoff are typically used as security measures to protect the lender's interests in case the borrower defaults on the loan. However, without the specific section on Lien and Setoff from the PDF, I couldn't provide more details on how it applies to your loan agreement with ICICI Bank.",
+                "User: tell me about disclousure of information from the pdf only ",
+                "Assistant: According to the PDF, the section on \"Disclosure of Information\" (Section 17) states that:\n\n* The Borrower agrees to allow ICICI Bank to disclose information and data relating to the Borrower, the Loan, the Borrower's account, and the Transaction Documents to the RBI and/or to the Credit Information Bureau, as ICICI Bank may deem appropriate.\n* ICICI Bank is entitled to disclose information and data relating to:\n\t+ The Borrower\n\t+ The Facility, its terms, and Transaction Documents\n\t+ Obligations assumed by the Borrower in relation to the Facility\n\t+ Default, if any, committed by the Borrower\n* Additionally, in the event of a default by the Borrower, ICICI Bank and the RBI (or any agency approved by RBI or other governmental authority) have the right to disclose and publish the details of such default, along with the name of the Borrower as a defaulter (as mentioned in Section 14, \"Publication of Default\").",
+                "User: what is my name",
+                "Assistant: Your name is Jaswanth. You mentioned it earlier when you told me that you work at BTC and live in Bangalore, but your hometown is Chittoor.",
+                "User: okk bye ",
+                "Assistant: It was nice chatting with you, Jaswanth. Have a great day and feel free to reach out if you have any more questions or need help with anything else. Bye!",
+                "User: what is the temperature in chittoor now",
+                "Assistant: I'm a large language model, I don't have have access to real-time information about the current temperature in Chittoor. But I can suggest some ways for you to find out the current temperature in Chittoor.\n\nYou can check online weather websites such as AccuWeather, Weather.com, or the India Meteorological Department (IMD) website, which provide current weather conditions and forecasts for various cities, including Chittoor.\n\nAlternatively, you can also check mobile apps like Weather Forecast, Dark Sky, or Mausam, which provide real-time weather updates.\n\nPlease note that the text you provided earlier seems to be a loan agreement document and does not contain any information about the current temperature in Chittoor.",
+                "User: what did the pdf mentions which i have uploded now",
+                "Assistant: Based on the text you provided, the PDF mentions the following:\n\n1. Definitions of key terms, including:\n\t* \"Key Fact Statement\" or \"KFS\" or \"Most Important Terms and Conditions\" or \"MITC\", which refers to the most important terms of the Facility, including loan amount, interest rate, Penal Charges, tenor, repayment, etc.\n\t* \"Transaction Documents\", which include all writings and documents executed or to be executed by the Borrower or shared by ICICI Bank with the Borrower in relation to the Facility.\n2. Disclosure of Information (Section 17), which states that:\n\t* The Borrower agrees to allow ICICI Bank to disclose information and data relating to the Borrower, the Loan, the Borrower's account, and the Transaction Documents to the RBI and/or to the Credit Information Bureau, as ICICI Bank may deem appropriate.\n3. The PDF also mentions that the disclosure of information may include details about:\n\t* The Borrower\n\t* The Loan\n\t* The Borrower's account\n\t* The Transaction Documents\n\t* Default, if any, committed by the Borrower\n\nPlease note that this is not an exhaustive list, and the PDF may contain other information and terms that are not mentioned here.",
+                "User: what are my learnings of the day",
+                "Assistant: Your learnings of the day include:\n\n1. **PGVector Integration & Chunking**: You set up a PGVector extension in PostgreSQL to store vector embeddings and learned to connect Python to PostgreSQL using psycopg2 or SQLAlchemy.\n2. **Creating new tables and inserting sample data**: You practiced creating new tables and inserting sample data in PostgreSQL.\n3. **Chunking strategies**: You explored different chunking strategies to split documents into smaller pieces for embeddings.\n4. **Preparing data for vector similarity search**: You understood how to prepare data for vector similarity search in PGVector.\n5. **Key terms and definitions**: You also learned about key terms and definitions related to a loan agreement, including:\n\t* \"Business Day\"\n\t* \"Due Date\"\n\t* \"Equated Monthly Instalments\" (EMI)\n\t* \"Key Fact Statement\" (KFS)\n\t* \"Most Important Terms and Conditions\" (MITC)\n\nThese learnings are a combination of your work with PGVector and your conversation with me about the loan agreement document.",
+                "User: what project did i do in crew ai"
+            ]
+        },
+        {
+            "session_id": "9c1e9f10-e2f4-441f-8455-11483a0bfc8e",
+            "chat": []
+        },
+        {
+            "session_id": "5650c224-306b-4847-94a8-cef79455cf45",
+            "chat": [
+                "User: hii iam jaswanth"
+            ]
+        },
+        {
+            "session_id": "2358311a-3673-490b-af54-027df4ffbd9b",
+            "chat": []
+        },
+        {
+            "session_id": "787e7af5-9b66-4986-98e6-7ec2d6788aa6",
+            "chat": [
+                "User: hii im jaswanth",
+                "Assistant: The information is not available in the provided documents.",
+                "User: what is the terms in that pdf",
+                "Assistant: The terms in the PDF include:\n\n1. Material Terms: \n   - Payment/repayment obligation (including principal, interest, fees, charges) of the Borrower under the Facility\n   - Creation/perfection/furnishing of securities in terms of Transaction Documents\n   - Credit support (including guarantee or indemnity) provided/agreed to be provided in relation to the Facility\n   - Compliance with financial covenants, security-related covenants, and information covenants\n   - End use of the Facility\n\n2. Key Fact Statement (KFS) or Most Important Terms and Conditions (MITC): \n   - Loan amount\n   - Interest rate\n   - Penal Charges\n   - Tenor\n   - Repayment schedule\n   - Other terms of the Facility\n\n3. Standard Terms and Conditions: \n   - Terms and conditions set out for the grant of unsecured Personal Loans and Business Instalment Loans\n   - Amended/updated from time to time on the Website\n\n4. Transaction Documents: \n   - All writings and documents executed or to be executed by the Borrower or shared by ICICI Bank with the Borrower or any other person in relation to the Facility\n\n5. Penal Charges: \n   - An additional charge payable by the Borrower(s) to the Bank in case of breach of any Material Terms.",
+                "User: hii im jaswanth ",
+                "Assistant: The information is not available in the provided documents.",
+                "User: what is diclosure",
+                "Assistant: The information is not available in the provided documents."
+            ]
+        },
+        {
+            "session_id": "d028e7ab-c860-47d7-8c99-66320553f4e3",
+            "chat": [
+                "User: hii iam jaswanth",
+                "Assistant: The information is not available in the provided documents."
+            ]
+        },
+        {
+            "session_id": "e114cb55-5fda-459f-9a88-937cc329dd42",
+            "chat": []
+        },
+        {
+            "session_id": "b3b9d16e-6137-47d4-9a3e-347f55b2a628",
+            "chat": []
+        },
+        {
+            "session_id": "a69ce50c-f04b-4048-9055-013d91337cf8",
+            "chat": [
+                "User: hii iam jaswanth"
+            ]
+        },
+        {
+            "session_id": "26bd6181-d4e2-4131-9d3b-6dadf61589d5",
+            "chat": []
+        },
+        {
+            "session_id": "662fa661-0375-44ce-844b-5a2676dd55c3",
+            "chat": [
+                "User: hii im jaswanth"
+            ]
+        },
+        {
+            "session_id": "1e20155b-99c4-440c-96fc-8e357c5114b9",
+            "chat": []
+        },
+        {
+            "session_id": "605715a8-eb6a-44a3-a5d2-aecb0c80da28",
+            "chat": [
+                "User: hii iam jaswanth"
+            ]
+        },
+        {
+            "session_id": "51e64a2d-cf03-423a-b3ad-b26023b2c0de",
+            "chat": []
+        },
+        {
+            "session_id": "a7c271ef-f269-4e6c-a140-fd922eb5f5b0",
+            "chat": [
+                "User: hii iam jaswanth"
+            ]
+        },
+        {
+            "session_id": "88b6eb0d-f8eb-49e1-b933-27f17b695b7c",
+            "chat": []
+        },
+        {
+            "session_id": "5176a610-0158-4fa0-8769-951bfc262c7e",
+            "chat": [
+                "User: hii iam jaswanth",
+                "Assistant: Hello Jaswanth, it's nice to meet you. How are you doing today? Is there something I can help you with or would you like to chat?",
+                "User: iam working at BTC and my home town is chittoor",
+                "Assistant: So, you're working at BTC, which I assume is a company or organization, and your hometown is Chittoor. Chittoor is a beautiful city in Andhra Pradesh, India, known for its rich history and cultural heritage. \n\nWhat do you like to do in your free time, and how do you like working at BTC? Is there something specific you'd like to talk about or ask regarding your work or hometown?",
+                "User: whre im from",
+                "Assistant: You're from Chittoor, which is a city located in the state of Andhra Pradesh, India. Is there something specific you'd like to know or talk about regarding Chittoor, such as its history, culture, or popular tourist spots?"
+            ]
+        },
+        {
+            "session_id": "2bf53486-5274-4f20-8fc7-17b3859adca6",
+            "chat": []
+        },
+        {
+            "session_id": "a3717fd1-4e4c-40a5-92d1-41b02ccd7cfe",
+            "chat": [
+                "User: hii iam jaswanth",
+                "Assistant: Hello Jaswanth, it's nice to meet you. How are you doing today? Is there something I can help you with or would you like to chat?",
+                "User: how are you",
+                "Assistant: I'm doing well, thank you for asking. I'm a large language model, so I don't have feelings or emotions like humans do, but I'm functioning properly and ready to assist you with any questions or topics you'd like to discuss. How about you, Jaswanth? Is there something on your mind that you'd like to talk about?"
+            ]
+        },
+        {
+            "session_id": "8ac214da-8537-4715-b954-3e2a876f1f79",
+            "chat": []
+        },
+        {
+            "session_id": "59006a23-c880-42cb-9aa7-935281206f35",
+            "chat": [
+                "user: hii iam jaswanth",
+                "assistant: Hello Jaswanth, it's nice to meet you. How are you doing today? Is there something I can help you with or would you like to chat?"
+            ]
+        },
+        {
+            "session_id": "4f271066-6db4-431b-a472-6d4766c059d5",
+            "chat": []
+        },
+        {
+            "session_id": "54f293c9-3f74-4733-b48f-1f382fb0fe6f",
+            "chat": [
+                "user: hii im jaswanth",
+                "assistant: Hii Jaswanth, how are you today? Is there something I can help you with or would you like to chat?",
+                "user: what is the pdf about",
+                "assistant: It seems like we just started our conversation, and I didn't mention a PDF yet. Could you please provide more context or information about the PDF you're referring to? I'd be happy to help if I can.",
+                "user: i have uploaded the pdf",
+                "assistant: Unfortunately, I'm a large language model, I don't have the capability to access or view files, including PDFs. I'm a text-based conversational AI, and our conversation just started, so I didn't receive any uploaded files from you. If you'd like to discuss the contents of the PDF or ask questions about it, you can try to describe it to me or provide more context, and I'll do my best to help. What's the PDF about?"
+            ]
+        },
+        {
+            "session_id": "f39f7618-6ea4-46f9-b5a9-c46ca496f717",
+            "chat": []
+        },
+        {
+            "session_id": "c29c9097-6b46-4c1c-9f0a-bec84f8c8deb",
+            "chat": [
+                "user: hii iam jaswanth",
+                "assistant: Hello Jaswanth, how can I assist you today?",
+                "user: what are terms in icici",
+                "assistant: The terms in ICICI, as mentioned, involve the appropriation of payments in the following manner: \n\n(a) Firstly, towards costs, charges, expenses, and other monies due and payable to ICICI Bank;\n(b) Secondly, towards interest due and payable and/or accruing due and payable to ICICI Bank; and\n(c) Lastly, towards repayment of the amount of any instalment(s) of the principal sums due and payable or becoming due and payable to ICICI Bank.",
+                "user: what are service provider in the pdf",
+                "assistant: The context provided does not mention \"service provider\" or \"pdf\". However, it does mention \"Facility\" and \"Transaction Documents\" which seem to be related to a loan or credit agreement. If you're looking for information on service providers in the context of ICICI or the provided text, I couldn't find any relevant information. Could you please provide more context or clarify your question?",
+                "user: read the pdf i have uploaded tell me about the indemnity in the pdf",
+                "assistant: According to the provided context, the indemnity clause (Section 19) states that the Borrower shall indemnify ICICI Bank from and against any and all expenses, loss, damage, or liability that ICICI Bank may incur in connection with the Loan and/or the Standard Terms and Conditions, or the transactions contemplated by the Standard Terms and Conditions, and/or for the recovery of the Borrower's Dues (including as a consequence of the occurrence of any Event of Default). \n\nThis indemnity extends to any interest, fees, premium, costs, charges, or expenses, or any other sums paid or payable in relation to the Loan or its recovery.",
+                "user: what are my todays lerarnings in the pdf i have uploaded",
+                "assistant: The context provided does not mention your \"today's learnings\" or any information about the PDF you have uploaded. The context only provides definitions of certain terms related to a loan or credit agreement with ICICI Bank, such as \"Borrower's Dues\", \"Business Day\", \"Due Date\", and \"Transaction Documents\". If you could provide more context or clarify your question, I'll do my best to assist you.",
+                "user: what is my  traditional rag project in the pdf",
+                "assistant: According to the context, your Traditional RAG Project involves:\n\n* Implementing text chunking to break large documents into smaller, manageable sections for efficient retrieval.\n* Adding metadata to chunks to maintain context during search.\n* Integrating FAISS vector store to index embeddings of all chunks for semantic search.\n* Using HuggingFace embeddings to convert text into dense vectors for similarity matching.\n* Designing a retrieval pipeline capable of fetching top-k relevant chunks based on a query.\n* Testing the system with multiple data types (web content, PDFs, plain text) to ensure flexibility and reliability.\n\nThis project does not appear to be related to the PDF you mentioned, but rather a separate project focused on information retrieval and semantic search.",
+                "user: and what things i have mentioned in the pdf",
+                "assistant: The context provided does not mention any specific things you have mentioned in the PDF. The context only provides definitions of certain terms related to a loan or credit agreement, such as \"Key Fact Statement\", \"Facility\", and \"support\" (including guarantees or indemnities). It does not contain any information about your personal notes, projects, or learnings. If you could provide more context or clarify your question, I'll do my best to assist you.",
+                "user: what are agentic rag fundamentals",
+                "assistant: According to the context, Agentic RAG Fundamentals include:\n\n* Studying the concept of agents orchestrating tasks such as retrieval, summarization, and final response generation.\n* Exploring tool integration, where each agent can use APIs or custom functions to execute specific tasks.\n* Learning sequential task flow, where outputs of one agent feed into another (summarizer or final answer generator).\n* Investigating LLM integration for reasoning over retrieved content and generating coherent answers.\n* Understanding error handling and validation in agentic systems to ensure robust responses.\n* Exploring multi-agent coordination, simulating real-world workflows like retrieving, summarizing, and answering user queries in a controlled pipeline.",
+                "user: what are the MISCELLANEOUS in the pdf",
+                "assistant: The context provided does not mention \"MISCELLANEOUS\" or any specific details about a PDF. The context only provides definitions of certain terms related to a loan or credit agreement. If you could provide more context or clarify your question, I'll do my best to assist you.",
+                "user: what pdfs i have uploaded above",
+                "assistant: The context provided does not mention any PDFs being uploaded. The conversation started with a definition of \"Transaction Documents\" related to a loan or credit agreement, and there is no mention of uploading any PDFs. If you could provide more context or clarify your question, I'll do my best to assist you.",
+                "user: what is my name",
+                "assistant: The context does not mention your name. It only talks about the Borrower's name being disclosed and published in the event of a default, but it does not provide any information about your personal identity or name."
+            ]
+        },
+        {
+            "session_id": "a711362c-d9c5-41d7-afe5-5ba2739989dc",
+            "chat": []
+        },
+        {
+            "session_id": "0f312945-c8b1-4c90-82ae-6cc39e781862",
+            "chat": [
+                "user: hii iam jaswanth working at btc in banglore but my home town is chittoor",
+                "assistant: Hello Jaswanth, nice to meet you. You're from Chittoor but currently working at BTC in Bangalore, right?",
+                "user: what are the terms in icici",
+                "assistant: The terms used in ICICI include 'senior officer' and 'relative', which shall have the meaning ascribed to them by RBI in its master circular. Additionally, the terms include obligations and covenants under the Transaction Documents, such as payment/re-payment of the Borrower's Dues on each relevant Due Date.",
+                "user: what are the steps of miscellaneous in the pdf",
+                "assistant: The context provided does not mention the steps of miscellaneous in a PDF. The context only discusses the terms used in ICICI, specifically the definition of \"Transaction Documents\" and a brief mention of a potential disagreement or dispute between ICICI Bank and the Borrower. It does not provide information about a PDF or its contents.",
+                "user: read my pdf and tell me about covenants",
+                "assistant: According to the context, the Borrower covenants and undertakes that so long as the amounts due under the Loan are outstanding and until the full and final payment of all money due thereunder, it shall not without the prior consent of ICICI Bank (which shall not be unreasonably withheld): \n\n(i) change or alter its capital structure; \n(ii) effect any merger, demerger, amalgamation, corporate reconstruction or compromise with its creditors of shareholders; \n(iii) change its constitutional documents in a manner adversely affecting ICICI Bank and/or the Borrower\u2019s performance.",
+                "user: give me all the points provided in the pdf about covenants",
+                "assistant: According to the context, the points provided about covenants are:\n\n(i) The Borrower shall not change or alter its capital structure without the prior consent of ICICI Bank.\n(ii) The Borrower shall not effect any merger, demerger, amalgamation, corporate reconstruction or compromise with its creditors of shareholders without the prior consent of ICICI Bank.\n(iii) The Borrower shall not change its constitutional documents in a manner adversely affecting ICICI Bank and/or the Borrower\u2019s performance without the prior consent of ICICI Bank.\n\nThese points are subject to the condition that the prior consent of ICICI Bank shall not be unreasonably withheld, and they apply so long as the amounts due under the Loan are outstanding and until the full and final payment of all money due thereunder.",
+                "user: what is publication of default in the pdf",
+                "assistant: According to the context, the \"Publication of Default\" refers to the right of ICICI Bank and the RBI (or any agency approved or authorised by RBI or other governmental authority) to disclose and publish the details of a default by the Borrower of any of the terms of the Transaction Documents, along with the name of the Borrower as defaulters, in such manner and through such media as they may think fit, in their absolute discretion.",
+                "user: give me the exact words from the pdf about the publication of default",
+                "assistant: \"In the event of a default by the Borrower of any of the terms of the Transaction Documents, ICICI Bank and the RBI (or any agency approved or authorised by RBI or other governmental authority) will have the right to disclose and publish the details of such default along with the name of the Borrower as defaulters in such manner and through such media as ICICI Bank and/or the RBI (or any agency approved or authorised by RBI or other governmental authority) may, in their absolute discretion, think fit.\"",
+                "user: what is the liean and setoff in the pdf",
+                "assistant: According to the context, the LIEN AND SET-OFF is stated as: \n\n\"(I) Without prejudice to any rights of ICICI Bank, ICICI Bank shall have a paramount lien and right of set -off against all monies of the Borrower standing to the credit of the Borrower in any account(s) (including fixed deposit) of the Borrower with ICICI Bank, whether held singly or jointly, and on any monies...\"",
+                "user: what use cases i have taken in the pdf",
+                "assistant: According to the context, you have taken two use cases: \n\n1. Email Writing Use Case\n2. Resume Creation Use Case",
+                "user: what is cassendra give me the exact words from the pdf",
+                "assistant: There is no mention of \"Cassendra\" in the provided context.",
+                "user: what is casendra",
+                "assistant: There is no mention of \"Casendra\" in the provided context.",
+                "user: what is my name",
+                "assistant: There is no mention of your name in the provided context."
+            ]
+        },
+        {
+            "session_id": "d3a7a41b-b51d-4aac-b216-ee7444988120",
+            "chat": []
+        },
+        {
+            "session_id": "1a81117b-d0a3-4567-9862-da1b627fddf3",
+            "chat": []
+        },
+        {
+            "session_id": "c5c06330-5e8e-41dc-b31f-a7304ea19ab9",
+            "chat": []
+        },
+        {
+            "session_id": "28945bc8-6658-4aad-a927-9a7c9eb2fc08",
+            "chat": []
+        },
+        {
+            "session_id": "e7f6c27d-c1fc-4483-92f9-f78c9ddb441b",
+            "chat": []
+        },
+        {
+            "session_id": "507bbdbf-5952-4aa4-b39f-f615906e7b67",
+            "chat": []
+        },
+        {
+            "session_id": "b7c5059d-a1df-43f6-b97f-a0ee4dcb35ce",
+            "chat": []
+        },
+        {
+            "session_id": "7a7671b3-5e94-41ef-a88c-dc726724d15f",
+            "chat": []
+        },
+        {
+            "session_id": "16e4c576-d827-40b1-8860-53e37ca1398a",
+            "chat": []
+        },
+        {
+            "session_id": "7962a363-6fdf-4805-a8bb-a707bb4d993a",
+            "chat": []
+        }
+    ]
+}

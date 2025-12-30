@@ -1,0 +1,1305 @@
+2025-12-28 10:14:13,964 [INFO] Total documents loaded: 4
+2025-12-28 10:26:28,516 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-28 10:26:28,517 [INFO] Embedding module loaded successfully.
+2025-12-28 10:26:28,799 [INFO] Loading documents...
+2025-12-28 10:26:38,658 [INFO] Total documents loaded: 4
+2025-12-28 10:27:44,153 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-28 10:27:44,154 [INFO] Embedding module loaded successfully.
+2025-12-28 10:27:44,268 [INFO] Loading documents...
+2025-12-28 10:27:48,846 [INFO] Total documents loaded: 4
+2025-12-28 10:27:48,847 [INFO] Creating vector store...
+2025-12-28 10:27:48,854 [INFO] Use pytorch device_name: cpu
+2025-12-28 10:27:48,854 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-28 10:27:54,886 [INFO] Loading existing FAISS index...
+2025-12-28 10:27:54,890 [INFO] Loading faiss with AVX512 support.
+2025-12-28 10:27:54,890 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-28 10:27:54,890 [INFO] Loading faiss with AVX2 support.
+2025-12-28 10:27:55,042 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-28 10:27:56,573 [INFO] Building RAG chain...
+2025-12-28 10:27:56,573 [INFO] Initializing LLM for RAG...
+2025-12-28 10:27:56,916 [INFO] Setting up prompt template and retrieval chain...
+2025-12-28 10:29:21,813 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-28 10:29:21,813 [INFO] Embedding module loaded successfully.
+2025-12-28 10:29:21,940 [INFO] Loading documents...
+2025-12-28 10:29:28,065 [INFO] Total documents loaded: 4
+2025-12-28 10:29:28,067 [INFO] Creating vector store...
+2025-12-28 10:29:28,071 [INFO] Use pytorch device_name: cpu
+2025-12-28 10:29:28,071 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-28 10:29:34,253 [INFO] Loading existing FAISS index...
+2025-12-28 10:29:34,259 [INFO] Loading faiss with AVX512 support.
+2025-12-28 10:29:34,260 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-28 10:29:34,260 [INFO] Loading faiss with AVX2 support.
+2025-12-28 10:29:34,410 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-28 10:29:35,984 [INFO] Building RAG chain...
+2025-12-28 10:29:35,984 [INFO] Initializing LLM for RAG...
+2025-12-28 10:29:36,338 [INFO] Setting up prompt template and retrieval chain...
+2025-12-28 10:33:56,443 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-28 10:33:56,445 [INFO] Embedding module loaded successfully.
+2025-12-28 10:33:56,707 [INFO] Loading documents...
+2025-12-28 10:34:04,583 [INFO] Total documents loaded: 4
+2025-12-28 10:34:04,584 [INFO] Creating vector store...
+2025-12-28 10:34:04,591 [INFO] Use pytorch device_name: cpu
+2025-12-28 10:34:04,592 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-28 10:34:12,204 [INFO] Loading existing FAISS index...
+2025-12-28 10:34:12,213 [INFO] Loading faiss with AVX512 support.
+2025-12-28 10:34:12,215 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-28 10:34:12,216 [INFO] Loading faiss with AVX2 support.
+2025-12-28 10:34:12,251 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-28 10:34:13,898 [INFO] Building RAG chain...
+2025-12-28 10:34:13,898 [INFO] Initializing LLM for RAG...
+2025-12-28 10:34:14,288 [INFO] Setting up prompt template and retrieval chain...
+2025-12-28 10:34:14,295 [INFO] RAG chain created successfully.
+2025-12-28 10:34:14,295 [INFO] 
+Chatbot ready. Session 2. Type 'exit' to quit.
+
+2025-12-28 10:34:34,788 [INFO] Input question: who is ceo
+2025-12-28 10:34:36,267 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-28 10:34:36,303 [INFO] Answer: I don't know.
+2025-12-28 10:37:19,752 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-28 10:37:19,753 [INFO] Embedding module loaded successfully.
+2025-12-28 10:37:19,911 [INFO] Loading documents...
+2025-12-28 10:37:25,865 [INFO] Total documents loaded: 4
+2025-12-28 10:39:43,368 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-28 10:39:43,369 [INFO] Embedding module loaded successfully.
+2025-12-28 10:39:43,498 [INFO] Loading documents...
+2025-12-28 10:39:50,297 [INFO] Total documents loaded: 4
+2025-12-28 10:42:51,628 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-28 10:42:51,629 [INFO] Embedding module loaded successfully.
+2025-12-28 10:42:51,820 [INFO] Loading documents...
+2025-12-28 10:42:57,667 [INFO] Total documents loaded: 4
+2025-12-28 10:42:57,667 [INFO] Total documents loaded: 4
+2025-12-28 10:42:57,668 [INFO] Previous sessions found: 80
+2025-12-28 10:42:57,669 [INFO] Creating vector store...
+2025-12-28 10:42:57,672 [INFO] Use pytorch device_name: cpu
+2025-12-28 10:42:57,672 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-28 10:43:03,050 [INFO] Loading existing FAISS index...
+2025-12-28 10:43:03,054 [INFO] Loading faiss with AVX512 support.
+2025-12-28 10:43:03,055 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-28 10:43:03,055 [INFO] Loading faiss with AVX2 support.
+2025-12-28 10:43:03,164 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-28 10:43:03,187 [INFO] Building RAG chain...
+2025-12-28 10:43:03,187 [INFO] Initializing LLM for RAG...
+2025-12-28 10:43:03,479 [INFO] Setting up prompt template and retrieval chain...
+2025-12-28 10:43:03,485 [INFO] RAG chain created successfully.
+2025-12-28 10:43:03,485 [INFO] New session started: 6f490491-6c41-4969-b444-c0fefbaa3994
+2025-12-28 10:43:03,485 [INFO] Chatbot ready. Session ID: 6f490491-6c41-4969-b444-c0fefbaa3994
+2025-12-28 10:43:33,633 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-28 10:43:33,633 [INFO] Embedding module loaded successfully.
+2025-12-28 10:43:33,763 [INFO] Loading documents...
+2025-12-28 10:43:38,309 [INFO] Total documents loaded: 4
+2025-12-28 10:43:38,310 [INFO] Total documents loaded: 4
+2025-12-28 10:43:38,311 [INFO] Previous sessions found: 80
+2025-12-28 10:43:38,311 [INFO] Creating vector store...
+2025-12-28 10:43:38,313 [INFO] Use pytorch device_name: cpu
+2025-12-28 10:43:38,314 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-28 10:43:43,405 [INFO] Loading existing FAISS index...
+2025-12-28 10:43:43,408 [INFO] Loading faiss with AVX512 support.
+2025-12-28 10:43:43,409 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-28 10:43:43,409 [INFO] Loading faiss with AVX2 support.
+2025-12-28 10:43:43,430 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-28 10:43:43,445 [INFO] Building RAG chain...
+2025-12-28 10:43:43,445 [INFO] Initializing LLM for RAG...
+2025-12-28 10:43:43,665 [INFO] Setting up prompt template and retrieval chain...
+2025-12-28 10:43:43,669 [INFO] RAG chain created successfully.
+2025-12-28 10:43:43,669 [INFO] New session started: c9cfe98d-8f85-4ac0-bcb9-e78d913fa33c
+2025-12-28 10:43:43,669 [INFO] Chatbot ready. Session ID: c9cfe98d-8f85-4ac0-bcb9-e78d913fa33c
+2025-12-28 10:46:25,679 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-28 10:46:25,680 [INFO] Embedding module loaded successfully.
+2025-12-28 10:46:25,846 [INFO] Loading documents...
+2025-12-28 10:46:32,169 [INFO] Total documents loaded: 4
+2025-12-28 10:46:32,169 [INFO] Total documents loaded: 4
+2025-12-28 10:46:32,170 [INFO] Previous sessions found: 80
+2025-12-28 10:46:32,170 [INFO] Creating vector store...
+2025-12-28 10:46:32,174 [INFO] Use pytorch device_name: cpu
+2025-12-28 10:46:32,174 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-28 10:46:37,386 [INFO] Loading existing FAISS index...
+2025-12-28 10:46:37,391 [INFO] Loading faiss with AVX512 support.
+2025-12-28 10:46:37,392 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-28 10:46:37,392 [INFO] Loading faiss with AVX2 support.
+2025-12-28 10:46:37,422 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-28 10:46:37,444 [INFO] Building RAG chain...
+2025-12-28 10:46:37,444 [INFO] Initializing LLM for RAG...
+2025-12-28 10:46:37,778 [INFO] Setting up prompt template and retrieval chain...
+2025-12-28 10:46:37,782 [INFO] RAG chain created successfully.
+2025-12-28 10:46:37,782 [INFO] New session started: 61a83dad-265c-4472-9215-16458fe1d51d
+2025-12-28 10:46:37,782 [INFO] Chatbot ready. Session ID: 61a83dad-265c-4472-9215-16458fe1d51d
+2025-12-28 10:46:51,583 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-28 10:47:37,249 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-28 10:47:37,250 [INFO] Embedding module loaded successfully.
+2025-12-28 10:47:37,368 [INFO] Loading documents...
+2025-12-28 10:47:42,739 [INFO] Total documents loaded: 4
+2025-12-28 10:47:42,740 [INFO] Total documents loaded: 4
+2025-12-28 10:47:42,741 [INFO] Previous sessions found: 80
+2025-12-28 10:47:42,741 [INFO] Creating vector store...
+2025-12-28 10:47:42,744 [INFO] Use pytorch device_name: cpu
+2025-12-28 10:47:42,744 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-28 10:47:47,892 [INFO] Loading existing FAISS index...
+2025-12-28 10:47:47,894 [INFO] Loading faiss with AVX512 support.
+2025-12-28 10:47:47,895 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-28 10:47:47,895 [INFO] Loading faiss with AVX2 support.
+2025-12-28 10:47:47,918 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-28 10:47:47,930 [INFO] Building RAG chain...
+2025-12-28 10:47:47,930 [INFO] Initializing LLM for RAG...
+2025-12-28 10:47:48,145 [INFO] Setting up prompt template and retrieval chain...
+2025-12-28 10:47:48,147 [INFO] RAG chain created successfully.
+2025-12-28 10:47:48,147 [INFO] New session started: 7b753792-66be-43ec-a9f4-c97d79a4ac3e
+2025-12-28 10:47:48,148 [INFO] Chatbot ready. Session ID: 7b753792-66be-43ec-a9f4-c97d79a4ac3e
+2025-12-28 10:48:16,387 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-28 10:51:01,331 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-28 10:51:01,331 [INFO] Embedding module loaded successfully.
+2025-12-28 10:51:01,444 [INFO] Loading documents...
+2025-12-28 10:51:09,691 [INFO] Total documents loaded: 4
+2025-12-28 10:53:13,148 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-28 10:53:13,321 [INFO] Loading documents...
+2025-12-28 10:53:26,493 [INFO] Total documents loaded: 4
+2025-12-28 10:53:26,494 [INFO] Previous sessions: 0
+2025-12-28 10:53:26,499 [INFO] Use pytorch device_name: cpu
+2025-12-28 10:53:26,499 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-28 10:53:32,829 [INFO] Loading existing FAISS index...
+2025-12-28 10:53:32,836 [INFO] Loading faiss with AVX512 support.
+2025-12-28 10:53:32,837 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-28 10:53:32,837 [INFO] Loading faiss with AVX2 support.
+2025-12-28 10:53:33,038 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-28 10:53:33,073 [INFO] Initializing LLM for RAG...
+2025-12-28 10:53:33,477 [INFO] RAG chain created successfully.
+2025-12-28 10:53:33,477 [INFO] New session started: 9fb45a98-95f5-4199-a75e-7e2d06a1fdfb
+2025-12-28 10:53:33,478 [INFO] Session ID: 9fb45a98-95f5-4199-a75e-7e2d06a1fdfb
+2025-12-28 10:53:38,999 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-28 10:53:39,132 [INFO] Memory saved. Sessions: 1
+2025-12-28 10:54:14,785 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-28 10:54:14,841 [INFO] Memory saved. Sessions: 1
+2025-12-28 10:54:29,704 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-28 10:54:29,743 [INFO] Memory saved. Sessions: 1
+2025-12-28 10:54:35,815 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-28 10:54:35,915 [INFO] Memory saved. Sessions: 1
+2025-12-28 10:56:56,210 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-28 10:56:56,255 [INFO] Memory saved. Sessions: 1
+2025-12-28 10:57:06,361 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-28 10:57:06,399 [INFO] Memory saved. Sessions: 1
+2025-12-28 10:59:01,104 [INFO] Memory saved. Sessions: 1
+2025-12-28 10:59:20,565 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-28 10:59:20,685 [INFO] Loading documents...
+2025-12-28 10:59:26,500 [INFO] Total documents loaded: 4
+2025-12-28 10:59:26,501 [INFO] Previous sessions: 1
+2025-12-28 10:59:26,504 [INFO] Use pytorch device_name: cpu
+2025-12-28 10:59:26,504 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-28 10:59:32,171 [INFO] Loading existing FAISS index...
+2025-12-28 10:59:32,177 [INFO] Loading faiss with AVX512 support.
+2025-12-28 10:59:32,177 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-28 10:59:32,178 [INFO] Loading faiss with AVX2 support.
+2025-12-28 10:59:32,210 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-28 10:59:32,225 [INFO] Initializing LLM for RAG...
+2025-12-28 10:59:32,501 [INFO] RAG chain created successfully.
+2025-12-28 10:59:32,501 [INFO] New session started: 825caaee-a3ac-4024-ba95-d9b47556808d
+2025-12-28 10:59:32,501 [INFO] Session ID: 825caaee-a3ac-4024-ba95-d9b47556808d
+2025-12-28 10:59:41,745 [INFO] Memory saved. Sessions: 2
+2025-12-28 10:59:54,550 [INFO] Memory saved. Sessions: 2
+2025-12-28 11:00:05,663 [INFO] Memory saved. Sessions: 2
+2025-12-28 11:00:23,201 [INFO] Memory saved. Sessions: 2
+2025-12-28 11:00:40,146 [INFO] Memory saved. Sessions: 2
+2025-12-28 11:00:53,265 [INFO] Memory saved. Sessions: 2
+2025-12-28 11:01:21,340 [INFO] Memory saved. Sessions: 2
+2025-12-28 11:01:38,811 [INFO] Memory saved. Sessions: 2
+2025-12-28 11:02:01,092 [INFO] Memory saved. Sessions: 2
+2025-12-28 11:10:17,178 [INFO] Memory saved. Sessions: 2
+2025-12-28 11:10:19,980 [INFO] Memory saved. Sessions: 2
+2025-12-28 11:10:36,711 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-28 11:10:36,841 [INFO] Loading documents...
+2025-12-28 11:10:36,842 [INFO] Loaded TXT docs: 1
+2025-12-28 11:10:37,107 [INFO] Loaded PDF pages: 1
+2025-12-28 11:10:41,811 [INFO] Loaded HTML docs: 1
+2025-12-28 11:10:42,726 [INFO] Loaded URL docs: 1
+2025-12-28 11:10:42,733 [INFO] Previous sessions: 2
+2025-12-28 11:10:42,734 [INFO] Use pytorch device_name: cpu
+2025-12-28 11:10:42,735 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-28 11:10:48,594 [INFO] Deleting old FAISS index...
+2025-12-28 11:10:48,595 [INFO] Creating new FAISS index...
+2025-12-28 11:10:48,599 [INFO] Total chunks created: 62
+2025-12-28 11:10:49,971 [INFO] Loading faiss with AVX512 support.
+2025-12-28 11:10:49,973 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-28 11:10:49,973 [INFO] Loading faiss with AVX2 support.
+2025-12-28 11:10:50,012 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-28 11:10:50,038 [INFO] FAISS index created successfully.
+2025-12-28 11:10:50,038 [INFO] Initializing LLM for RAG...
+2025-12-28 11:10:50,402 [INFO] RAG chain created successfully.
+2025-12-28 11:10:50,402 [INFO] New session started: 824664bf-95b5-47b9-9166-efd4f789e2fe
+2025-12-28 11:10:50,402 [INFO] Session ID: 824664bf-95b5-47b9-9166-efd4f789e2fe
+2025-12-28 11:11:02,891 [INFO] Memory saved. Sessions: 3
+2025-12-28 11:11:05,985 [INFO] Memory saved. Sessions: 3
+2025-12-28 11:11:09,292 [INFO] Memory saved. Sessions: 3
+2025-12-28 11:11:12,590 [INFO] Memory saved. Sessions: 3
+2025-12-28 11:15:33,830 [INFO] Memory saved. Sessions: 3
+2025-12-28 11:15:58,654 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-28 11:15:58,800 [INFO] Loading documents...
+2025-12-28 11:15:58,802 [INFO] Loaded TXT docs: 1
+2025-12-28 11:15:59,057 [INFO] Loaded PDF pages: 1
+2025-12-28 11:16:03,019 [INFO] Loaded HTML docs: 1
+2025-12-28 11:16:05,083 [INFO] Loaded URL docs: 1
+2025-12-28 11:16:05,090 [INFO] Previous sessions: 3
+2025-12-28 11:16:05,093 [INFO] Use pytorch device_name: cpu
+2025-12-28 11:16:05,093 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-28 11:16:10,582 [INFO] Creating new FAISS index...
+2025-12-28 11:16:10,585 [INFO] Total chunks created: 46
+2025-12-28 11:16:11,915 [INFO] Loading faiss with AVX512 support.
+2025-12-28 11:16:11,916 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-28 11:16:11,916 [INFO] Loading faiss with AVX2 support.
+2025-12-28 11:16:12,037 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-28 11:16:12,065 [INFO] FAISS index created successfully.
+2025-12-28 11:16:12,065 [INFO] Initializing LLM for RAG...
+2025-12-28 11:16:12,399 [INFO] RAG chain created successfully.
+2025-12-28 11:16:12,400 [INFO] New session started: f7e0c7af-8369-44b9-a445-f9e399b34bf4
+2025-12-28 11:16:12,400 [INFO] Session ID: f7e0c7af-8369-44b9-a445-f9e399b34bf4
+2025-12-28 11:16:22,068 [INFO] Memory saved. Sessions: 4
+2025-12-28 11:16:34,718 [INFO] Memory saved. Sessions: 4
+2025-12-28 11:18:15,178 [INFO] Memory saved. Sessions: 4
+2025-12-28 11:19:42,560 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-28 11:19:42,674 [INFO] Loading documents...
+2025-12-28 11:19:42,675 [INFO] Loaded TXT docs: 1
+2025-12-28 11:19:42,860 [INFO] Loaded PDF pages: 1
+2025-12-28 11:19:48,240 [INFO] Loaded HTML docs: 1
+2025-12-28 11:19:49,162 [INFO] Loaded URL docs: 1
+2025-12-28 11:19:49,168 [INFO] Previous sessions: 4
+2025-12-28 11:19:49,170 [INFO] Use pytorch device_name: cpu
+2025-12-28 11:19:49,171 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-28 11:19:55,496 [INFO] Deleting old FAISS index...
+2025-12-28 11:19:55,498 [INFO] Creating new FAISS index...
+2025-12-28 11:19:55,501 [INFO] Total chunks created: 89
+2025-12-28 11:19:56,549 [INFO] Loading faiss with AVX512 support.
+2025-12-28 11:19:56,550 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-28 11:19:56,550 [INFO] Loading faiss with AVX2 support.
+2025-12-28 11:19:56,582 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-28 11:19:56,600 [INFO] FAISS index created successfully.
+2025-12-28 11:19:56,601 [INFO] Initializing LLM for RAG...
+2025-12-28 11:19:56,922 [INFO] RAG chain created successfully.
+2025-12-28 11:19:56,922 [INFO] New session started: 67f26a80-625a-4b9a-b299-ef237eac0de0
+2025-12-28 11:19:56,922 [INFO] Session ID: 67f26a80-625a-4b9a-b299-ef237eac0de0
+2025-12-28 11:20:02,490 [INFO] Memory saved. Sessions: 5
+2025-12-28 11:20:09,193 [INFO] Memory saved. Sessions: 5
+2025-12-28 11:20:17,123 [INFO] Memory saved. Sessions: 5
+2025-12-28 11:20:22,121 [INFO] Memory saved. Sessions: 5
+2025-12-28 11:20:30,206 [INFO] Memory saved. Sessions: 5
+2025-12-28 11:20:43,810 [INFO] Memory saved. Sessions: 5
+2025-12-28 11:21:06,806 [INFO] Memory saved. Sessions: 5
+2025-12-28 11:21:50,137 [INFO] Memory saved. Sessions: 5
+2025-12-28 11:23:29,020 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-28 11:23:29,143 [INFO] Loading documents...
+2025-12-28 11:23:29,144 [INFO] Loaded TXT docs: 1
+2025-12-28 11:23:29,323 [INFO] Loaded PDF pages: 1
+2025-12-28 11:23:32,034 [INFO] Loaded HTML docs: 1
+2025-12-28 11:23:33,660 [INFO] Loaded URL docs: 1
+2025-12-28 11:23:33,660 [INFO] Total documents loaded: 4
+2025-12-28 11:23:33,661 [INFO] Previous sessions: 5
+2025-12-28 11:23:33,663 [INFO] Use pytorch device_name: cpu
+2025-12-28 11:23:33,664 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-28 11:23:39,474 [INFO] Deleting old FAISS index...
+2025-12-28 11:23:39,476 [INFO] Creating new FAISS index...
+2025-12-28 11:23:39,479 [INFO] Total chunks created: 89
+2025-12-28 11:23:40,522 [INFO] Loading faiss with AVX512 support.
+2025-12-28 11:23:40,523 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-28 11:23:40,523 [INFO] Loading faiss with AVX2 support.
+2025-12-28 11:23:40,556 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-28 11:23:40,572 [INFO] FAISS index created successfully.
+2025-12-28 11:23:40,574 [INFO] Initializing LLM for RAG...
+2025-12-28 11:23:40,870 [INFO] RAG chain created successfully.
+2025-12-28 11:23:40,870 [INFO] New session started: b3168f08-81d9-442e-a4e5-4849f61f3b5d
+2025-12-28 11:23:40,870 [INFO] Session ID: b3168f08-81d9-442e-a4e5-4849f61f3b5d
+2025-12-28 11:23:48,784 [INFO] Memory saved. Sessions: 6
+2025-12-28 11:23:56,139 [INFO] Memory saved. Sessions: 6
+2025-12-28 11:24:01,584 [INFO] Memory saved. Sessions: 6
+2025-12-28 11:24:08,893 [INFO] Memory saved. Sessions: 6
+2025-12-28 11:24:15,361 [INFO] Memory saved. Sessions: 6
+2025-12-28 11:24:19,105 [INFO] Memory saved. Sessions: 6
+2025-12-28 11:25:18,568 [INFO] Memory saved. Sessions: 6
+2025-12-28 11:25:32,760 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-28 11:25:32,871 [INFO] Loading documents...
+2025-12-28 11:25:32,872 [INFO] Loaded TXT docs: 1
+2025-12-28 11:25:33,064 [INFO] Loaded PDF pages: 1
+2025-12-28 11:25:36,184 [INFO] Loaded HTML docs: 1
+2025-12-28 11:25:55,744 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-28 11:25:55,850 [INFO] Loading documents...
+2025-12-28 11:25:55,851 [INFO] Loaded TXT docs: 1
+2025-12-28 11:25:56,041 [INFO] Loaded PDF pages: 1
+2025-12-28 11:25:58,752 [INFO] Loaded HTML docs: 1
+2025-12-28 11:26:00,470 [INFO] Loaded URL docs: 1
+2025-12-28 11:26:00,470 [INFO] Total documents loaded: 4
+2025-12-28 11:26:00,472 [INFO] Previous sessions: 6
+2025-12-28 11:26:00,475 [INFO] Use pytorch device_name: cpu
+2025-12-28 11:26:00,476 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-28 11:26:05,830 [INFO] Creating new FAISS index...
+2025-12-28 11:26:05,836 [INFO] Total chunks created: 89
+2025-12-28 11:26:06,929 [INFO] Loading faiss with AVX512 support.
+2025-12-28 11:26:06,930 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-28 11:26:06,930 [INFO] Loading faiss with AVX2 support.
+2025-12-28 11:26:06,955 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-28 11:26:06,969 [INFO] FAISS index created successfully.
+2025-12-28 11:26:06,970 [INFO] Initializing LLM for RAG...
+2025-12-28 11:26:07,439 [INFO] RAG chain created successfully.
+2025-12-28 11:26:07,450 [INFO] New session started: a19894c7-39d5-4229-a311-48affe104f27
+2025-12-28 11:26:07,461 [INFO] Session ID: a19894c7-39d5-4229-a311-48affe104f27
+2025-12-28 11:26:12,069 [INFO] Memory saved. Sessions: 7
+2025-12-28 11:26:16,988 [INFO] Memory saved. Sessions: 7
+2025-12-28 11:26:19,580 [INFO] Memory saved. Sessions: 7
+2025-12-28 11:26:23,266 [INFO] Memory saved. Sessions: 7
+2025-12-28 11:26:26,196 [INFO] Memory saved. Sessions: 7
+2025-12-28 11:26:31,333 [INFO] Memory saved. Sessions: 7
+2025-12-28 11:26:36,663 [INFO] Memory saved. Sessions: 7
+2025-12-28 11:27:21,587 [INFO] Memory saved. Sessions: 7
+2025-12-28 11:28:02,128 [INFO] Memory saved. Sessions: 7
+2025-12-28 11:29:53,259 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-28 11:29:53,705 [INFO] Loading documents...
+2025-12-28 11:29:53,709 [INFO] Loaded TXT docs: 1
+2025-12-28 11:29:54,495 [INFO] Loaded PDF pages: 1
+2025-12-28 11:30:01,608 [INFO] Loaded HTML docs: 1
+2025-12-28 11:30:02,654 [INFO] Loaded URL docs: 1
+2025-12-28 11:30:02,655 [INFO] Total documents loaded: 4
+2025-12-28 11:30:02,656 [INFO] Previous sessions: 7
+2025-12-28 11:30:02,662 [INFO] Use pytorch device_name: cpu
+2025-12-28 11:30:02,663 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-28 11:30:08,670 [INFO] Deleting old FAISS index...
+2025-12-28 11:30:08,674 [INFO] Creating new FAISS index...
+2025-12-28 11:30:08,684 [INFO] Total chunks created: 89
+2025-12-28 11:30:12,551 [INFO] Loading faiss with AVX512 support.
+2025-12-28 11:30:12,553 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-28 11:30:12,554 [INFO] Loading faiss with AVX2 support.
+2025-12-28 11:30:12,744 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-28 11:30:12,784 [INFO] FAISS index created successfully.
+2025-12-28 11:30:12,785 [INFO] Initializing LLM for RAG...
+2025-12-28 11:30:13,499 [INFO] RAG chain created successfully.
+2025-12-28 11:30:13,500 [INFO] New session started: a04fbef7-06c9-4de8-8f42-43edd66b0e85
+2025-12-28 11:30:13,500 [INFO] Session ID: a04fbef7-06c9-4de8-8f42-43edd66b0e85
+2025-12-28 11:30:28,765 [INFO] Memory saved. Sessions: 8
+2025-12-28 11:30:38,232 [INFO] Memory saved. Sessions: 8
+2025-12-28 11:30:47,740 [INFO] Memory saved. Sessions: 8
+2025-12-28 11:30:59,158 [INFO] Memory saved. Sessions: 8
+2025-12-28 11:31:07,376 [INFO] Memory saved. Sessions: 8
+2025-12-28 11:31:42,595 [INFO] Memory saved. Sessions: 8
+2025-12-28 11:33:09,216 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-28 11:33:09,445 [INFO] Loading documents...
+2025-12-28 11:33:09,446 [INFO] Loaded TXT docs: 1
+2025-12-28 11:33:09,649 [INFO] Loaded PDF pages: 1
+2025-12-28 11:33:12,310 [INFO] Loaded HTML docs: 1
+2025-12-28 11:33:13,170 [INFO] Loaded URL docs: 1
+2025-12-28 11:33:13,171 [INFO] Total documents loaded: 4
+2025-12-28 11:33:13,171 [INFO] Previous sessions: 0
+2025-12-28 11:33:13,173 [INFO] Use pytorch device_name: cpu
+2025-12-28 11:33:13,173 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-28 11:33:18,507 [INFO] Creating new FAISS index...
+2025-12-28 11:33:18,511 [INFO] Total chunks created: 28
+2025-12-28 11:33:19,571 [INFO] Loading faiss with AVX512 support.
+2025-12-28 11:33:19,572 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-28 11:33:19,572 [INFO] Loading faiss with AVX2 support.
+2025-12-28 11:33:19,600 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-28 11:33:19,616 [INFO] FAISS index created successfully.
+2025-12-28 11:33:19,617 [INFO] Initializing LLM for RAG...
+2025-12-28 11:33:19,952 [INFO] RAG chain created successfully.
+2025-12-28 11:33:19,952 [INFO] New session started: c3db80cc-9250-47a2-9deb-d120ffbabd5c
+2025-12-28 11:33:19,952 [INFO] Session ID: c3db80cc-9250-47a2-9deb-d120ffbabd5c
+2025-12-28 11:33:31,999 [INFO] Memory saved. Sessions: 1
+2025-12-28 11:33:35,090 [INFO] Memory saved. Sessions: 1
+2025-12-28 11:33:44,753 [INFO] Memory saved. Sessions: 1
+2025-12-28 11:33:53,098 [INFO] Memory saved. Sessions: 1
+2025-12-28 11:34:20,835 [INFO] Memory saved. Sessions: 1
+2025-12-28 11:34:25,670 [INFO] Memory saved. Sessions: 1
+2025-12-28 20:59:26,084 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-28 20:59:26,235 [INFO] Loading documents...
+2025-12-28 20:59:26,236 [INFO] Loaded TXT docs: 1
+2025-12-28 20:59:26,561 [INFO] Loaded PDF pages: 1
+2025-12-28 20:59:29,314 [INFO] Loaded HTML docs: 1
+2025-12-28 20:59:29,822 [INFO] Loaded URL docs: 1
+2025-12-28 20:59:29,822 [INFO] Total documents loaded: 4
+2025-12-28 20:59:29,823 [INFO] Previous sessions: 1
+2025-12-28 20:59:29,830 [INFO] Use pytorch device_name: cpu
+2025-12-28 20:59:29,831 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-28 20:59:34,483 [INFO] Deleting old FAISS index...
+2025-12-28 20:59:34,486 [INFO] Creating new FAISS index...
+2025-12-28 20:59:34,488 [INFO] Total chunks created: 28
+2025-12-28 20:59:35,794 [INFO] Loading faiss with AVX512 support.
+2025-12-28 20:59:35,795 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-28 20:59:35,795 [INFO] Loading faiss with AVX2 support.
+2025-12-28 20:59:35,913 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-28 20:59:35,931 [INFO] FAISS index created successfully.
+2025-12-28 20:59:35,931 [INFO] Initializing LLM for RAG...
+2025-12-28 20:59:36,298 [INFO] RAG chain created successfully.
+2025-12-28 20:59:36,298 [INFO] New session started: 2de41f94-d760-4c9f-b1b8-c8bcaef5cc90
+2025-12-28 20:59:36,298 [INFO] Session ID: 2de41f94-d760-4c9f-b1b8-c8bcaef5cc90
+2025-12-28 21:00:25,514 [INFO] Memory saved. Sessions: 2
+2025-12-28 21:01:14,647 [INFO] Memory saved. Sessions: 2
+2025-12-28 21:01:41,539 [INFO] Memory saved. Sessions: 2
+2025-12-28 21:02:04,786 [INFO] Memory saved. Sessions: 2
+2025-12-28 21:02:41,698 [INFO] Memory saved. Sessions: 2
+2025-12-28 21:03:04,035 [INFO] Memory saved. Sessions: 2
+2025-12-28 21:03:26,227 [INFO] Memory saved. Sessions: 2
+2025-12-28 21:03:35,897 [INFO] Memory saved. Sessions: 2
+2025-12-28 21:03:37,905 [INFO] Memory saved. Sessions: 2
+2025-12-28 21:13:21,374 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-28 21:13:21,379 [INFO] Loading documents...
+2025-12-28 21:13:21,380 [INFO] Loaded TXT docs: 1
+2025-12-28 21:13:21,700 [INFO] Loaded PDF pages: 1
+2025-12-28 21:13:25,706 [INFO] Loaded HTML docs: 1
+2025-12-28 21:13:28,047 [INFO] Loaded URL docs: 1
+2025-12-28 21:13:28,047 [INFO] Total documents loaded: 4
+2025-12-28 21:13:28,048 [INFO] Previous sessions: 2
+2025-12-28 21:13:28,052 [INFO] Use pytorch device_name: cpu
+2025-12-28 21:13:28,052 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-28 21:13:32,687 [INFO] Deleting old FAISS index...
+2025-12-28 21:13:32,690 [INFO] Creating new FAISS index...
+2025-12-28 21:13:32,693 [INFO] Total chunks created: 28
+2025-12-28 21:13:34,579 [INFO] Loading faiss with AVX512 support.
+2025-12-28 21:13:34,580 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-28 21:13:34,580 [INFO] Loading faiss with AVX2 support.
+2025-12-28 21:13:34,716 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-28 21:13:34,736 [INFO] FAISS index created successfully.
+2025-12-28 21:13:34,736 [INFO] Initializing LLM for RAG...
+2025-12-28 21:13:35,088 [INFO] RAG chain created successfully.
+2025-12-28 21:13:35,089 [INFO] New session started: f566ec3b-bf4d-4bba-bbdd-2515616e5432
+2025-12-28 21:13:35,089 [INFO] Session ID: f566ec3b-bf4d-4bba-bbdd-2515616e5432
+2025-12-28 21:13:57,567 [INFO] Memory saved. Sessions: 3
+2025-12-28 21:14:16,653 [INFO] Memory saved. Sessions: 3
+2025-12-28 21:14:31,464 [INFO] Memory saved. Sessions: 3
+2025-12-28 21:14:45,010 [INFO] Memory saved. Sessions: 3
+2025-12-28 21:15:14,298 [INFO] Memory saved. Sessions: 3
+2025-12-28 21:15:41,743 [INFO] Memory saved. Sessions: 3
+2025-12-28 21:15:50,651 [INFO] Memory saved. Sessions: 3
+2025-12-28 21:15:59,397 [INFO] Memory saved. Sessions: 3
+2025-12-28 21:16:02,029 [INFO] Memory saved. Sessions: 3
+2025-12-28 22:16:29,039 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-28 22:16:29,042 [INFO] Loading documents...
+2025-12-28 22:16:29,043 [INFO] Loaded TXT docs: 1
+2025-12-28 22:16:29,393 [INFO] Loaded PDF pages: 1
+2025-12-28 22:16:33,059 [INFO] Loaded HTML docs: 1
+2025-12-28 22:16:34,716 [INFO] Loaded URL docs: 1
+2025-12-28 22:16:34,716 [INFO] Total documents loaded: 4
+2025-12-28 22:16:34,718 [INFO] Previous sessions: 3
+2025-12-28 22:16:34,724 [INFO] Use pytorch device_name: cpu
+2025-12-28 22:16:34,724 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-28 22:16:39,162 [INFO] Total chunks created: 28
+2025-12-28 22:22:06,332 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-28 22:22:06,334 [INFO] Loading documents...
+2025-12-28 22:22:06,334 [INFO] Loaded TXT docs: 1
+2025-12-28 22:22:06,607 [INFO] Loaded PDF pages: 1
+2025-12-28 22:22:09,319 [INFO] Loaded HTML docs: 1
+2025-12-28 22:22:10,497 [INFO] Loaded URL docs: 1
+2025-12-28 22:22:10,497 [INFO] Total documents loaded: 4
+2025-12-28 22:22:10,498 [INFO] Previous sessions: 3
+2025-12-28 22:22:10,503 [INFO] Use pytorch device_name: cpu
+2025-12-28 22:22:10,503 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-28 22:22:14,965 [INFO] Total chunks created: 28
+2025-12-29 00:01:40,541 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 00:01:40,543 [INFO] Loading documents...
+2025-12-29 00:01:40,545 [INFO] Loaded TXT docs: 1
+2025-12-29 00:01:40,909 [INFO] Loaded PDF pages: 1
+2025-12-29 00:01:43,873 [INFO] Loaded HTML docs: 1
+2025-12-29 00:01:44,771 [INFO] Loaded URL docs: 1
+2025-12-29 00:01:44,771 [INFO] Total documents loaded: 4
+2025-12-29 00:01:44,773 [INFO] Previous sessions: 3
+2025-12-29 00:01:44,779 [INFO] Use pytorch device_name: cpu
+2025-12-29 00:01:44,779 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 00:01:51,490 [INFO] Total chunks created: 28
+2025-12-29 00:02:58,492 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 00:02:58,494 [INFO] Loading documents...
+2025-12-29 00:02:58,494 [INFO] Loaded TXT docs: 1
+2025-12-29 00:02:58,747 [INFO] Loaded PDF pages: 1
+2025-12-29 00:03:01,918 [INFO] Loaded HTML docs: 1
+2025-12-29 00:03:03,511 [INFO] Loaded URL docs: 1
+2025-12-29 00:03:03,511 [INFO] Total documents loaded: 4
+2025-12-29 00:03:03,513 [INFO] Previous sessions: 3
+2025-12-29 00:03:03,517 [INFO] Use pytorch device_name: cpu
+2025-12-29 00:03:03,517 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 00:03:08,788 [INFO] Total chunks created: 28
+2025-12-29 00:05:22,132 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 00:05:22,134 [INFO] Loading documents...
+2025-12-29 00:05:22,136 [INFO] Loaded TXT docs: 1
+2025-12-29 00:05:22,508 [INFO] Loaded PDF pages: 1
+2025-12-29 00:05:35,296 [INFO] Loaded HTML docs: 1
+2025-12-29 00:05:38,293 [INFO] Loaded URL docs: 1
+2025-12-29 00:05:38,293 [INFO] Total documents loaded: 4
+2025-12-29 00:05:38,293 [INFO] Previous sessions: 3
+2025-12-29 00:05:38,296 [INFO] Use pytorch device_name: cpu
+2025-12-29 00:05:38,296 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 00:05:43,674 [INFO] Total chunks created: 28
+2025-12-29 00:05:43,674 [INFO] Documents stored in  successfully.
+2025-12-29 00:05:43,674 [INFO] Initializing LLM for RAG...
+2025-12-29 00:06:01,454 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 00:06:01,458 [INFO] Loading documents...
+2025-12-29 00:06:01,459 [INFO] Loaded TXT docs: 1
+2025-12-29 00:06:01,728 [INFO] Loaded PDF pages: 1
+2025-12-29 00:06:04,464 [INFO] Loaded HTML docs: 1
+2025-12-29 00:06:04,855 [INFO] Loaded URL docs: 1
+2025-12-29 00:06:04,856 [INFO] Total documents loaded: 4
+2025-12-29 00:06:04,856 [INFO] Previous sessions: 3
+2025-12-29 00:06:04,858 [INFO] Use pytorch device_name: cpu
+2025-12-29 00:06:04,858 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 00:06:09,147 [INFO] Deleting old FAISS index...
+2025-12-29 00:06:09,151 [INFO] Creating new FAISS index...
+2025-12-29 00:06:09,152 [INFO] Total chunks created: 28
+2025-12-29 00:06:11,173 [INFO] Loading faiss with AVX512 support.
+2025-12-29 00:06:11,174 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-29 00:06:11,175 [INFO] Loading faiss with AVX2 support.
+2025-12-29 00:06:11,354 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-29 00:06:11,377 [INFO] FAISS index created successfully.
+2025-12-29 00:06:11,377 [INFO] Initializing LLM for RAG...
+2025-12-29 00:06:11,660 [INFO] RAG chain created successfully.
+2025-12-29 00:06:11,660 [INFO] New session started: acedaa4d-522c-4e27-865b-4f48c90431b3
+2025-12-29 00:06:11,660 [INFO] Session ID: acedaa4d-522c-4e27-865b-4f48c90431b3
+2025-12-29 00:06:22,179 [INFO] Memory saved. Sessions: 4
+2025-12-29 00:06:48,214 [INFO] Memory saved. Sessions: 4
+2025-12-29 00:07:00,270 [INFO] Memory saved. Sessions: 4
+2025-12-29 00:07:18,769 [INFO] Memory saved. Sessions: 4
+2025-12-29 00:07:24,270 [INFO] Memory saved. Sessions: 4
+2025-12-29 00:56:58,337 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 00:56:58,339 [INFO] Loading documents...
+2025-12-29 00:56:58,340 [INFO] Loaded TXT docs: 1
+2025-12-29 00:56:58,696 [INFO] Loaded PDF pages: 1
+2025-12-29 00:57:01,725 [INFO] Loaded HTML docs: 1
+2025-12-29 00:57:02,423 [INFO] Loaded URL docs: 1
+2025-12-29 00:57:02,423 [INFO] Total documents loaded: 4
+2025-12-29 00:57:02,426 [INFO] Previous sessions: 4
+2025-12-29 00:57:02,431 [INFO] Use pytorch device_name: cpu
+2025-12-29 00:57:02,432 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 00:57:06,903 [INFO] Deleting old FAISS index...
+2025-12-29 00:57:06,906 [INFO] Creating new FAISS index...
+2025-12-29 00:57:06,909 [INFO] Total chunks created: 28
+2025-12-29 00:57:08,573 [INFO] Loading faiss with AVX512 support.
+2025-12-29 00:57:08,574 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-29 00:57:08,574 [INFO] Loading faiss with AVX2 support.
+2025-12-29 00:57:08,695 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-29 00:57:08,713 [INFO] FAISS index created successfully.
+2025-12-29 00:57:08,713 [INFO] Initializing LLM for RAG...
+2025-12-29 00:57:09,046 [INFO] RAG chain created successfully.
+2025-12-29 00:57:09,046 [INFO] New session started: ed90798f-ce0e-4a05-899f-d07a92c00170
+2025-12-29 00:57:09,046 [INFO] Session ID: ed90798f-ce0e-4a05-899f-d07a92c00170
+2025-12-29 00:57:36,103 [INFO] Memory saved. Sessions: 5
+2025-12-29 00:57:57,893 [INFO] Memory saved. Sessions: 5
+2025-12-29 00:58:09,133 [INFO] Memory saved. Sessions: 5
+2025-12-29 00:58:24,676 [INFO] Memory saved. Sessions: 5
+2025-12-29 00:58:47,733 [INFO] Memory saved. Sessions: 5
+2025-12-29 00:59:19,932 [INFO] Memory saved. Sessions: 5
+2025-12-29 01:02:59,543 [INFO] Memory saved. Sessions: 5
+2025-12-29 01:21:24,230 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 01:21:24,233 [INFO] Loading documents...
+2025-12-29 01:21:24,236 [INFO] Loaded TXT docs: 1
+2025-12-29 01:21:24,699 [INFO] Loaded PDF pages: 1
+2025-12-29 01:21:28,561 [INFO] Loaded HTML docs: 1
+2025-12-29 01:21:29,374 [INFO] Loaded URL docs: 1
+2025-12-29 01:21:29,374 [INFO] Total documents loaded: 4
+2025-12-29 01:21:29,375 [INFO] Previous sessions: 5
+2025-12-29 01:21:29,383 [INFO] Use pytorch device_name: cpu
+2025-12-29 01:21:29,383 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 01:21:34,285 [INFO] Deleting old FAISS index...
+2025-12-29 01:21:34,289 [INFO] Creating new FAISS index...
+2025-12-29 01:21:34,292 [INFO] Total chunks created: 28
+2025-12-29 01:21:40,741 [INFO] Loading faiss with AVX512 support.
+2025-12-29 01:21:40,742 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-29 01:21:40,742 [INFO] Loading faiss with AVX2 support.
+2025-12-29 01:21:40,893 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-29 01:21:40,926 [INFO] FAISS index created successfully.
+2025-12-29 01:21:40,927 [INFO] Initializing LLM...
+2025-12-29 01:21:41,588 [INFO] RAG + Chat chains ready.
+2025-12-29 01:21:41,589 [INFO] New session started: 3f05f14a-c710-4056-bddf-c42be0625bfa
+2025-12-29 01:21:41,589 [INFO] Session ID: 3f05f14a-c710-4056-bddf-c42be0625bfa
+2025-12-29 01:21:58,777 [INFO] Memory saved. Sessions: 6
+2025-12-29 01:22:22,536 [INFO] Memory saved. Sessions: 6
+2025-12-29 01:22:40,545 [INFO] Memory saved. Sessions: 6
+2025-12-29 01:22:51,814 [INFO] Memory saved. Sessions: 6
+2025-12-29 01:23:08,947 [INFO] Memory saved. Sessions: 6
+2025-12-29 01:23:51,960 [INFO] Memory saved. Sessions: 6
+2025-12-29 01:24:07,607 [INFO] Memory saved. Sessions: 6
+2025-12-29 01:24:12,168 [INFO] Memory saved. Sessions: 6
+2025-12-29 02:15:12,408 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 02:15:12,411 [INFO] Loading documents...
+2025-12-29 02:15:12,413 [INFO] Loaded TXT docs: 1
+2025-12-29 02:15:12,919 [INFO] Loaded PDF pages: 1
+2025-12-29 02:15:17,044 [INFO] Loaded HTML docs: 1
+2025-12-29 02:15:17,605 [INFO] Loaded URL docs: 1
+2025-12-29 02:15:17,605 [INFO] Total documents loaded: 4
+2025-12-29 02:15:17,608 [INFO] Previous sessions: 6
+2025-12-29 02:15:17,613 [INFO] Use pytorch device_name: cpu
+2025-12-29 02:15:17,613 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 02:15:24,257 [INFO] Creating new FAISS index...
+2025-12-29 02:15:24,259 [INFO] Total chunks created: 28
+2025-12-29 02:15:26,793 [INFO] Loading faiss with AVX512 support.
+2025-12-29 02:15:26,794 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-29 02:15:26,794 [INFO] Loading faiss with AVX2 support.
+2025-12-29 02:15:26,936 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-29 02:15:26,958 [INFO] FAISS index created and saved successfully.
+2025-12-29 02:15:26,959 [INFO] Initializing LLM...
+2025-12-29 02:15:27,489 [INFO] RAG + Chat chains ready.
+2025-12-29 02:15:27,489 [INFO] New session started: aef99d84-b990-4e6b-9c43-e72ee3997707
+2025-12-29 02:15:27,489 [INFO] Session ID: aef99d84-b990-4e6b-9c43-e72ee3997707
+2025-12-29 02:15:38,259 [INFO] Memory saved. Sessions: 7
+2025-12-29 02:15:43,369 [INFO] Memory saved. Sessions: 7
+2025-12-29 02:15:50,033 [INFO] Memory saved. Sessions: 7
+2025-12-29 02:15:52,368 [INFO] Memory saved. Sessions: 7
+2025-12-29 02:15:59,037 [INFO] Memory saved. Sessions: 7
+2025-12-29 02:16:06,899 [INFO] Memory saved. Sessions: 7
+2025-12-29 02:16:20,948 [INFO] Memory saved. Sessions: 7
+2025-12-29 02:16:24,216 [INFO] Memory saved. Sessions: 7
+2025-12-29 02:16:26,061 [INFO] Memory saved. Sessions: 7
+2025-12-29 02:16:30,429 [INFO] Memory saved. Sessions: 7
+2025-12-29 02:16:37,479 [INFO] Memory saved. Sessions: 7
+2025-12-29 02:20:39,019 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 02:20:39,022 [INFO] Loading documents...
+2025-12-29 02:20:39,024 [INFO] Loaded TXT docs: 1
+2025-12-29 02:20:39,407 [INFO] Loaded PDF pages: 1
+2025-12-29 02:20:42,344 [INFO] Loaded HTML docs: 1
+2025-12-29 02:20:42,821 [INFO] Loaded URL docs: 1
+2025-12-29 02:20:42,821 [INFO] Total documents loaded: 4
+2025-12-29 02:20:42,823 [INFO] Previous sessions: 7
+2025-12-29 02:20:42,829 [INFO] Use pytorch device_name: cpu
+2025-12-29 02:20:42,830 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 02:20:47,073 [INFO] Loading existing FAISS index...
+2025-12-29 02:20:47,078 [INFO] Loading faiss with AVX512 support.
+2025-12-29 02:20:47,079 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-29 02:20:47,079 [INFO] Loading faiss with AVX2 support.
+2025-12-29 02:20:47,228 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-29 02:20:47,247 [INFO] Initializing LLM...
+2025-12-29 02:20:47,590 [INFO] RAG + Chat chains ready.
+2025-12-29 02:20:47,590 [INFO] New session started: 7a9c8df1-5a5d-4d26-99ee-a62a8153863d
+2025-12-29 02:20:47,591 [INFO] Session ID: 7a9c8df1-5a5d-4d26-99ee-a62a8153863d
+2025-12-29 02:21:36,950 [INFO] Memory saved. Sessions: 8
+2025-12-29 02:22:11,984 [INFO] Memory saved. Sessions: 8
+2025-12-29 02:22:29,683 [INFO] Memory saved. Sessions: 8
+2025-12-29 02:22:37,310 [INFO] Memory saved. Sessions: 8
+2025-12-29 02:22:57,679 [INFO] Memory saved. Sessions: 8
+2025-12-29 02:33:24,167 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 02:33:24,170 [INFO] Loading documents...
+2025-12-29 02:33:24,172 [INFO] Loaded TXT docs: 1
+2025-12-29 02:33:24,625 [INFO] Loaded PDF pages: 1
+2025-12-29 02:33:27,832 [INFO] Loaded HTML docs: 1
+2025-12-29 02:33:28,287 [INFO] Loaded URL docs: 1
+2025-12-29 02:33:28,287 [INFO] Total documents loaded: 4
+2025-12-29 02:33:28,289 [INFO] Previous sessions: 8
+2025-12-29 02:33:28,292 [INFO] Use pytorch device_name: cpu
+2025-12-29 02:33:28,292 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 02:33:34,406 [INFO] Loading existing FAISS index...
+2025-12-29 02:33:34,413 [INFO] Loading faiss with AVX512 support.
+2025-12-29 02:33:34,413 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-29 02:33:34,413 [INFO] Loading faiss with AVX2 support.
+2025-12-29 02:33:34,562 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-29 02:33:34,580 [INFO] Initializing LLM...
+2025-12-29 02:33:34,945 [INFO] RAG + Chat chains ready.
+2025-12-29 02:33:34,945 [INFO] New session started: 1be32d87-4a82-4da8-9d45-7d9e7b63109b
+2025-12-29 02:33:34,945 [INFO] Session ID: 1be32d87-4a82-4da8-9d45-7d9e7b63109b
+2025-12-29 02:51:59,411 [INFO] Memory saved. Sessions: 9
+2025-12-29 02:52:11,118 [INFO] Memory saved. Sessions: 9
+2025-12-29 02:52:34,187 [INFO] Memory saved. Sessions: 9
+2025-12-29 02:53:30,969 [INFO] Memory saved. Sessions: 9
+2025-12-29 02:53:35,548 [INFO] Memory saved. Sessions: 9
+2025-12-29 04:56:33,833 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 04:56:35,223 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.147:5000
+2025-12-29 04:56:35,225 [INFO] [33mPress CTRL+C to quit[0m
+2025-12-29 04:56:35,259 [INFO]  * Restarting with watchdog (windowsapi)
+2025-12-29 04:56:51,625 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 04:56:51,650 [WARNING]  * Debugger is active!
+2025-12-29 04:56:51,719 [INFO]  * Debugger PIN: 199-277-305
+2025-12-29 04:57:46,248 [INFO]  * Detected change in 'C:\\Users\\Jaswanth\\Desktop\\chatbot\\.venv\\Lib\\site-packages\\jinja2\\__init__.py', reloading
+2025-12-29 04:57:46,257 [INFO]  * Detected change in 'C:\\Users\\Jaswanth\\Desktop\\chatbot\\.venv\\Lib\\site-packages\\jinja2\\environment.py', reloading
+2025-12-29 04:57:50,452 [INFO]  * Restarting with watchdog (windowsapi)
+2025-12-29 04:58:15,456 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 04:58:15,498 [WARNING]  * Debugger is active!
+2025-12-29 04:58:15,506 [INFO]  * Debugger PIN: 199-277-305
+2025-12-29 05:02:59,080 [INFO]  * Detected change in 'C:\\Users\\Jaswanth\\Desktop\\chatbot\\app.py', reloading
+2025-12-29 05:02:59,138 [INFO]  * Detected change in 'C:\\Users\\Jaswanth\\Desktop\\chatbot\\app.py', reloading
+2025-12-29 05:06:15,760 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 05:06:17,109 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.147:5000
+2025-12-29 05:06:17,109 [INFO] [33mPress CTRL+C to quit[0m
+2025-12-29 07:19:12,226 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 07:19:12,231 [INFO] Loading documents...
+2025-12-29 07:19:12,232 [INFO] Loaded TXT docs: 1
+2025-12-29 07:19:12,648 [INFO] Loaded PDF pages: 1
+2025-12-29 07:19:22,050 [INFO] Loaded HTML docs: 1
+2025-12-29 07:19:22,052 [INFO] fake_useragent not found, using default user agent.To get a realistic header for requests, `pip install fake_useragent`.
+2025-12-29 07:19:23,028 [INFO] Loaded URL docs: 1
+2025-12-29 07:19:23,029 [INFO] Total documents loaded: 4
+2025-12-29 07:19:23,031 [INFO] Previous sessions: 9
+2025-12-29 07:19:40,601 [INFO] Use pytorch device_name: cpu
+2025-12-29 07:19:40,601 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 07:19:46,239 [INFO] Loading existing FAISS index...
+2025-12-29 07:19:46,247 [INFO] Loading faiss with AVX512 support.
+2025-12-29 07:19:46,247 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-29 07:19:46,247 [INFO] Loading faiss with AVX2 support.
+2025-12-29 07:19:46,424 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-29 07:20:34,496 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 07:20:34,497 [INFO] Loading documents...
+2025-12-29 07:20:34,498 [INFO] Loaded TXT docs: 1
+2025-12-29 07:20:34,864 [INFO] Loaded PDF pages: 1
+2025-12-29 07:20:41,943 [INFO] Loaded HTML docs: 1
+2025-12-29 07:20:41,944 [INFO] fake_useragent not found, using default user agent.To get a realistic header for requests, `pip install fake_useragent`.
+2025-12-29 07:20:42,889 [INFO] Loaded URL docs: 1
+2025-12-29 07:20:42,889 [INFO] Total documents loaded: 4
+2025-12-29 07:20:42,891 [INFO] Previous sessions: 9
+2025-12-29 07:20:57,481 [INFO] Use pytorch device_name: cpu
+2025-12-29 07:20:57,481 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 07:21:02,559 [INFO] Creating new FAISS index...
+2025-12-29 07:21:02,561 [INFO] Total chunks created: 28
+2025-12-29 07:21:04,524 [INFO] Loading faiss with AVX512 support.
+2025-12-29 07:21:04,524 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-29 07:21:04,524 [INFO] Loading faiss with AVX2 support.
+2025-12-29 07:21:04,637 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-29 07:21:04,659 [INFO] FAISS index created and saved successfully.
+2025-12-29 07:21:04,659 [INFO] Initializing LLM...
+2025-12-29 07:21:05,493 [INFO] RAG + Chat chains ready.
+2025-12-29 07:21:05,493 [INFO] New session started: 4c3b6c1e-b90e-4b21-90a8-6403a277f314
+2025-12-29 07:21:05,493 [INFO] Session ID: 4c3b6c1e-b90e-4b21-90a8-6403a277f314
+2025-12-29 07:22:47,876 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 07:22:47,879 [INFO] Loading documents...
+2025-12-29 07:22:47,880 [INFO] Loaded TXT docs: 1
+2025-12-29 07:22:48,277 [INFO] Loaded PDF pages: 1
+2025-12-29 07:22:55,714 [INFO] Loaded HTML docs: 1
+2025-12-29 07:22:55,715 [INFO] fake_useragent not found, using default user agent.To get a realistic header for requests, `pip install fake_useragent`.
+2025-12-29 07:22:56,657 [INFO] Loaded URL docs: 1
+2025-12-29 07:22:56,657 [INFO] Total documents loaded: 4
+2025-12-29 07:22:56,658 [INFO] Previous sessions: 9
+2025-12-29 07:23:10,999 [INFO] Use pytorch device_name: cpu
+2025-12-29 07:23:11,000 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 07:23:16,210 [INFO] Loading existing FAISS index...
+2025-12-29 07:23:16,215 [INFO] Loading faiss with AVX512 support.
+2025-12-29 07:23:16,215 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-29 07:23:16,215 [INFO] Loading faiss with AVX2 support.
+2025-12-29 07:23:16,399 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-29 07:23:16,419 [INFO] Initializing LLM...
+2025-12-29 07:23:17,140 [INFO] RAG + Chat chains ready.
+2025-12-29 07:23:17,140 [INFO] New session started: 1ad57a03-493e-4a31-bf01-2f97ffa96587
+2025-12-29 07:23:17,142 [INFO] Session ID: 1ad57a03-493e-4a31-bf01-2f97ffa96587
+2025-12-29 07:23:27,376 [INFO] Memory saved. Sessions: 10
+2025-12-29 07:26:05,448 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 07:26:05,451 [INFO] Loading documents...
+2025-12-29 07:26:05,452 [INFO] Loaded TXT docs: 1
+2025-12-29 07:26:05,901 [INFO] Loaded PDF pages: 1
+2025-12-29 07:26:15,505 [INFO] Loaded HTML docs: 1
+2025-12-29 07:26:15,508 [INFO] fake_useragent not found, using default user agent.To get a realistic header for requests, `pip install fake_useragent`.
+2025-12-29 07:26:16,318 [INFO] Loaded URL docs: 1
+2025-12-29 07:26:16,318 [INFO] Total documents loaded: 4
+2025-12-29 07:26:16,320 [INFO] New session started: f4eb8afd-0236-4cba-8bc0-7c5fa777b69c
+2025-12-29 07:26:38,120 [INFO] Use pytorch device_name: cpu
+2025-12-29 07:26:38,120 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 07:26:43,357 [INFO] Loading existing FAISS index...
+2025-12-29 07:26:43,361 [INFO] Loading faiss with AVX512 support.
+2025-12-29 07:26:43,362 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-29 07:26:43,362 [INFO] Loading faiss with AVX2 support.
+2025-12-29 07:26:45,511 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-29 07:26:45,523 [INFO] Initializing LLM...
+2025-12-29 07:26:46,133 [INFO] RAG + Chat chains ready.
+2025-12-29 07:27:02,580 [INFO] Memory saved. Sessions: 11
+2025-12-29 07:29:56,992 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 07:29:56,994 [INFO] Loading documents...
+2025-12-29 07:29:56,996 [INFO] Loaded TXT docs: 1
+2025-12-29 07:29:57,581 [INFO] Loaded PDF pages: 1
+2025-12-29 07:30:07,381 [INFO] Loaded HTML docs: 1
+2025-12-29 07:30:07,383 [INFO] fake_useragent not found, using default user agent.To get a realistic header for requests, `pip install fake_useragent`.
+2025-12-29 07:30:08,274 [INFO] Loaded URL docs: 1
+2025-12-29 07:30:08,274 [INFO] Total documents loaded: 4
+2025-12-29 07:30:08,275 [INFO] New session started: f24b9690-1986-4324-b234-8b7c3144a23c
+2025-12-29 07:30:22,518 [INFO] Use pytorch device_name: cpu
+2025-12-29 07:30:22,518 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 07:30:28,018 [INFO] Loading existing FAISS index...
+2025-12-29 07:30:28,024 [INFO] Loading faiss with AVX512 support.
+2025-12-29 07:30:28,024 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-29 07:30:28,024 [INFO] Loading faiss with AVX2 support.
+2025-12-29 07:30:28,168 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-29 07:30:28,186 [INFO] Initializing LLM...
+2025-12-29 07:30:28,800 [INFO] RAG + Chat chains ready.
+2025-12-29 07:30:36,532 [INFO] Memory saved. Sessions: 12
+2025-12-29 07:30:42,021 [INFO] Memory saved. Sessions: 12
+2025-12-29 07:31:00,082 [INFO] Memory saved. Sessions: 12
+2025-12-29 07:31:10,862 [INFO] Memory saved. Sessions: 12
+2025-12-29 07:31:16,802 [INFO] Memory saved. Sessions: 12
+2025-12-29 07:31:23,243 [INFO] Memory saved. Sessions: 12
+2025-12-29 07:31:28,544 [INFO] Memory saved. Sessions: 12
+2025-12-29 07:38:05,657 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 07:38:05,660 [INFO] Loading documents...
+2025-12-29 07:38:05,663 [INFO] Loaded TXT docs: 1
+2025-12-29 07:38:06,523 [INFO] Loaded PDF pages: 1
+2025-12-29 07:38:34,364 [INFO] Loaded HTML docs: 1
+2025-12-29 07:38:34,367 [INFO] fake_useragent not found, using default user agent.To get a realistic header for requests, `pip install fake_useragent`.
+2025-12-29 07:38:35,422 [INFO] Loaded URL docs: 1
+2025-12-29 07:38:35,424 [INFO] Total documents loaded: 4
+2025-12-29 07:38:35,424 [INFO] Loading memory...
+2025-12-29 07:38:35,427 [INFO] New session started: 38d6c182-b4e0-472e-a531-677ff1a9f6a5
+2025-12-29 07:38:35,427 [INFO] Loading vectorstore...
+2025-12-29 07:39:09,905 [INFO] Use pytorch device_name: cpu
+2025-12-29 07:39:09,906 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 07:39:15,712 [INFO] Loading existing FAISS index...
+2025-12-29 07:39:15,719 [INFO] Loading faiss with AVX512 support.
+2025-12-29 07:39:15,720 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-29 07:39:15,720 [INFO] Loading faiss with AVX2 support.
+2025-12-29 07:39:16,418 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-29 07:39:16,449 [INFO] Building chains...
+2025-12-29 07:39:16,449 [INFO] Initializing LLM...
+2025-12-29 07:39:17,056 [INFO] RAG + Chat chains ready.
+2025-12-29 07:39:18,676 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-29 07:39:18,814 [INFO] Memory saved. Sessions: 13
+2025-12-29 07:39:32,288 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-29 07:39:32,706 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-29 07:39:32,999 [INFO] Memory saved. Sessions: 13
+2025-12-29 07:40:08,787 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-29 07:40:09,344 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-29 07:40:10,400 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-29 07:40:10,618 [INFO] Memory saved. Sessions: 13
+2025-12-29 07:40:23,605 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-29 07:40:23,947 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-29 07:40:23,998 [INFO] Memory saved. Sessions: 13
+2025-12-29 08:21:34,375 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 08:21:34,405 [INFO] Loaded 0 documents from backend/data
+2025-12-29 08:22:20,579 [INFO] Use pytorch device_name: cpu
+2025-12-29 08:22:20,579 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 08:22:28,567 [INFO] Creating new FAISS index...
+2025-12-29 08:22:28,582 [INFO] Loading faiss with AVX512 support.
+2025-12-29 08:22:28,583 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-29 08:22:28,583 [INFO] Loading faiss with AVX2 support.
+2025-12-29 08:22:28,702 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-29 08:24:52,870 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 08:24:52,876 [INFO] Loaded 0 documents from backend/data
+2025-12-29 08:25:21,114 [INFO] Use pytorch device_name: cpu
+2025-12-29 08:25:21,114 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 08:25:26,502 [INFO] Creating new FAISS index...
+2025-12-29 08:25:26,519 [INFO] Loading faiss with AVX512 support.
+2025-12-29 08:25:26,519 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-29 08:25:26,519 [INFO] Loading faiss with AVX2 support.
+2025-12-29 08:25:26,689 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-29 08:39:14,417 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 08:39:14,422 [INFO] Loading documents...
+2025-12-29 08:39:14,425 [INFO] Loaded TXT docs: 1
+2025-12-29 08:39:14,931 [INFO] Loaded PDF pages: 1
+2025-12-29 08:39:24,802 [INFO] Loaded HTML docs: 1
+2025-12-29 08:39:24,803 [INFO] fake_useragent not found, using default user agent.To get a realistic header for requests, `pip install fake_useragent`.
+2025-12-29 08:39:25,645 [INFO] Loaded URL docs: 1
+2025-12-29 08:39:25,645 [INFO] Total documents loaded: 4
+2025-12-29 08:39:25,647 [INFO] New session started: 3072c619-8087-4720-9d47-c50061e3ef75
+2025-12-29 08:39:42,640 [INFO] Use pytorch device_name: cpu
+2025-12-29 08:39:42,641 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 08:39:48,324 [INFO] Loading existing FAISS index...
+2025-12-29 08:39:48,331 [INFO] Loading faiss with AVX512 support.
+2025-12-29 08:39:48,331 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-29 08:39:48,331 [INFO] Loading faiss with AVX2 support.
+2025-12-29 08:39:48,474 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-29 08:39:48,505 [INFO] Initializing LLM...
+2025-12-29 08:39:50,721 [INFO] RAG + Chat chains ready.
+2025-12-29 08:40:24,602 [INFO] Memory saved. Sessions: 14
+2025-12-29 08:40:34,784 [INFO] Memory saved. Sessions: 14
+2025-12-29 08:42:36,415 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 08:42:36,428 [INFO] Loaded TXT docs: 1
+2025-12-29 08:42:37,113 [INFO] Loaded PDF pages: 1
+2025-12-29 08:42:50,666 [INFO] Loaded HTML docs: 1
+2025-12-29 08:42:50,668 [INFO] fake_useragent not found, using default user agent.To get a realistic header for requests, `pip install fake_useragent`.
+2025-12-29 08:42:52,048 [INFO] Loaded URL docs: 1
+2025-12-29 08:42:52,048 [INFO] Total documents loaded: 4
+2025-12-29 08:42:52,053 [INFO] New session started: a60f94c6-abb3-49e2-998e-b89a19ab4eb0
+2025-12-29 08:43:05,372 [INFO] Use pytorch device_name: cpu
+2025-12-29 08:43:05,372 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 08:43:11,192 [INFO] Loading existing FAISS index...
+2025-12-29 08:43:11,205 [INFO] Loading faiss with AVX512 support.
+2025-12-29 08:43:11,206 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-29 08:43:11,206 [INFO] Loading faiss with AVX2 support.
+2025-12-29 08:43:11,347 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-29 08:43:11,368 [INFO] Initializing LLM...
+2025-12-29 08:43:11,894 [INFO] RAG + Chat chains ready.
+2025-12-29 08:43:13,264 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://172.20.10.2:8000
+2025-12-29 08:43:13,264 [INFO] [33mPress CTRL+C to quit[0m
+2025-12-29 08:43:13,292 [INFO]  * Restarting with watchdog (windowsapi)
+2025-12-29 08:43:15,133 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 08:43:15,136 [INFO] Loaded TXT docs: 1
+2025-12-29 08:43:15,437 [INFO] Loaded PDF pages: 1
+2025-12-29 08:43:21,914 [INFO] Loaded HTML docs: 1
+2025-12-29 08:43:21,915 [INFO] fake_useragent not found, using default user agent.To get a realistic header for requests, `pip install fake_useragent`.
+2025-12-29 08:43:22,614 [INFO] Loaded URL docs: 1
+2025-12-29 08:43:22,615 [INFO] Total documents loaded: 4
+2025-12-29 08:43:22,623 [INFO] New session started: 85276472-414c-4306-80b6-7d41addab9cd
+2025-12-29 08:43:38,797 [INFO] Use pytorch device_name: cpu
+2025-12-29 08:43:38,797 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 08:43:45,648 [INFO] Loading existing FAISS index...
+2025-12-29 08:43:45,652 [INFO] Loading faiss with AVX512 support.
+2025-12-29 08:43:45,652 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-29 08:43:45,652 [INFO] Loading faiss with AVX2 support.
+2025-12-29 08:43:45,681 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-29 08:43:45,695 [INFO] Initializing LLM...
+2025-12-29 08:43:46,227 [INFO] RAG + Chat chains ready.
+2025-12-29 08:43:46,264 [WARNING]  * Debugger is active!
+2025-12-29 08:43:46,269 [INFO]  * Debugger PIN: 199-277-305
+2025-12-29 08:46:37,151 [INFO]  * Detected change in 'C:\\Users\\Jaswanth\\Desktop\\chatbot\\app.py', reloading
+2025-12-29 08:46:54,416 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 08:46:54,422 [INFO] Loaded TXT docs: 1
+2025-12-29 08:46:54,972 [INFO] Loaded PDF pages: 1
+2025-12-29 08:47:03,650 [INFO] Loaded HTML docs: 1
+2025-12-29 08:47:03,651 [INFO] fake_useragent not found, using default user agent.To get a realistic header for requests, `pip install fake_useragent`.
+2025-12-29 08:47:04,843 [INFO] Loaded URL docs: 1
+2025-12-29 08:47:04,843 [INFO] Total documents loaded: 4
+2025-12-29 08:47:04,845 [INFO] New session started: 0b4fb65e-0e9b-4c05-82f5-739bbe3254ef
+2025-12-29 08:47:16,316 [INFO] Use pytorch device_name: cpu
+2025-12-29 08:47:16,316 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 08:47:21,205 [INFO] Loading existing FAISS index...
+2025-12-29 08:47:21,209 [INFO] Loading faiss with AVX512 support.
+2025-12-29 08:47:21,209 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-29 08:47:21,209 [INFO] Loading faiss with AVX2 support.
+2025-12-29 08:47:21,263 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-29 08:47:21,282 [INFO] Initializing LLM...
+2025-12-29 08:47:21,813 [INFO] RAG + Chat chains ready.
+2025-12-29 08:47:23,144 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://172.20.10.2:8000
+2025-12-29 08:47:23,144 [INFO] [33mPress CTRL+C to quit[0m
+2025-12-29 08:49:53,079 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 08:50:34,145 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 08:51:42,562 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 08:54:05,423 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 08:54:05,430 [INFO] Loaded TXT docs: 1
+2025-12-29 08:54:05,882 [INFO] Loaded PDF pages: 1
+2025-12-29 08:54:14,897 [INFO] Loaded HTML docs: 1
+2025-12-29 08:54:14,898 [INFO] fake_useragent not found, using default user agent.To get a realistic header for requests, `pip install fake_useragent`.
+2025-12-29 08:54:15,835 [INFO] Loaded URL docs: 1
+2025-12-29 08:54:15,836 [INFO] Total documents loaded: 4
+2025-12-29 08:54:15,837 [INFO] New session started: 4144c277-5060-414a-9cba-86c318ac3d8c
+2025-12-29 08:54:31,725 [INFO] Use pytorch device_name: cpu
+2025-12-29 08:54:31,726 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 08:54:36,994 [INFO] Loading existing FAISS index...
+2025-12-29 08:54:36,999 [INFO] Loading faiss with AVX512 support.
+2025-12-29 08:54:36,999 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-29 08:54:36,999 [INFO] Loading faiss with AVX2 support.
+2025-12-29 08:54:37,154 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-29 08:54:37,178 [INFO] Initializing LLM...
+2025-12-29 08:54:38,425 [INFO] RAG + Chat chains ready.
+2025-12-29 08:54:39,985 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://172.20.10.2:8000
+2025-12-29 08:54:39,985 [INFO] [33mPress CTRL+C to quit[0m
+2025-12-29 08:54:40,005 [INFO]  * Restarting with watchdog (windowsapi)
+2025-12-29 08:54:42,939 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 08:54:42,943 [INFO] Loaded TXT docs: 1
+2025-12-29 08:54:43,325 [INFO] Loaded PDF pages: 1
+2025-12-29 08:54:51,181 [INFO] Loaded HTML docs: 1
+2025-12-29 08:54:51,182 [INFO] fake_useragent not found, using default user agent.To get a realistic header for requests, `pip install fake_useragent`.
+2025-12-29 08:54:52,018 [INFO] Loaded URL docs: 1
+2025-12-29 08:54:52,018 [INFO] Total documents loaded: 4
+2025-12-29 08:54:52,020 [INFO] New session started: 06823c73-f5e5-4931-8fa5-ddc2a775c7da
+2025-12-29 08:55:01,751 [INFO] Use pytorch device_name: cpu
+2025-12-29 08:55:01,751 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 08:55:07,711 [INFO] Loading existing FAISS index...
+2025-12-29 08:55:07,715 [INFO] Loading faiss with AVX512 support.
+2025-12-29 08:55:07,716 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-29 08:55:07,716 [INFO] Loading faiss with AVX2 support.
+2025-12-29 08:55:07,746 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-29 08:55:07,762 [INFO] Initializing LLM...
+2025-12-29 08:55:08,270 [INFO] RAG + Chat chains ready.
+2025-12-29 08:55:08,294 [WARNING]  * Debugger is active!
+2025-12-29 08:55:08,301 [INFO]  * Debugger PIN: 199-277-305
+2025-12-29 08:57:11,330 [INFO]  * Detected change in 'C:\\Users\\Jaswanth\\Desktop\\chatbot\\app.py', reloading
+2025-12-29 08:57:36,713 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 08:57:36,718 [INFO] Loaded TXT docs: 1
+2025-12-29 08:57:37,361 [INFO] Loaded PDF pages: 1
+2025-12-29 08:57:48,754 [INFO] Loaded HTML docs: 1
+2025-12-29 08:57:48,756 [INFO] fake_useragent not found, using default user agent.To get a realistic header for requests, `pip install fake_useragent`.
+2025-12-29 08:57:49,619 [INFO] Loaded URL docs: 1
+2025-12-29 08:57:49,619 [INFO] Total documents loaded: 4
+2025-12-29 08:57:49,621 [INFO] New session started: 13730f00-651a-4283-b08c-2358c09b18d4
+2025-12-29 08:58:05,308 [INFO] Use pytorch device_name: cpu
+2025-12-29 08:58:05,310 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 08:58:12,236 [INFO] Loading existing FAISS index...
+2025-12-29 08:58:12,248 [INFO] Loading faiss with AVX512 support.
+2025-12-29 08:58:12,249 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-29 08:58:12,249 [INFO] Loading faiss with AVX2 support.
+2025-12-29 08:58:12,466 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-29 08:58:12,499 [INFO] Initializing LLM...
+2025-12-29 08:58:13,658 [INFO] RAG + Chat chains ready.
+2025-12-29 08:58:15,027 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://172.20.10.2:8000
+2025-12-29 08:58:15,027 [INFO] [33mPress CTRL+C to quit[0m
+2025-12-29 09:04:23,434 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 09:04:24,885 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://172.20.10.2:8000
+2025-12-29 09:04:24,885 [INFO] [33mPress CTRL+C to quit[0m
+2025-12-29 09:04:24,909 [INFO]  * Restarting with watchdog (windowsapi)
+2025-12-29 09:04:27,471 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 09:04:27,506 [WARNING]  * Debugger is active!
+2025-12-29 09:04:27,519 [INFO]  * Debugger PIN: 199-277-305
+2025-12-29 09:19:52,206 [INFO]  * Detected change in 'C:\\Users\\Jaswanth\\Desktop\\chatbot\\config.py', reloading
+2025-12-29 09:19:52,286 [INFO]  * Detected change in 'C:\\Users\\Jaswanth\\Desktop\\chatbot\\logger.py', reloading
+2025-12-29 09:20:21,299 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 09:20:22,889 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://172.20.10.2:8000
+2025-12-29 09:20:22,889 [INFO] [33mPress CTRL+C to quit[0m
+2025-12-29 09:20:22,923 [INFO]  * Restarting with watchdog (windowsapi)
+2025-12-29 09:20:28,590 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 09:20:28,697 [WARNING]  * Debugger is active!
+2025-12-29 09:20:28,712 [INFO]  * Debugger PIN: 199-277-305
+2025-12-29 09:20:28,930 [INFO]  * Detected change in 'C:\\Users\\Jaswanth\\Desktop\\chatbot\\.venv\\Lib\\site-packages\\scipy\\optimize\\_nonlin.py', reloading
+2025-12-29 09:20:29,328 [INFO]  * Restarting with watchdog (windowsapi)
+2025-12-29 09:20:33,111 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 09:20:33,286 [WARNING]  * Debugger is active!
+2025-12-29 09:20:33,302 [INFO]  * Debugger PIN: 199-277-305
+2025-12-29 09:20:33,530 [INFO]  * Detected change in 'C:\\Users\\Jaswanth\\Desktop\\chatbot\\.venv\\Lib\\site-packages\\sympy\\polys\\domains\\gmpyfinitefield.py', reloading
+2025-12-29 09:20:34,194 [INFO]  * Restarting with watchdog (windowsapi)
+2025-12-29 09:20:40,053 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 09:20:40,219 [WARNING]  * Debugger is active!
+2025-12-29 09:20:40,232 [INFO]  * Debugger PIN: 199-277-305
+2025-12-29 09:20:40,440 [INFO]  * Detected change in 'C:\\Users\\Jaswanth\\Desktop\\chatbot\\.venv\\Lib\\site-packages\\langsmith\\run_helpers.py', reloading
+2025-12-29 09:20:40,820 [INFO]  * Restarting with watchdog (windowsapi)
+2025-12-29 09:20:54,744 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 09:20:54,837 [WARNING]  * Debugger is active!
+2025-12-29 09:20:54,849 [INFO]  * Debugger PIN: 199-277-305
+2025-12-29 09:20:55,145 [INFO]  * Detected change in 'C:\\Users\\Jaswanth\\Desktop\\chatbot\\.venv\\Lib\\site-packages\\transformers\\models\\__init__.py', reloading
+2025-12-29 09:20:55,846 [INFO]  * Restarting with watchdog (windowsapi)
+2025-12-29 09:21:01,374 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 09:21:01,475 [WARNING]  * Debugger is active!
+2025-12-29 09:21:01,485 [INFO]  * Debugger PIN: 199-277-305
+2025-12-29 09:21:01,724 [INFO]  * Detected change in 'C:\\Users\\Jaswanth\\Desktop\\chatbot\\.venv\\Lib\\site-packages\\transformers\\models\\deit\\__init__.py', reloading
+2025-12-29 09:21:02,076 [INFO]  * Restarting with watchdog (windowsapi)
+2025-12-29 09:21:07,816 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 09:21:08,080 [WARNING]  * Debugger is active!
+2025-12-29 09:21:08,105 [INFO]  * Debugger PIN: 199-277-305
+2025-12-29 09:21:08,639 [INFO]  * Detected change in 'C:\\Users\\Jaswanth\\Desktop\\chatbot\\.venv\\Lib\\site-packages\\transformers\\models\\kyutai_speech_to_text\\__init__.py', reloading
+2025-12-29 09:21:09,124 [INFO]  * Restarting with watchdog (windowsapi)
+2025-12-29 09:21:13,041 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 09:21:13,121 [WARNING]  * Debugger is active!
+2025-12-29 09:21:13,127 [INFO]  * Debugger PIN: 199-277-305
+2025-12-29 09:21:13,321 [INFO]  * Detected change in 'C:\\Users\\Jaswanth\\Desktop\\chatbot\\.venv\\Lib\\site-packages\\transformers\\models\\perceiver\\__init__.py', reloading
+2025-12-29 09:21:13,636 [INFO]  * Restarting with watchdog (windowsapi)
+2025-12-29 09:21:18,160 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 09:21:18,230 [WARNING]  * Debugger is active!
+2025-12-29 09:21:18,238 [INFO]  * Debugger PIN: 199-277-305
+2025-12-29 09:21:18,384 [INFO]  * Detected change in 'C:\\Users\\Jaswanth\\Desktop\\chatbot\\.venv\\Lib\\site-packages\\transformers\\models\\vit_msn\\__init__.py', reloading
+2025-12-29 09:21:18,690 [INFO]  * Restarting with watchdog (windowsapi)
+2025-12-29 09:21:26,224 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 09:21:26,317 [WARNING]  * Debugger is active!
+2025-12-29 09:21:26,323 [INFO]  * Debugger PIN: 199-277-305
+2025-12-29 09:22:23,358 [INFO]  * Detected change in 'C:\\Users\\Jaswanth\\Desktop\\chatbot\\.venv\\Lib\\site-packages\\langchain_community\\document_loaders\\__init__.py', reloading
+2025-12-29 09:22:26,430 [INFO]  * Restarting with watchdog (windowsapi)
+2025-12-29 09:22:32,151 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 09:22:32,299 [WARNING]  * Debugger is active!
+2025-12-29 09:22:32,312 [INFO]  * Debugger PIN: 199-277-305
+2025-12-29 09:43:30,632 [INFO] Loaded 2 PDF pages: uploaded_files\J JASWANTH_BTC_Trainee_Appointment_Letter_BTC_Signed.pdf
+2025-12-29 09:43:30,633 [INFO] Total documents loaded: 2
+2025-12-29 09:43:56,587 [INFO] Use pytorch device_name: cpu
+2025-12-29 09:43:56,587 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 09:44:05,137 [INFO] Creating new FAISS index...
+2025-12-29 09:44:05,137 [INFO] Total chunks created: 0
+2025-12-29 09:44:05,151 [INFO] Loading faiss with AVX512 support.
+2025-12-29 09:44:05,151 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-29 09:44:05,151 [INFO] Loading faiss with AVX2 support.
+2025-12-29 09:44:05,292 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-29 09:44:05,537 [INFO] Loaded 1 PDF pages: uploaded_files\DAY 17 - Python learnings.pdf
+2025-12-29 09:44:05,538 [INFO] Total documents loaded: 1
+2025-12-29 09:44:05,541 [INFO] Use pytorch device_name: cpu
+2025-12-29 09:44:05,542 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 09:44:10,649 [INFO] Creating new FAISS index...
+2025-12-29 09:44:10,652 [INFO] Total chunks created: 3
+2025-12-29 09:44:17,950 [INFO] FAISS index created and saved successfully.
+2025-12-29 09:44:18,497 [INFO] Loaded 1 PDF pages: uploaded_files\DAY 17 - Python learnings.pdf
+2025-12-29 09:44:18,497 [INFO] Total documents loaded: 1
+2025-12-29 09:44:18,514 [INFO] Use pytorch device_name: cpu
+2025-12-29 09:44:18,514 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 09:44:23,726 [INFO] Loading existing FAISS index...
+2025-12-29 09:48:26,894 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 09:50:45,819 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 09:50:49,801 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 09:51:11,962 [INFO] Loaded 1 PDF pages: uploaded_files\DAY 18 -Python Learnings.pdf
+2025-12-29 09:51:11,964 [INFO] Total documents loaded: 1
+2025-12-29 09:51:37,659 [INFO] Use pytorch device_name: cpu
+2025-12-29 09:51:37,659 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 09:51:43,330 [INFO] Loading existing FAISS index...
+2025-12-29 09:51:43,335 [INFO] Loading faiss with AVX512 support.
+2025-12-29 09:51:43,336 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-29 09:51:43,336 [INFO] Loading faiss with AVX2 support.
+2025-12-29 09:51:43,464 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-29 09:51:43,940 [INFO] Loaded 1 PDF pages: uploaded_files\DAY 18 -Python Learnings.pdf
+2025-12-29 09:51:43,940 [INFO] Total documents loaded: 1
+2025-12-29 09:51:43,946 [INFO] Use pytorch device_name: cpu
+2025-12-29 09:51:43,946 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 09:51:49,440 [INFO] Loading existing FAISS index...
+2025-12-29 10:31:00,995 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 10:31:45,588 [INFO] Loaded 12 documents
+2025-12-29 10:31:56,397 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-29 10:32:07,568 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-29 10:32:28,670 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-29 10:32:43,951 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-29 10:33:00,292 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-29 12:07:18,235 [INFO] Use pytorch device_name: cpu
+2025-12-29 12:07:18,236 [INFO] Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-12-29 12:07:53,588 [INFO] Loading faiss with AVX512 support.
+2025-12-29 12:07:53,607 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-29 12:07:53,607 [INFO] Loading faiss with AVX2 support.
+2025-12-29 12:07:54,426 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-29 12:07:54,609 [INFO] Created new FAISS index with 124 chunks
+2025-12-29 12:07:54,645 [INFO] FAISS index saved at faiss_index
+2025-12-29 12:10:17,183 [INFO] Use pytorch device_name: cpu
+2025-12-29 12:10:17,183 [INFO] Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-12-29 12:10:22,276 [INFO] Loading existing FAISS index...
+2025-12-29 12:11:03,435 [INFO] Use pytorch device_name: cpu
+2025-12-29 12:11:03,435 [INFO] Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-12-29 12:11:37,771 [INFO] Loading faiss with AVX512 support.
+2025-12-29 12:11:37,773 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-29 12:11:37,773 [INFO] Loading faiss with AVX2 support.
+2025-12-29 12:11:37,927 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-29 12:11:37,953 [INFO] Created new FAISS index with 124 chunks
+2025-12-29 12:11:37,960 [INFO] FAISS index saved at faiss_index
+2025-12-29 12:12:02,060 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-29 12:12:40,332 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-29 12:13:03,270 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-29 12:13:49,953 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-29 12:14:19,073 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-29 12:14:48,834 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-29 12:15:38,438 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-29 12:15:53,799 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-29 12:16:12,508 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-29 12:16:30,950 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-29 12:16:43,522 [INFO] Added 2 chunks to existing FAISS index
+2025-12-29 12:16:43,528 [INFO] FAISS index saved at faiss_index
+2025-12-29 12:17:14,176 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-29 12:17:37,799 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-29 12:18:10,395 [INFO] Added 4 chunks to existing FAISS index
+2025-12-29 12:18:10,399 [INFO] FAISS index saved at faiss_index
+2025-12-29 12:18:23,764 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-12-29 22:05:11,716 [INFO] Use pytorch device_name: cpu
+2025-12-29 22:05:11,717 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 22:05:30,134 [INFO] Loading faiss with AVX512 support.
+2025-12-29 22:05:30,134 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-29 22:05:30,134 [INFO] Loading faiss with AVX2 support.
+2025-12-29 22:05:31,688 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-29 22:05:31,858 [INFO] FAISS index loaded
+2025-12-29 22:12:07,792 [INFO] Use pytorch device_name: cpu
+2025-12-29 22:12:07,793 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 22:12:12,004 [INFO] Loading faiss with AVX512 support.
+2025-12-29 22:12:12,006 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-29 22:12:12,006 [INFO] Loading faiss with AVX2 support.
+2025-12-29 22:12:12,204 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-29 22:12:12,233 [INFO] FAISS index loaded
+2025-12-29 22:14:03,310 [INFO] Use pytorch device_name: cpu
+2025-12-29 22:14:03,311 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 22:14:58,938 [INFO] Use pytorch device_name: cpu
+2025-12-29 22:14:58,939 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 22:15:02,949 [INFO] Loading faiss with AVX512 support.
+2025-12-29 22:15:02,950 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-29 22:15:02,950 [INFO] Loading faiss with AVX2 support.
+2025-12-29 22:15:03,169 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-29 22:15:03,197 [INFO] FAISS index loaded
+2025-12-29 22:15:03,208 [INFO] FAISS index loaded
+2025-12-29 22:15:03,374 [INFO] FAISS index loaded
+2025-12-29 22:16:06,351 [INFO] Ingested 109 chunks
+2025-12-29 22:18:50,050 [INFO] Use pytorch device_name: cpu
+2025-12-29 22:18:50,050 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 22:18:53,926 [INFO] Loading faiss with AVX512 support.
+2025-12-29 22:18:53,926 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-29 22:18:53,927 [INFO] Loading faiss with AVX2 support.
+2025-12-29 22:18:54,081 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-29 22:18:54,104 [INFO] FAISS index loaded
+2025-12-29 22:18:54,113 [INFO] FAISS index loaded
+2025-12-29 22:18:54,235 [INFO] FAISS index loaded
+2025-12-29 22:24:54,284 [INFO] Use pytorch device_name: cpu
+2025-12-29 22:24:54,286 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 22:24:58,528 [INFO] Loading faiss with AVX512 support.
+2025-12-29 22:24:58,529 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-29 22:24:58,529 [INFO] Loading faiss with AVX2 support.
+2025-12-29 22:24:58,674 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-29 22:24:58,705 [INFO] FAISS index loaded
+2025-12-29 22:24:58,719 [INFO] FAISS index loaded
+2025-12-29 22:24:58,863 [INFO] FAISS index loaded
+2025-12-29 22:25:17,032 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 404 Not Found"
+2025-12-29 22:36:24,374 [INFO] Use pytorch device_name: cpu
+2025-12-29 22:36:24,374 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 22:36:35,547 [WARNING] '(MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json (Caused by NameResolutionError("HTTPSConnection(host=\'huggingface.co\', port=443): Failed to resolve \'huggingface.co\' ([Errno 11001] getaddrinfo failed)"))'), '(Request ID: e1f70dcf-0fe8-41dc-a04a-32e7b8dcbd16)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./modules.json
+2025-12-29 22:36:35,655 [WARNING] Retrying in 1s [Retry 1/5].
+2025-12-29 22:36:46,181 [INFO] Loading faiss with AVX512 support.
+2025-12-29 22:36:46,182 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-29 22:36:46,182 [INFO] Loading faiss with AVX2 support.
+2025-12-29 22:36:46,464 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-29 22:36:46,505 [INFO] FAISS index loaded
+2025-12-29 22:36:46,538 [INFO] FAISS index loaded
+2025-12-29 22:36:46,875 [INFO] FAISS index loaded
+2025-12-29 22:38:09,525 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 404 Not Found"
+2025-12-29 22:46:55,598 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 22:46:55,604 [INFO] Use pytorch device_name: cpu
+2025-12-29 22:46:55,604 [INFO] Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-29 22:47:00,116 [INFO] Loading faiss with AVX512 support.
+2025-12-29 22:47:00,117 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-29 22:47:00,117 [INFO] Loading faiss with AVX2 support.
+2025-12-29 22:47:00,365 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-29 22:47:00,410 [INFO] FAISS index loaded
+2025-12-29 22:47:00,432 [INFO] FAISS index loaded
+2025-12-29 22:47:00,683 [INFO] FAISS index loaded
+2025-12-29 22:47:30,151 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-29 22:47:54,772 [INFO] Ingested 109 chunks
+2025-12-29 22:48:13,220 [INFO] Ingested 2 chunks
+2025-12-29 22:48:59,185 [INFO] Ingested 300 chunks
+2025-12-29 22:49:37,847 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-29 22:49:52,856 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-29 22:50:31,743 [INFO] Ingested 109 chunks
+2025-12-29 23:30:07,499 [INFO] Config loaded: Model=llama-3.3-70b-versatile
+2025-12-29 23:30:07,521 [INFO] Use pytorch device_name: cpu
+2025-12-29 23:30:07,522 [INFO] Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-12-29 23:30:11,965 [INFO] Loading faiss with AVX512 support.
+2025-12-29 23:30:11,966 [INFO] Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-12-29 23:30:11,966 [INFO] Loading faiss with AVX2 support.
+2025-12-29 23:30:12,089 [INFO] Successfully loaded faiss with AVX2 support.
+2025-12-29 23:30:12,123 [INFO] FAISS index loaded
+2025-12-29 23:30:12,139 [INFO] FAISS index loaded
+2025-12-29 23:30:12,262 [INFO] FAISS index loaded
+2025-12-29 23:30:28,877 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-29 23:30:44,230 [INFO] Ingested 109 chunks
+2025-12-29 23:30:56,263 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
